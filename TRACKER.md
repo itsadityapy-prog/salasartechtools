@@ -33,7 +33,7 @@ _Last updated: 2026-12-08_
 
 
 - [ ] Set up the Keystatic GitHub App the first time `/keystatic` is opened. Until then, use `PUBLIC_KEYSTATIC_STORAGE=local` in `.env`.
-- [ ] Confirm that Cloudflare Pages is connected and live, and record the live URL here.
+- [ ] **Go live (planned 2026-12-09):** connect Cloudflare Pages to the repo (build `npm run build`, output `dist`, `NODE_VERSION`=`22`) and record the live URL here. As of 2026-12-08 the site is only on GitHub; no Cloudflare build exists yet.
 - [ ] Fill in the 641 sizes that have no price, if the owner wants prices shown.
 - [ ] Decide whether to commit the `package-lock.json` change from `npm install` on Node 24. The repo targets Node 22 (`.nvmrc`).
 - [ ] Ask the owner to review the Privacy and Terms wording (it is plain-language, not legal advice). Optionally confirm the dispute jurisdiction: Delhi courts.
@@ -46,6 +46,7 @@ _Last updated: 2026-12-08_
 
 ## Notes / decisions
 
+- Workflow: every change is committed and pushed to GitHub `main` straight away, with this file updated in the same commit.
 - Local machine runs Node v24.14.0. The repo's `.nvmrc` asks for Node 22, but the build works on 24.
 - The cart and wishlist are kept in the browser's `localStorage` (`stt_cart3`, `stt_wish3`) with no expiry. They stay until the buyer clears their browser data. The only thing that removes items automatically is a product or size being deleted from the catalogue.
 - No accounts, logins or orders on the site. Everything goes through WhatsApp.
@@ -55,6 +56,7 @@ _Last updated: 2026-12-08_
 
 | Date | Change | Files |
 |---|---|---|
+| 2026-12-08 | Tracker: go-live is planned for 2026-12-09; noted the commit-and-push workflow | `TRACKER.md` |
 | 2026-12-08 | Set up locally and created the tracker | `TRACKER.md`, `AGENTS.md` |
 | 2026-12-08 | Added Meta Pixel with a working opt-out; updated Privacy Policy and cookie banner | `src/site/template.html` |
 | 2026-12-08 | Trust strip keeps the side margin on phones | `src/site/template.html` |
