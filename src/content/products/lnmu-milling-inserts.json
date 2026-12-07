@@ -1,0 +1,146 @@
+{
+  "name": "LNMU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/lnmu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1059,
+  "variants": [
+    {
+      "size": "0303",
+      "option": "STT90H",
+      "price": 100,
+      "title": "LNMU 0303 STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9086
+    },
+    {
+      "size": "0303",
+      "option": "ZER CM CP1120H CRM",
+      "price": 115,
+      "title": "LNMU 0303 ZER CM CP1120H CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7804
+    },
+    {
+      "size": "0303",
+      "option": "ZER CM CP2430 CRM",
+      "price": 133,
+      "title": "LNMU 0303 ZER CM CP2430 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4488
+    },
+    {
+      "size": "0303",
+      "option": "ZER CM CP2640T CRM",
+      "price": 115,
+      "title": "LNMU 0303 ZER CM CP2640T CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7805
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ HS5120 HADSTO",
+      "price": 172,
+      "title": "LNMU 0303 ZER MJ HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6097
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ HS5130 HADSTO",
+      "price": 172,
+      "title": "LNMU 0303 ZER MJ HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7097
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ LF6018 DESKAR (Black)",
+      "price": 98,
+      "title": "LNMU 0303 ZER MJ LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5917
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ LF6018 DESKAR (Copper)",
+      "price": 99,
+      "title": "LNMU 0303 ZER MJ LF6018 DESKAR (Copper)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6459
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ LF6018J DESKAR",
+      "price": 98,
+      "title": "LNMU 0303 ZER MJ LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7941
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ LF6118 DESKAR",
+      "price": 99,
+      "title": "LNMU 0303 ZER MJ LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4433
+    },
+    {
+      "size": "0303",
+      "option": "ZER SH945 SANDHOG",
+      "price": 77,
+      "title": "LNMU 0303 ZER SH945 SANDHOG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5957
+    },
+    {
+      "size": "0303",
+      "option": "ZER STT10B",
+      "price": 99,
+      "title": "LNMU 0303 ZER STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5958
+    },
+    {
+      "size": "0303",
+      "option": "ZER STT70C",
+      "price": 84,
+      "title": "LNMU 0303 ZER STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2492
+    },
+    {
+      "size": "0303",
+      "option": "ZER STT725 NEW",
+      "price": 112,
+      "title": "LNMU 0303 ZER STT725 NEW",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4164
+    },
+    {
+      "size": "0303",
+      "option": "ZER WS9080 SANDHOG",
+      "price": 77,
+      "title": "LNMU 0303 ZER WS9080 SANDHOG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9462
+    }
+  ]
+}

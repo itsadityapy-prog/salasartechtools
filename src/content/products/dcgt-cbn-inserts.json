@@ -1,0 +1,38 @@
+{
+  "name": "DCGT CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/dcgt-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1086,
+  "variants": [
+    {
+      "size": "070208",
+      "option": "",
+      "price": null,
+      "title": "CBN DCGT 070208",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5940
+    },
+    {
+      "size": "11T304",
+      "option": "",
+      "price": null,
+      "title": "CBN DCGT 11T304",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5941
+    },
+    {
+      "size": "11T308",
+      "option": "",
+      "price": null,
+      "title": "CBN DCGT 11T308",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5942
+    }
+  ]
+}

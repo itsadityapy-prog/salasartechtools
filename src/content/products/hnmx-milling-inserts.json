@@ -1,0 +1,29 @@
+{
+  "name": "HNMX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/hnmx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1013,
+  "variants": [
+    {
+      "size": "0906",
+      "option": "ANSN-M HS5120 HADSTO",
+      "price": 706,
+      "title": "HNMX 0906 ANSN-M HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1512
+    },
+    {
+      "size": "0906",
+      "option": "ANSN-M HS5130 HADSTO",
+      "price": 706,
+      "title": "HNMX 0906 ANSN-M HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1513
+    }
+  ]
+}

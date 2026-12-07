@@ -1,0 +1,119 @@
+{
+  "name": "CNMA Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/cnma-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1032,
+  "variants": [
+    {
+      "size": "120404",
+      "option": "LF3018 DESKAR",
+      "price": 271,
+      "title": "CNMA 120404 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2398
+    },
+    {
+      "size": "120408",
+      "option": "BPC102 CDBP",
+      "price": 287,
+      "title": "CNMA 120408 BPC102 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8385
+    },
+    {
+      "size": "120408",
+      "option": "HS6115 HADSTO",
+      "price": 339,
+      "title": "CNMA 120408 HS6115 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7210
+    },
+    {
+      "size": "120408",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "CNMA 120408 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7211
+    },
+    {
+      "size": "120408",
+      "option": "LF3018 DESKAR",
+      "price": 271,
+      "title": "CNMA 120408 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1780
+    },
+    {
+      "size": "120408",
+      "option": "STT80D",
+      "price": 299,
+      "title": "CNMA 120408 STT80D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9640
+    },
+    {
+      "size": "120412",
+      "option": "BPC102 CDBP",
+      "price": 252,
+      "title": "CNMA 120412 BPC102 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8384
+    },
+    {
+      "size": "120412",
+      "option": "HS6115 HADSTO",
+      "price": 339,
+      "title": "CNMA 120412 HS6115 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7213
+    },
+    {
+      "size": "120412",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "CNMA 120412 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7212
+    },
+    {
+      "size": "120412",
+      "option": "LF3018 DESKAR",
+      "price": 271,
+      "title": "CNMA 120412 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1781
+    },
+    {
+      "size": "120412",
+      "option": "STT80B",
+      "price": 338,
+      "title": "CNMA 120412 STT80B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6023
+    },
+    {
+      "size": "120412",
+      "option": "STT80D",
+      "price": 299,
+      "title": "CNMA 120412 STT80D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9642
+    }
+  ]
+}

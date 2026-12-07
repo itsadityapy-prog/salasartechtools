@@ -1,0 +1,20 @@
+{
+  "name": "EPMT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/epmt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1111,
+  "variants": [
+    {
+      "size": "0603",
+      "option": "JT JGA20H ZZJG",
+      "price": 177,
+      "title": "EPMT 0603 JT JGA20H ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8427
+    }
+  ]
+}

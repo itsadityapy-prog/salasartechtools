@@ -1,0 +1,164 @@
+{
+  "name": "RDMT 1204 Face Milling Cutter",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/rdmt-1204-face-milling-cutter/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1126,
+  "variants": [
+    {
+      "size": "C25-25-200-2T",
+      "option": "",
+      "price": 1046,
+      "title": "RDMT 1204 Face Milling Cutter C25-25-200-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7860
+    },
+    {
+      "size": "C32-32-200-2T",
+      "option": "",
+      "price": 1430,
+      "title": "RDMT 1204 Face Milling Cutter C32-32-200-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7861
+    },
+    {
+      "size": "C32-32-300-2T",
+      "option": "",
+      "price": 1778,
+      "title": "RDMT 1204 Face Milling Cutter C32-32-300-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7862
+    },
+    {
+      "size": "D50-22-4T",
+      "option": "",
+      "price": 936,
+      "title": "RDMT 1204 Face Milling Cutter D50-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 895
+    },
+    {
+      "size": "D52-22-4T",
+      "option": "",
+      "price": 941,
+      "title": "RDMT 1204 Face Milling Cutter D52-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6663
+    },
+    {
+      "size": "D63-22-4T",
+      "option": "",
+      "price": 1040,
+      "title": "RDMT 1204 Face Milling Cutter D63-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6664
+    },
+    {
+      "size": "D63-22-5T",
+      "option": "",
+      "price": 1376,
+      "title": "RDMT 1204 Face Milling Cutter D63-22-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9748
+    },
+    {
+      "size": "D80-27-6T",
+      "option": "",
+      "price": 1870,
+      "title": "RDMT 1204 Face Milling Cutter D80-27-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7863
+    },
+    {
+      "size": "D100-32-6T",
+      "option": "",
+      "price": 2486,
+      "title": "RDMT 1204 Face Milling Cutter D100-32-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6665
+    },
+    {
+      "size": "D100-32-7T",
+      "option": "",
+      "price": 2860,
+      "title": "RDMT 1204 Face Milling Cutter D100-32-7T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9749
+    },
+    {
+      "size": "D125-40-7T",
+      "option": "",
+      "price": 3944,
+      "title": "RDMT 1204 Face Milling Cutter D125-40-7T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7864
+    },
+    {
+      "size": "D125-40-8T",
+      "option": "",
+      "price": 5500,
+      "title": "RDMT 1204 Face Milling Cutter D125-40-8T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9750
+    },
+    {
+      "size": "D160-40-8T",
+      "option": "",
+      "price": 4770,
+      "title": "RDMT 1204 Face Milling Cutter D160-40-8T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7865
+    },
+    {
+      "size": "D160-40-10T",
+      "option": "",
+      "price": 8800,
+      "title": "RDMT 1204 Face Milling Cutter D160-40-10T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9751
+    },
+    {
+      "size": "D200-60-10T",
+      "option": "",
+      "price": 11562,
+      "title": "RDMT 1204 Face Milling Cutter D200-60-10T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7866
+    },
+    {
+      "size": "D200-60-12T",
+      "option": "",
+      "price": 15400,
+      "title": "RDMT 1204 Face Milling Cutter D200-60-12T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9752
+    },
+    {
+      "size": "D250-40-120T",
+      "option": "",
+      "price": null,
+      "title": "RDMT 1204 Face Milling Cutter D250-40-120T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7867
+    }
+  ]
+}

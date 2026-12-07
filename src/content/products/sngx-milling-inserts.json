@@ -1,0 +1,20 @@
+{
+  "name": "SNGX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/sngx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1113,
+  "variants": [
+    {
+      "size": "1205",
+      "option": "ANN H1 WKP25",
+      "price": 322,
+      "title": "SNGX 1205 ANN H1 WKP25",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8705
+    }
+  ]
+}

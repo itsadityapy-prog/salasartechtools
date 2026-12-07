@@ -1,0 +1,20 @@
+{
+  "name": "SNKX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/snkx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1112,
+  "variants": [
+    {
+      "size": "1206",
+      "option": "M50 MP3015",
+      "price": 310,
+      "title": "SNKX 1206 M50 MP3015",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8704
+    }
+  ]
+}

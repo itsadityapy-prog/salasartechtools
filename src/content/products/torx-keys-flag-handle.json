@@ -1,0 +1,83 @@
+{
+  "name": "Torx Keys – Flag Handle",
+  "category": "Spares & Accessories",
+  "type": "Torx Keys",
+  "photo": "/img/products/torx-keys-flag-handle/photo.jpg",
+  "description": "Spare parts to keep your tool holders running: torx screws, keys, shims and clamps.",
+  "alsoListedIn": [],
+  "productId": 1152,
+  "variants": [
+    {
+      "size": "T6",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T6",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9112
+    },
+    {
+      "size": "T7",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T7",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9113
+    },
+    {
+      "size": "T8",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T8",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9114
+    },
+    {
+      "size": "T9",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T9",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9120
+    },
+    {
+      "size": "T10",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T10",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9115
+    },
+    {
+      "size": "T15",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T15",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9116
+    },
+    {
+      "size": "T20",
+      "option": "",
+      "price": 10,
+      "title": "TORX KEY FLAG RED T20",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9117
+    },
+    {
+      "size": "T25",
+      "option": "",
+      "price": 14,
+      "title": "TORX KEY FLAG RED T25",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9118
+    }
+  ]
+}

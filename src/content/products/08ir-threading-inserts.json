@@ -1,0 +1,25 @@
+{
+  "name": "08IR Threading Inserts",
+  "category": "Threading",
+  "type": "Threading Inserts",
+  "photo": "/img/products/08ir-threading-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [
+    {
+      "category": "Turning",
+      "type": "Threading Inserts"
+    }
+  ],
+  "productId": 1073,
+  "variants": [
+    {
+      "size": "AG60",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "08IR AG60 GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5660
+    }
+  ]
+}

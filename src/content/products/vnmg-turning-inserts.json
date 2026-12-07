@@ -1,0 +1,695 @@
+{
+  "name": "VNMG Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/vnmg-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1024,
+  "variants": [
+    {
+      "size": "12T304",
+      "option": "CF CP2430 CRM",
+      "price": 210,
+      "title": "VNMG 12T304 CF CP2430 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6892
+    },
+    {
+      "size": "12T304",
+      "option": "EN-TMF CTC2135 CERATIZIT",
+      "price": 243,
+      "title": "VNMG 12T304 EN-TMF CTC2135 CERATIZIT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5956
+    },
+    {
+      "size": "12T304",
+      "option": "LF3018 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T304 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7130
+    },
+    {
+      "size": "12T304",
+      "option": "NF LF6018 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T304 NF LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7495
+    },
+    {
+      "size": "12T304",
+      "option": "NF LF6118 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T304 NF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5963
+    },
+    {
+      "size": "12T304",
+      "option": "NF LF9218 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T304 NF LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6024
+    },
+    {
+      "size": "12T304",
+      "option": "STT60D",
+      "price": null,
+      "title": "VNMG 12T304 STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7072
+    },
+    {
+      "size": "12T308",
+      "option": "EN-TMF CTC2135 CERATIZIT",
+      "price": 210,
+      "title": "VNMG 12T308 EN-TMF CTC2135 CERATIZIT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5955
+    },
+    {
+      "size": "12T308",
+      "option": "LF3018 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T308 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7131
+    },
+    {
+      "size": "12T308",
+      "option": "NF LF6018 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T308 NF LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7496
+    },
+    {
+      "size": "12T308",
+      "option": "NF LF6018W DESKAR (Copper)",
+      "price": 252,
+      "title": "VNMG 12T308 NF LF6018W DESKAR (Copper)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9121
+    },
+    {
+      "size": "12T308",
+      "option": "NF LF6118 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T308 NF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2830
+    },
+    {
+      "size": "12T308",
+      "option": "NF LF9218 DESKAR",
+      "price": 252,
+      "title": "VNMG 12T308 NF LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4366
+    },
+    {
+      "size": "12T308",
+      "option": "STT60D",
+      "price": null,
+      "title": "VNMG 12T308 STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6704
+    },
+    {
+      "size": "160404",
+      "option": "1PP PV2110 (Cermet) METCERA",
+      "price": null,
+      "title": "VNMG 160404 1PP PV2110 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6422
+    },
+    {
+      "size": "160404",
+      "option": "5MT MC2010 (Cermet) METCERA",
+      "price": 210,
+      "title": "VNMG 160404 5MT MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6423
+    },
+    {
+      "size": "160404",
+      "option": "BM STT70G",
+      "price": null,
+      "title": "VNMG 160404 BM STT70G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6031
+    },
+    {
+      "size": "160404",
+      "option": "CF CP2430 CRM",
+      "price": 308,
+      "title": "VNMG 160404 CF CP2430 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9628
+    },
+    {
+      "size": "160404",
+      "option": "CM CP2630TN CRM",
+      "price": 308,
+      "title": "VNMG 160404 CM CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9626
+    },
+    {
+      "size": "160404",
+      "option": "CMA CP2630T CRM",
+      "price": 308,
+      "title": "VNMG 160404 CMA CP2630T CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9624
+    },
+    {
+      "size": "160404",
+      "option": "CMA CP2630TM CRM",
+      "price": 308,
+      "title": "VNMG 160404 CMA CP2630TM CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9623
+    },
+    {
+      "size": "160404",
+      "option": "GM RC6215",
+      "price": 280,
+      "title": "VNMG 160404 GM RC6215",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9366
+    },
+    {
+      "size": "160404",
+      "option": "GMH HC6225AS",
+      "price": 280,
+      "title": "VNMG 160404 GMH HC6225AS",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9372
+    },
+    {
+      "size": "160404",
+      "option": "GSH HC6205D",
+      "price": 280,
+      "title": "VNMG 160404 GSH HC6205D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9420
+    },
+    {
+      "size": "160404",
+      "option": "GSH HC6215D",
+      "price": 280,
+      "title": "VNMG 160404 GSH HC6215D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9371
+    },
+    {
+      "size": "160404",
+      "option": "HS LF6118 DESKAR",
+      "price": 322,
+      "title": "VNMG 160404 HS LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5925
+    },
+    {
+      "size": "160404",
+      "option": "KMS OP6302",
+      "price": 280,
+      "title": "VNMG 160404 KMS OP6302",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9418
+    },
+    {
+      "size": "160404",
+      "option": "KTM OC6221AK-1",
+      "price": 280,
+      "title": "VNMG 160404 KTM OC6221AK-1",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9370
+    },
+    {
+      "size": "160404",
+      "option": "KTM OC6225",
+      "price": 280,
+      "title": "VNMG 160404 KTM OC6225",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9367
+    },
+    {
+      "size": "160404",
+      "option": "LF3018 DESKAR",
+      "price": 322,
+      "title": "VNMG 160404 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2765
+    },
+    {
+      "size": "160404",
+      "option": "MA LF6018S DESKAR",
+      "price": 322,
+      "title": "VNMG 160404 MA LF6018S DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8350
+    },
+    {
+      "size": "160404",
+      "option": "MA LF6118 DESKAR",
+      "price": 322,
+      "title": "VNMG 160404 MA LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7069
+    },
+    {
+      "size": "160404",
+      "option": "MS LF6118 DESKAR",
+      "price": 322,
+      "title": "VNMG 160404 MS LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5924
+    },
+    {
+      "size": "160404",
+      "option": "STT01",
+      "price": 277,
+      "title": "VNMG 160404 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2052
+    },
+    {
+      "size": "160404",
+      "option": "TG RP1020",
+      "price": 280,
+      "title": "VNMG 160404 TG RP1020",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9417
+    },
+    {
+      "size": "160404",
+      "option": "TGH HP1225A",
+      "price": 280,
+      "title": "VNMG 160404 TGH HP1225A",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9416
+    },
+    {
+      "size": "160404",
+      "option": "TM BPS251 CDBP",
+      "price": 322,
+      "title": "VNMG 160404 TM BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8381
+    },
+    {
+      "size": "160404",
+      "option": "TM LF9018 DESKAR",
+      "price": 322,
+      "title": "VNMG 160404 TM LF9018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2437
+    },
+    {
+      "size": "160404",
+      "option": "TM LF9218 DESKAR",
+      "price": 308,
+      "title": "VNMG 160404 TM LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1740
+    },
+    {
+      "size": "160404",
+      "option": "TM STT60G",
+      "price": null,
+      "title": "VNMG 160404 TM STT60G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2438
+    },
+    {
+      "size": "160408",
+      "option": "BM STT70G",
+      "price": 336,
+      "title": "VNMG 160408 BM STT70G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 3700
+    },
+    {
+      "size": "160408",
+      "option": "CM CP2630TN CRM",
+      "price": 308,
+      "title": "VNMG 160408 CM CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9627
+    },
+    {
+      "size": "160408",
+      "option": "CM CP6230MS CRM",
+      "price": 308,
+      "title": "VNMG 160408 CM CP6230MS CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9630
+    },
+    {
+      "size": "160408",
+      "option": "CMA CP2630T CRM",
+      "price": 308,
+      "title": "VNMG 160408 CMA CP2630T CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9625
+    },
+    {
+      "size": "160408",
+      "option": "CMA CP2630TM CRM",
+      "price": 308,
+      "title": "VNMG 160408 CMA CP2630TM CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7261
+    },
+    {
+      "size": "160408",
+      "option": "FQ MC2010 (Cermet) METCERA",
+      "price": null,
+      "title": "VNMG 160408 FQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6424
+    },
+    {
+      "size": "160408",
+      "option": "GM RC6225",
+      "price": 280,
+      "title": "VNMG 160408 GM RC6225",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9364
+    },
+    {
+      "size": "160408",
+      "option": "HS LF6118 DESKAR",
+      "price": 322,
+      "title": "VNMG 160408 HS LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5926
+    },
+    {
+      "size": "160408",
+      "option": "KTM OC6221AK-1",
+      "price": 280,
+      "title": "VNMG 160408 KTM OC6221AK-1",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9369
+    },
+    {
+      "size": "160408",
+      "option": "KTM OC6225D",
+      "price": 280,
+      "title": "VNMG 160408 KTM OC6225D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9368
+    },
+    {
+      "size": "160408",
+      "option": "LF3018 DESKAR",
+      "price": 322,
+      "title": "VNMG 160408 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5959
+    },
+    {
+      "size": "160408",
+      "option": "MA LF6018S DESKAR",
+      "price": 308,
+      "title": "VNMG 160408 MA LF6018S DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8351
+    },
+    {
+      "size": "160408",
+      "option": "MA LF6118 DESKAR",
+      "price": 322,
+      "title": "VNMG 160408 MA LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7070
+    },
+    {
+      "size": "160408",
+      "option": "MD BPS251 CDBP",
+      "price": 322,
+      "title": "VNMG 160408 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8393
+    },
+    {
+      "size": "160408",
+      "option": "MIT OC5152H",
+      "price": 280,
+      "title": "VNMG 160408 MIT OC5152H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9363
+    },
+    {
+      "size": "160408",
+      "option": "MP STT60D",
+      "price": null,
+      "title": "VNMG 160408 MP STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1759
+    },
+    {
+      "size": "160408",
+      "option": "MS LF6118 DESKAR",
+      "price": 322,
+      "title": "VNMG 160408 MS LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5927
+    },
+    {
+      "size": "160408",
+      "option": "MT HS8115 HADSTO",
+      "price": 441,
+      "title": "VNMG 160408 MT HS8115 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2436
+    },
+    {
+      "size": "160408",
+      "option": "STT01",
+      "price": 277,
+      "title": "VNMG 160408 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2053
+    },
+    {
+      "size": "160408",
+      "option": "TG RP1020",
+      "price": 280,
+      "title": "VNMG 160408 TG RP1020",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9424
+    },
+    {
+      "size": "160408",
+      "option": "TGH HP1020",
+      "price": 280,
+      "title": "VNMG 160408 TGH HP1020",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9419
+    },
+    {
+      "size": "160408",
+      "option": "TGH HP1225A",
+      "price": 280,
+      "title": "VNMG 160408 TGH HP1225A",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9425
+    },
+    {
+      "size": "160408",
+      "option": "TM BPS251 CDBP",
+      "price": 322,
+      "title": "VNMG 160408 TM BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1633
+    },
+    {
+      "size": "160408",
+      "option": "TM LF9018 DESKAR",
+      "price": 322,
+      "title": "VNMG 160408 TM LF9018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6109
+    },
+    {
+      "size": "160408",
+      "option": "TM LF9218 DESKAR",
+      "price": 315,
+      "title": "VNMG 160408 TM LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1741
+    },
+    {
+      "size": "160408",
+      "option": "TM RP9125B",
+      "price": 280,
+      "title": "VNMG 160408 TM RP9125B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9422
+    },
+    {
+      "size": "160408",
+      "option": "TM STT60D",
+      "price": 325,
+      "title": "VNMG 160408 TM STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8229
+    },
+    {
+      "size": "160408",
+      "option": "TM STT60G",
+      "price": null,
+      "title": "VNMG 160408 TM STT60G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5804
+    },
+    {
+      "size": "160408",
+      "option": "ZMA YB6425",
+      "price": 310,
+      "title": "VNMG 160408 ZMA YB6425",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6590
+    },
+    {
+      "size": "160408",
+      "option": "ZTM GW3025",
+      "price": null,
+      "title": "VNMG 160408 ZTM GW3025",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6072
+    },
+    {
+      "size": "160412",
+      "option": "GM HR8105",
+      "price": null,
+      "title": "VNMG 160412 GM HR8105",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5780
+    },
+    {
+      "size": "160412",
+      "option": "MD BPS251 CDBP",
+      "price": 322,
+      "title": "VNMG 160412 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8278
+    },
+    {
+      "size": "160412",
+      "option": "MIT OC5152H",
+      "price": 280,
+      "title": "VNMG 160412 MIT OC5152H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9362
+    },
+    {
+      "size": "160412",
+      "option": "TM BPS251 CDBP",
+      "price": 322,
+      "title": "VNMG 160412 TM BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1634
+    },
+    {
+      "size": "160412",
+      "option": "TM LF9018 DESKAR",
+      "price": 322,
+      "title": "VNMG 160412 TM LF9018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6110
+    },
+    {
+      "size": "160412",
+      "option": "TM LF9218 DESKAR",
+      "price": 297,
+      "title": "VNMG 160412 TM LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1742
+    }
+  ]
+}

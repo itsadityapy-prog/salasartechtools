@@ -1,0 +1,29 @@
+{
+  "name": "TPMT Cermet Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tpmt-cermet-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1099,
+  "variants": [
+    {
+      "size": "110304",
+      "option": "1HQ MC2010 (Cermet) METCERA",
+      "price": null,
+      "title": "TPMT 110304 1HQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6746
+    },
+    {
+      "size": "110304",
+      "option": "5FG MC2010 (Cermet) METCERA",
+      "price": null,
+      "title": "TPMT 110304 5FG MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6741
+    }
+  ]
+}

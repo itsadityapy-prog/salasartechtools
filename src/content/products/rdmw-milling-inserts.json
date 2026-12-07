@@ -1,0 +1,110 @@
+{
+  "name": "RDMW Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rdmw-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1011,
+  "variants": [
+    {
+      "size": "10T3",
+      "option": "FM HS5120 HADSTO",
+      "price": 140,
+      "title": "RDMW 10T3 FM HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5973
+    },
+    {
+      "size": "10T3",
+      "option": "FM HS5130 HADSTO",
+      "price": 140,
+      "title": "RDMW 10T3 FM HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1507
+    },
+    {
+      "size": "1204",
+      "option": "FM HS5120 HADSTO",
+      "price": 217,
+      "title": "RDMW 1204 FM HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1508
+    },
+    {
+      "size": "1204",
+      "option": "FM HS5130 HADSTO",
+      "price": 217,
+      "title": "RDMW 1204 FM HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1509
+    },
+    {
+      "size": "1204",
+      "option": "FM HS5210 HADSTO",
+      "price": 217,
+      "title": "RDMW 1204 FM HS5210 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5903
+    },
+    {
+      "size": "1204",
+      "option": "FM STT10B",
+      "price": null,
+      "title": "RDMW 1204 FM STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5879
+    },
+    {
+      "size": "1204",
+      "option": "MOT BM GA4230 GESAC",
+      "price": null,
+      "title": "RDMW 1204MOT BM GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8310
+    },
+    {
+      "size": "1204",
+      "option": "MOT PM GA4225 GESAC",
+      "price": null,
+      "title": "RDMW 1204MOT PM GA4225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9065
+    },
+    {
+      "size": "1605",
+      "option": "FM HS5120 HADSTO",
+      "price": 470,
+      "title": "RDMW 1605 FM HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1636
+    },
+    {
+      "size": "1605",
+      "option": "FM HS5130 HADSTO",
+      "price": 470,
+      "title": "RDMW 1605 FM HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1635
+    },
+    {
+      "size": "1605",
+      "option": "PM LF6018 DESKAR (Black)",
+      "price": 399,
+      "title": "RDMW 1605 PM LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8216
+    }
+  ]
+}

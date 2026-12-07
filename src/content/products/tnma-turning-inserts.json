@@ -1,0 +1,191 @@
+{
+  "name": "TNMA Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/tnma-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1030,
+  "variants": [
+    {
+      "size": "160404",
+      "option": "HS6120 HADSTO",
+      "price": 272,
+      "title": "TNMA 160404 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7771
+    },
+    {
+      "size": "160404",
+      "option": "LF3018 DESKAR",
+      "price": 185,
+      "title": "TNMA 160404 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2403
+    },
+    {
+      "size": "160404",
+      "option": "STT80D",
+      "price": 224,
+      "title": "TNMA 160404 STT80D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9471
+    },
+    {
+      "size": "160408",
+      "option": "BPC102 CDBP",
+      "price": 224,
+      "title": "TNMA 160408 BPC102 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8708
+    },
+    {
+      "size": "160408",
+      "option": "HR6115 HUAREAL",
+      "price": 274,
+      "title": "TNMA 160408 HR6115 HUAREAL",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7101
+    },
+    {
+      "size": "160408",
+      "option": "HS6115 HADSTO",
+      "price": 274,
+      "title": "TNMA 160408 HS6115 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7102
+    },
+    {
+      "size": "160408",
+      "option": "HS6120 HADSTO",
+      "price": 274,
+      "title": "TNMA 160408 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7238
+    },
+    {
+      "size": "160408",
+      "option": "LF3018 DESKAR",
+      "price": 192,
+      "title": "TNMA 160408 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1774
+    },
+    {
+      "size": "160408",
+      "option": "STT80D",
+      "price": 224,
+      "title": "TNMA 160408 STT80D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9472
+    },
+    {
+      "size": "160412",
+      "option": "HS6115 HADSTO",
+      "price": 274,
+      "title": "TNMA 160412 HS6115 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7103
+    },
+    {
+      "size": "160412",
+      "option": "HS6120 HADSTO",
+      "price": 274,
+      "title": "TNMA 160412 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7239
+    },
+    {
+      "size": "160412",
+      "option": "LF3018 DESKAR",
+      "price": 192,
+      "title": "TNMA 160412 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1775
+    },
+    {
+      "size": "160412",
+      "option": "STT80D",
+      "price": 215,
+      "title": "TNMA 160412 STT80D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7079
+    },
+    {
+      "size": "160412",
+      "option": "STT80GR",
+      "price": 189,
+      "title": "TNMA 160412 STT80GR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7796
+    },
+    {
+      "size": "160412",
+      "option": "TK9110 HongJiang",
+      "price": 235,
+      "title": "TNMA 160412-TK9110 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7809
+    },
+    {
+      "size": "220408",
+      "option": "BK9125",
+      "price": 314,
+      "title": "TNMA 220408 BK9125",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8701
+    },
+    {
+      "size": "220408",
+      "option": "RC8315A",
+      "price": 314,
+      "title": "TNMA 220408 RC8315A",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8699
+    },
+    {
+      "size": "220412",
+      "option": "BK9125",
+      "price": 314,
+      "title": "TNMA 220412 BK9125",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8702
+    },
+    {
+      "size": "220412",
+      "option": "RC8315A",
+      "price": 314,
+      "title": "TNMA 220412 RC8315A",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8700
+    },
+    {
+      "size": "220416",
+      "option": "BK9125",
+      "price": 314,
+      "title": "TNMA 220416 BK9125",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8703
+    }
+  ]
+}

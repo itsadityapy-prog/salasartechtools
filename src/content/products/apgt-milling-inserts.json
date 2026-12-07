@@ -1,0 +1,29 @@
+{
+  "name": "APGT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/apgt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1042,
+  "variants": [
+    {
+      "size": "113508",
+      "option": "G2 STT01",
+      "price": 136,
+      "title": "APGT 113508 G2 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2026
+    },
+    {
+      "size": "160408",
+      "option": "G2 STT01",
+      "price": 197,
+      "title": "APGT 160408 G2 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2027
+    }
+  ]
+}

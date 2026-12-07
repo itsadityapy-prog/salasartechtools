@@ -1,0 +1,38 @@
+{
+  "name": "LOGU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/logu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1094,
+  "variants": [
+    {
+      "size": "0303",
+      "option": "STT10C",
+      "price": 168,
+      "title": "LOGU 0303 STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6040
+    },
+    {
+      "size": "0303",
+      "option": "ZER MJ STT10B",
+      "price": null,
+      "title": "LOGU 0303 ZER MJ STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6591
+    },
+    {
+      "size": "0303",
+      "option": "ZER SH945 SANDHOG",
+      "price": 161,
+      "title": "LOGU 0303 ZER SH945 SANDHOG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9467
+    }
+  ]
+}

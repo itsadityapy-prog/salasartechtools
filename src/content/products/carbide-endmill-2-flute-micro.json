@@ -1,0 +1,83 @@
+{
+  "name": "Carbide Endmill – 2 Flute (Micro)",
+  "category": "Milling",
+  "type": "Endmills",
+  "photo": "/img/products/carbide-endmill-2-flute-micro/photo.jpg",
+  "description": "Solid carbide endmills for slotting, side milling and profiling on CNC machining centres.",
+  "alsoListedIn": [],
+  "productId": 1002,
+  "variants": [
+    {
+      "size": "D0.3×50L×d4",
+      "option": "55 HRC · Black/Blue",
+      "price": 342,
+      "title": "Carbide Endmill 2 Flute D0.3*50L*d4 55 HRC (Black/Blue)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.3*50L*d4*2F 55 HRC (Black/Blue coated)",
+      "variantId": 8154
+    },
+    {
+      "size": "D0.3×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 330,
+      "title": "Carbide Endmill 2 Flute D0.3*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.3*50L*d4*2F 55HRC Copper Red Nobe",
+      "variantId": 8161
+    },
+    {
+      "size": "D0.3×50L×d4",
+      "option": "55 HRC · Standard",
+      "price": 400,
+      "title": "Carbide Endmill 2 Flute D0.3*50L*d4 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.3*50L*d4*2F 55HRC Copper Standard",
+      "variantId": 13
+    },
+    {
+      "size": "D0.4×50L×d4",
+      "option": "55 HRC · Black/Blue",
+      "price": 342,
+      "title": "Carbide Endmill 2 Flute D0.4*50L*d4 55 HRC (Black/Blue)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.4*50L*d4*2F 55 HRC (Black/Blue coated)",
+      "variantId": 8158
+    },
+    {
+      "size": "D0.4×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 330,
+      "title": "Carbide Endmill 2 Flute D0.4*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.4*50L*d4*2F 55HRC Copper Red Nobe",
+      "variantId": 8162
+    },
+    {
+      "size": "D0.5×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 2 Flute D0.5*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.5*50L*d4*2F 55HRC Copper Standard\nCarbide Endmill 2 Flute D0.5*50L*d4 55 HRC\nCarbide Endmill D0.5*50L*d4*2F 55HRC Copper Red Nobe",
+      "variantId": 21
+    },
+    {
+      "size": "D0.8×50L×d4",
+      "option": "55 HRC",
+      "price": 342,
+      "title": "Carbide Endmill 2 Flute D0.8*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D0.8*50L*d4*2F 55 HRC (Black/Blue coated)\nCarbide Endmill 2 Flute D0.8*50L*d4 55 HRC\nCarbide Endmill D0.8*50L*d4*2F 55HRC Copper Standard\nCarbide Endmill 2 Flute D0.8*50L*d4 55 HRC\nCarbide Endmill D0.8*50L*d4*2F 55HRC Copper Red Nobe",
+      "variantId": 8156
+    },
+    {
+      "size": "D1.5×50L×d4",
+      "option": "55 HRC",
+      "price": 306,
+      "title": "Carbide Endmill 2 Flute D1.5*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1.5*50L*FL4*d4*2F 55HRC Copper Standard",
+      "variantId": 6583
+    }
+  ]
+}

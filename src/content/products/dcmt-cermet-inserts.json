@@ -1,0 +1,236 @@
+{
+  "name": "DCMT Cermet Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/dcmt-cermet-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1027,
+  "variants": [
+    {
+      "size": "070204",
+      "option": "MD BPS251 CDBP",
+      "price": 77,
+      "title": "DCMT 070204 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7113
+    },
+    {
+      "size": "070204",
+      "option": "MV LF6118 DESKAR",
+      "price": 94,
+      "title": "DCMT 070204 MV LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5915
+    },
+    {
+      "size": "070204",
+      "option": "MV STT70C",
+      "price": 107,
+      "title": "DCMT 070204 MV STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7883
+    },
+    {
+      "size": "070204",
+      "option": "MX BPC13K CDBP",
+      "price": 77,
+      "title": "DCMT 070204 MX BPC13K CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7123
+    },
+    {
+      "size": "070208",
+      "option": "MD BPS251 CDBP",
+      "price": 77,
+      "title": "DCMT 070208 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7114
+    },
+    {
+      "size": "070208",
+      "option": "MV LF6118 DESKAR",
+      "price": 94,
+      "title": "DCMT 070208 MV LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1755
+    },
+    {
+      "size": "11T304",
+      "option": "1HQ MC2010 (Cermet) METCERA",
+      "price": 151,
+      "title": "DCMT 11T304 1HQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5776
+    },
+    {
+      "size": "11T304",
+      "option": "5FG MC2010 (Cermet) METCERA",
+      "price": 151,
+      "title": "DCMT 11T304 5FG MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6417
+    },
+    {
+      "size": "11T304",
+      "option": "5G PV2110 (Cermet) METCERA",
+      "price": null,
+      "title": "DCMT 11T304 5G PV2110 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6419
+    },
+    {
+      "size": "11T304",
+      "option": "LF3018 DESKAR",
+      "price": 175,
+      "title": "DCMT 11T304 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6011
+    },
+    {
+      "size": "11T304",
+      "option": "LF6018 DESKAR",
+      "price": 175,
+      "title": "DCMT 11T304 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6005
+    },
+    {
+      "size": "11T304",
+      "option": "LF6118 DESKAR",
+      "price": 175,
+      "title": "DCMT 11T304 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1756
+    },
+    {
+      "size": "11T304",
+      "option": "MD BPS251 CDBP",
+      "price": 154,
+      "title": "DCMT 11T304 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7115
+    },
+    {
+      "size": "11T304",
+      "option": "MV LF6118 DESKAR",
+      "price": 175,
+      "title": "DCMT 11T304 MV LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6465
+    },
+    {
+      "size": "11T304",
+      "option": "MX BPC13K CDBP",
+      "price": 154,
+      "title": "DCMT 11T304 MX BPC13K CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7125
+    },
+    {
+      "size": "11T304",
+      "option": "STT60D",
+      "price": null,
+      "title": "DCMT 11T304 STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2439
+    },
+    {
+      "size": "11T304",
+      "option": "STT70C",
+      "price": 143,
+      "title": "DCMT 11T304 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7884
+    },
+    {
+      "size": "11T308",
+      "option": "1HQ MC2010 (Cermet) METCERA",
+      "price": null,
+      "title": "DCMT 11T308 1HQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6747
+    },
+    {
+      "size": "11T308",
+      "option": "5FG MC2010 (Cermet) METCERA",
+      "price": 151,
+      "title": "DCMT 11T308 5FG MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6418
+    },
+    {
+      "size": "11T308",
+      "option": "5FG PV2110 (Cermet) METCERA",
+      "price": null,
+      "title": "DCMT 11T308 5FG PV2110 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6420
+    },
+    {
+      "size": "11T308",
+      "option": "LF3018 DESKAR",
+      "price": 175,
+      "title": "DCMT 11T308 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6010
+    },
+    {
+      "size": "11T308",
+      "option": "LF6018 DESKAR",
+      "price": 175,
+      "title": "DCMT 11T308 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5916
+    },
+    {
+      "size": "11T308",
+      "option": "LF6118 DESKAR",
+      "price": 161,
+      "title": "DCMT 11T308 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1757
+    },
+    {
+      "size": "11T308",
+      "option": "MD BPS251 CDBP",
+      "price": 154,
+      "title": "DCMT 11T308 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7116
+    },
+    {
+      "size": "11T308",
+      "option": "STT70C",
+      "price": 175,
+      "title": "DCMT 11T308 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7885
+    }
+  ]
+}

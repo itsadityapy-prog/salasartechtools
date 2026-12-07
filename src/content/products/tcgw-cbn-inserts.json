@@ -1,0 +1,20 @@
+{
+  "name": "TCGW CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tcgw-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1087,
+  "variants": [
+    {
+      "size": "090204",
+      "option": "",
+      "price": 930,
+      "title": "CBN TCGW 090204",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5943
+    }
+  ]
+}

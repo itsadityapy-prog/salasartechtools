@@ -1,0 +1,137 @@
+{
+  "name": "ER Collets",
+  "category": "Tool Holding",
+  "type": "ER Collets",
+  "photo": "/img/products/er-collets/photo.jpg",
+  "description": "ER spring collets for milling chucks, CNC spindles and lathes. Pick the collet series (ER8 to ER40) and the bore range, then tell us the exact bore diameter in your WhatsApp message.",
+  "alsoListedIn": [],
+  "productId": 1147,
+  "variants": [
+    {
+      "size": "ER8",
+      "option": "1 mm – 2.5 mm",
+      "price": 390,
+      "title": "ER8 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20071
+    },
+    {
+      "size": "ER8",
+      "option": "3 mm & above",
+      "price": 340,
+      "title": "ER8 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20078
+    },
+    {
+      "size": "ER11",
+      "option": "1 mm – 2.5 mm",
+      "price": 310,
+      "title": "ER11 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20072
+    },
+    {
+      "size": "ER11",
+      "option": "3 mm & above",
+      "price": 260,
+      "title": "ER11 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20079
+    },
+    {
+      "size": "ER16",
+      "option": "1 mm – 2.5 mm",
+      "price": 260,
+      "title": "ER16 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20073
+    },
+    {
+      "size": "ER16",
+      "option": "3 mm & above",
+      "price": 220,
+      "title": "ER16 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20080
+    },
+    {
+      "size": "ER20",
+      "option": "1 mm – 2.5 mm",
+      "price": 300,
+      "title": "ER20 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20074
+    },
+    {
+      "size": "ER20",
+      "option": "3 mm & above",
+      "price": 250,
+      "title": "ER20 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20081
+    },
+    {
+      "size": "ER25",
+      "option": "1 mm – 2.5 mm",
+      "price": 310,
+      "title": "ER25 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20075
+    },
+    {
+      "size": "ER25",
+      "option": "3 mm & above",
+      "price": 260,
+      "title": "ER25 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20082
+    },
+    {
+      "size": "ER32",
+      "option": "1 mm – 2.5 mm",
+      "price": 380,
+      "title": "ER32 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20076
+    },
+    {
+      "size": "ER32",
+      "option": "3 mm & above",
+      "price": 320,
+      "title": "ER32 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20083
+    },
+    {
+      "size": "ER40",
+      "option": "1 mm – 2.5 mm",
+      "price": 520,
+      "title": "ER40 Collet (1 mm – 2.5 mm bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20077
+    },
+    {
+      "size": "ER40",
+      "option": "3 mm & above",
+      "price": 450,
+      "title": "ER40 Collet (3 mm & above bore)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20084
+    }
+  ]
+}

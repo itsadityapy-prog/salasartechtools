@@ -1,0 +1,2306 @@
+{
+  "name": "U-Drill – ChuanRun (SPMG inserts)",
+  "category": "Drilling",
+  "type": "U-Drills",
+  "photo": "/img/products/u-drill-chuanrun-spmg-inserts/photo.jpg",
+  "description": "Drills and reamers for accurate, high-feed holes on CNC machines.",
+  "alsoListedIn": [],
+  "productId": 1141,
+  "variants": [
+    {
+      "size": "Ø8",
+      "option": "2D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 2D Ø8 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 8 ChuanRun",
+      "variantId": 6128
+    },
+    {
+      "size": "Ø8",
+      "option": "3D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 3D Ø8 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 8 ChuanRun",
+      "variantId": 6211
+    },
+    {
+      "size": "Ø8",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø8 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 8 ChuanRun",
+      "variantId": 6293
+    },
+    {
+      "size": "Ø8.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø8.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 8.5 ChuanRun",
+      "variantId": 6129
+    },
+    {
+      "size": "Ø8.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø8.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 8.5 ChuanRun",
+      "variantId": 6212
+    },
+    {
+      "size": "Ø8.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø8.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 8.5 ChuanRun",
+      "variantId": 6294
+    },
+    {
+      "size": "Ø9",
+      "option": "2D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 2D Ø9 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 9 ChuanRun",
+      "variantId": 6130
+    },
+    {
+      "size": "Ø9",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø9 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 9 ChuanRun",
+      "variantId": 6213
+    },
+    {
+      "size": "Ø9",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø9 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 9 ChuanRun",
+      "variantId": 6295
+    },
+    {
+      "size": "Ø9.5",
+      "option": "2D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 2D Ø9.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 9.5 ChuanRun",
+      "variantId": 6131
+    },
+    {
+      "size": "Ø9.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø9.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 9.5 ChuanRun",
+      "variantId": 6214
+    },
+    {
+      "size": "Ø9.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø9.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 9.5 ChuanRun",
+      "variantId": 6296
+    },
+    {
+      "size": "Ø10",
+      "option": "2D",
+      "price": 1320,
+      "title": "U-Drill ChuanRun SPMG 2D Ø10 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 10 ChuanRun",
+      "variantId": 6132
+    },
+    {
+      "size": "Ø10",
+      "option": "3D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 3D Ø10 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 10 ChuanRun",
+      "variantId": 6215
+    },
+    {
+      "size": "Ø10",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø10 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 10 ChuanRun",
+      "variantId": 6297
+    },
+    {
+      "size": "Ø10.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø10.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 10.5 ChuanRun",
+      "variantId": 6133
+    },
+    {
+      "size": "Ø10.5",
+      "option": "3D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 3D Ø10.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 10.5 ChuanRun",
+      "variantId": 6216
+    },
+    {
+      "size": "Ø10.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø10.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 10.5 ChuanRun",
+      "variantId": 6298
+    },
+    {
+      "size": "Ø11",
+      "option": "2D",
+      "price": 1320,
+      "title": "U-Drill ChuanRun SPMG 2D Ø11 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 11 ChuanRun",
+      "variantId": 6134
+    },
+    {
+      "size": "Ø11",
+      "option": "3D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 3D Ø11 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 11 ChuanRun",
+      "variantId": 6217
+    },
+    {
+      "size": "Ø11",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø11 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 11 ChuanRun",
+      "variantId": 6299
+    },
+    {
+      "size": "Ø11.5",
+      "option": "2D",
+      "price": 1320,
+      "title": "U-Drill ChuanRun SPMG 2D Ø11.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 11.5 ChuanRun",
+      "variantId": 6135
+    },
+    {
+      "size": "Ø11.5",
+      "option": "3D",
+      "price": 1650,
+      "title": "U-Drill ChuanRun SPMG 3D Ø11.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 11.5 ChuanRun",
+      "variantId": 6218
+    },
+    {
+      "size": "Ø11.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø11.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 11.5 ChuanRun",
+      "variantId": 6300
+    },
+    {
+      "size": "Ø12",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø12 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 12 ChuanRun",
+      "variantId": 6136
+    },
+    {
+      "size": "Ø12",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø12 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 12 ChuanRun",
+      "variantId": 6219
+    },
+    {
+      "size": "Ø12",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø12 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 12 ChuanRun",
+      "variantId": 6301
+    },
+    {
+      "size": "Ø12.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø12.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 12.5 ChuanRun",
+      "variantId": 6137
+    },
+    {
+      "size": "Ø12.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø12.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 12.5 ChuanRun",
+      "variantId": 6220
+    },
+    {
+      "size": "Ø12.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø12.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 12.5 ChuanRun",
+      "variantId": 6302
+    },
+    {
+      "size": "Ø13",
+      "option": "2D",
+      "price": 787,
+      "title": "U-Drill ChuanRun SPMG 2D Ø13 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 13 ChuanRun",
+      "variantId": 6138
+    },
+    {
+      "size": "Ø13",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø13 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 13 ChuanRun",
+      "variantId": 6221
+    },
+    {
+      "size": "Ø13",
+      "option": "4D",
+      "price": 930,
+      "title": "U-Drill ChuanRun SPMG 4D Ø13 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 13 ChuanRun",
+      "variantId": 6303
+    },
+    {
+      "size": "Ø13.5",
+      "option": "2D",
+      "price": 817,
+      "title": "U-Drill ChuanRun SPMG 2D Ø13.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 13.5 ChuanRun",
+      "variantId": 6139
+    },
+    {
+      "size": "Ø13.5",
+      "option": "3D",
+      "price": 630,
+      "title": "U-Drill ChuanRun SPMG 3D Ø13.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 13.5 WEILA\nU-Drill ChuanRun SPMG 3D Ø13.5 mm\nUdrill SP 3D 13.5 ChuanRun",
+      "variantId": 8362
+    },
+    {
+      "size": "Ø13.5",
+      "option": "4D",
+      "price": 965,
+      "title": "U-Drill ChuanRun SPMG 4D Ø13.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 13.5 ChuanRun",
+      "variantId": 6304
+    },
+    {
+      "size": "Ø14",
+      "option": "2D",
+      "price": 847,
+      "title": "U-Drill ChuanRun SPMG 2D Ø14 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 14 ChuanRun",
+      "variantId": 6140
+    },
+    {
+      "size": "Ø14",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø14 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 14 ChuanRun",
+      "variantId": 6223
+    },
+    {
+      "size": "Ø14",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø14 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 14 ChuanRun",
+      "variantId": 6305
+    },
+    {
+      "size": "Ø14.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø14.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 14.5 ChuanRun",
+      "variantId": 6141
+    },
+    {
+      "size": "Ø14.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø14.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 14.5 ChuanRun",
+      "variantId": 6224
+    },
+    {
+      "size": "Ø14.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø14.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 14.5 ChuanRun",
+      "variantId": 6306
+    },
+    {
+      "size": "Ø15",
+      "option": "2D",
+      "price": 908,
+      "title": "U-Drill ChuanRun SPMG 2D Ø15 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 15 ChuanRun",
+      "variantId": 6142
+    },
+    {
+      "size": "Ø15",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø15 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 15 ChuanRun",
+      "variantId": 6225
+    },
+    {
+      "size": "Ø15",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø15 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 15 ChuanRun",
+      "variantId": 6307
+    },
+    {
+      "size": "Ø15.5",
+      "option": "2D",
+      "price": 938,
+      "title": "U-Drill ChuanRun SPMG 2D Ø15.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 15.5 ChuanRun",
+      "variantId": 6143
+    },
+    {
+      "size": "Ø15.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø15.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 15.5 ChuanRun",
+      "variantId": 6226
+    },
+    {
+      "size": "Ø15.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø15.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 15.5 ChuanRun",
+      "variantId": 6308
+    },
+    {
+      "size": "Ø16",
+      "option": "2D",
+      "price": 968,
+      "title": "U-Drill ChuanRun SPMG 2D Ø16 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 16 ChuanRun",
+      "variantId": 6144
+    },
+    {
+      "size": "Ø16",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø16 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 16 ChuanRun",
+      "variantId": 6227
+    },
+    {
+      "size": "Ø16",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø16 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 16 ChuanRun",
+      "variantId": 6309
+    },
+    {
+      "size": "Ø16.5",
+      "option": "2D",
+      "price": 998,
+      "title": "U-Drill ChuanRun SPMG 2D Ø16.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 16.5 ChuanRun",
+      "variantId": 6145
+    },
+    {
+      "size": "Ø16.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø16.5 mm",
+      "isNew": false,
+      "oldTitles": "UDrill SP 3D 16.5 ChuanRun",
+      "variantId": 6117
+    },
+    {
+      "size": "Ø16.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø16.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 16.5 ChuanRun",
+      "variantId": 6310
+    },
+    {
+      "size": "Ø17",
+      "option": "2D",
+      "price": 1029,
+      "title": "U-Drill ChuanRun SPMG 2D Ø17 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 17 ChuanRun",
+      "variantId": 6146
+    },
+    {
+      "size": "Ø17",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø17 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 17 ChuanRun",
+      "variantId": 6228
+    },
+    {
+      "size": "Ø17",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø17 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 17 ChuanRun",
+      "variantId": 6311
+    },
+    {
+      "size": "Ø17.5",
+      "option": "2D",
+      "price": 1059,
+      "title": "U-Drill ChuanRun SPMG 2D Ø17.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 17.5 ChuanRun",
+      "variantId": 6147
+    },
+    {
+      "size": "Ø17.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø17.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 17.5 ChuanRun",
+      "variantId": 6229
+    },
+    {
+      "size": "Ø17.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø17.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 17.5 ChuanRun",
+      "variantId": 6312
+    },
+    {
+      "size": "Ø18",
+      "option": "2D",
+      "price": 1089,
+      "title": "U-Drill ChuanRun SPMG 2D Ø18 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 18 ChuanRun",
+      "variantId": 6148
+    },
+    {
+      "size": "Ø18",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø18 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 18 ChuanRun",
+      "variantId": 6230
+    },
+    {
+      "size": "Ø18",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø18 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 18 ChuanRun",
+      "variantId": 6313
+    },
+    {
+      "size": "Ø18.5",
+      "option": "2D",
+      "price": 1119,
+      "title": "U-Drill ChuanRun SPMG 2D Ø18.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 18.5 ChuanRun",
+      "variantId": 6149
+    },
+    {
+      "size": "Ø18.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø18.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 18.5 ChuanRun",
+      "variantId": 6231
+    },
+    {
+      "size": "Ø18.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø18.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 18.5 ChuanRun",
+      "variantId": 6314
+    },
+    {
+      "size": "Ø19",
+      "option": "2D",
+      "price": 1150,
+      "title": "U-Drill ChuanRun SPMG 2D Ø19 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 19 ChuanRun",
+      "variantId": 6150
+    },
+    {
+      "size": "Ø19",
+      "option": "3D",
+      "price": 1150,
+      "title": "U-Drill ChuanRun SPMG 3D Ø19 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 19 ChuanRun",
+      "variantId": 6232
+    },
+    {
+      "size": "Ø19",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø19 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 19 ChuanRun",
+      "variantId": 6315
+    },
+    {
+      "size": "Ø19.5",
+      "option": "2D",
+      "price": 1180,
+      "title": "U-Drill ChuanRun SPMG 2D Ø19.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 19.5 ChuanRun",
+      "variantId": 6151
+    },
+    {
+      "size": "Ø19.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø19.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 19.5 ChuanRun",
+      "variantId": 6233
+    },
+    {
+      "size": "Ø19.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø19.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 19.5 ChuanRun",
+      "variantId": 6316
+    },
+    {
+      "size": "Ø20",
+      "option": "2D",
+      "price": 1210,
+      "title": "U-Drill ChuanRun SPMG 2D Ø20 mm",
+      "isNew": false,
+      "oldTitles": "UDrill SP 2D 20 ChuanRun",
+      "variantId": 6119
+    },
+    {
+      "size": "Ø20",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø20 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 20 ChuanRun",
+      "variantId": 6234
+    },
+    {
+      "size": "Ø20",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø20 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 20 ChuanRun",
+      "variantId": 6317
+    },
+    {
+      "size": "Ø20.5",
+      "option": "2D",
+      "price": 1240,
+      "title": "U-Drill ChuanRun SPMG 2D Ø20.5 mm",
+      "isNew": false,
+      "oldTitles": "UDrill SP 2D 20.5 ChuanRun",
+      "variantId": 6118
+    },
+    {
+      "size": "Ø20.5",
+      "option": "3D",
+      "price": 1240,
+      "title": "U-Drill ChuanRun SPMG 3D Ø20.5 mm",
+      "isNew": false,
+      "oldTitles": "UDrill SP 3D 20.5 ChuanRun",
+      "variantId": 3277
+    },
+    {
+      "size": "Ø20.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø20.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 20.5 ChuanRun",
+      "variantId": 6318
+    },
+    {
+      "size": "Ø21",
+      "option": "2D",
+      "price": 1271,
+      "title": "U-Drill ChuanRun SPMG 2D Ø21 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 21 ChuanRun",
+      "variantId": 6152
+    },
+    {
+      "size": "Ø21",
+      "option": "3D",
+      "price": 1271,
+      "title": "U-Drill ChuanRun SPMG 3D Ø21 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 21 ChuanRun",
+      "variantId": 6235
+    },
+    {
+      "size": "Ø21",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø21 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 21 ChuanRun",
+      "variantId": 6319
+    },
+    {
+      "size": "Ø21.5",
+      "option": "2D",
+      "price": 1301,
+      "title": "U-Drill ChuanRun SPMG 2D Ø21.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 21.5 ChuanRun",
+      "variantId": 6153
+    },
+    {
+      "size": "Ø21.5",
+      "option": "3D",
+      "price": 1301,
+      "title": "U-Drill ChuanRun SPMG 3D Ø21.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 21.5 ChuanRun",
+      "variantId": 6236
+    },
+    {
+      "size": "Ø21.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø21.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 21.5 ChuanRun",
+      "variantId": 6320
+    },
+    {
+      "size": "Ø22",
+      "option": "2D",
+      "price": 1331,
+      "title": "U-Drill ChuanRun SPMG 2D Ø22 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 22 ChuanRun",
+      "variantId": 6154
+    },
+    {
+      "size": "Ø22",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø22 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 22 ChuanRun",
+      "variantId": 6237
+    },
+    {
+      "size": "Ø22",
+      "option": "4D",
+      "price": 1573,
+      "title": "U-Drill ChuanRun SPMG 4D Ø22 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 22 ChuanRun",
+      "variantId": 6321
+    },
+    {
+      "size": "Ø22.5",
+      "option": "2D",
+      "price": 1361,
+      "title": "U-Drill ChuanRun SPMG 2D Ø22.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 22.5 ChuanRun",
+      "variantId": 6155
+    },
+    {
+      "size": "Ø22.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø22.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 22.5 ChuanRun",
+      "variantId": 6238
+    },
+    {
+      "size": "Ø22.5",
+      "option": "4D",
+      "price": 1609,
+      "title": "U-Drill ChuanRun SPMG 4D Ø22.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 22.5 ChuanRun",
+      "variantId": 6322
+    },
+    {
+      "size": "Ø23",
+      "option": "2D",
+      "price": 1392,
+      "title": "U-Drill ChuanRun SPMG 2D Ø23 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 23 ChuanRun",
+      "variantId": 6156
+    },
+    {
+      "size": "Ø23",
+      "option": "3D",
+      "price": 1392,
+      "title": "U-Drill ChuanRun SPMG 3D Ø23 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 23 ChuanRun",
+      "variantId": 6888
+    },
+    {
+      "size": "Ø23",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø23 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 23 ChuanRun",
+      "variantId": 6323
+    },
+    {
+      "size": "Ø23.5",
+      "option": "2D",
+      "price": 1422,
+      "title": "U-Drill ChuanRun SPMG 2D Ø23.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 23.5 ChuanRun",
+      "variantId": 6157
+    },
+    {
+      "size": "Ø23.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø23.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 23.5 ChuanRun",
+      "variantId": 6239
+    },
+    {
+      "size": "Ø23.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø23.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 23.5 ChuanRun",
+      "variantId": 6324
+    },
+    {
+      "size": "Ø24",
+      "option": "2D",
+      "price": 1452,
+      "title": "U-Drill ChuanRun SPMG 2D Ø24 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 24 ChuanRun",
+      "variantId": 6158
+    },
+    {
+      "size": "Ø24",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø24 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 24 ChuanRun",
+      "variantId": 6240
+    },
+    {
+      "size": "Ø24",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø24 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 24 ChuanRun",
+      "variantId": 6325
+    },
+    {
+      "size": "Ø24.5",
+      "option": "2D",
+      "price": 1482,
+      "title": "U-Drill ChuanRun SPMG 2D Ø24.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 24.5 ChuanRun",
+      "variantId": 6159
+    },
+    {
+      "size": "Ø24.5",
+      "option": "3D",
+      "price": 1482,
+      "title": "U-Drill ChuanRun SPMG 3D Ø24.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 24.5 ChuanRun",
+      "variantId": 6241
+    },
+    {
+      "size": "Ø24.5",
+      "option": "4D",
+      "price": 1752,
+      "title": "U-Drill ChuanRun SPMG 4D Ø24.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 24.5 ChuanRun",
+      "variantId": 6326
+    },
+    {
+      "size": "Ø25",
+      "option": "2D",
+      "price": 1513,
+      "title": "U-Drill ChuanRun SPMG 2D Ø25 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 25 ChuanRun",
+      "variantId": 6160
+    },
+    {
+      "size": "Ø25",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø25 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 25 ChuanRun",
+      "variantId": 6242
+    },
+    {
+      "size": "Ø25",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø25 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 25 ChuanRun",
+      "variantId": 6327
+    },
+    {
+      "size": "Ø25.5",
+      "option": "2D",
+      "price": 1543,
+      "title": "U-Drill ChuanRun SPMG 2D Ø25.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 25.5 ChuanRun",
+      "variantId": 6161
+    },
+    {
+      "size": "Ø25.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø25.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 25.5 ChuanRun",
+      "variantId": 6243
+    },
+    {
+      "size": "Ø25.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø25.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 25.5 ChuanRun",
+      "variantId": 6328
+    },
+    {
+      "size": "Ø26",
+      "option": "2D",
+      "price": 1573,
+      "title": "U-Drill ChuanRun SPMG 2D Ø26 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 26 ChuanRun",
+      "variantId": 6162
+    },
+    {
+      "size": "Ø26",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø26 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 26 ChuanRun",
+      "variantId": 6244
+    },
+    {
+      "size": "Ø26",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø26 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 26 ChuanRun",
+      "variantId": 6329
+    },
+    {
+      "size": "Ø26.5",
+      "option": "2D",
+      "price": 1603,
+      "title": "U-Drill ChuanRun SPMG 2D Ø26.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 26.5 ChuanRun",
+      "variantId": 6163
+    },
+    {
+      "size": "Ø26.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø26.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 26.5 ChuanRun",
+      "variantId": 6245
+    },
+    {
+      "size": "Ø26.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø26.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 26.5 ChuanRun",
+      "variantId": 6330
+    },
+    {
+      "size": "Ø27",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø27 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 27 ChuanRun",
+      "variantId": 6164
+    },
+    {
+      "size": "Ø27",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø27 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 27 ChuanRun",
+      "variantId": 6246
+    },
+    {
+      "size": "Ø27",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø27 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 27 ChuanRun",
+      "variantId": 6331
+    },
+    {
+      "size": "Ø27.5",
+      "option": "2D",
+      "price": 1664,
+      "title": "U-Drill ChuanRun SPMG 2D Ø27.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 27.5 ChuanRun",
+      "variantId": 6165
+    },
+    {
+      "size": "Ø27.5",
+      "option": "3D",
+      "price": 1664,
+      "title": "U-Drill ChuanRun SPMG 3D Ø27.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 27.5 ChuanRun",
+      "variantId": 6247
+    },
+    {
+      "size": "Ø27.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø27.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 27.5 ChuanRun",
+      "variantId": 6332
+    },
+    {
+      "size": "Ø28",
+      "option": "2D",
+      "price": 1694,
+      "title": "U-Drill ChuanRun SPMG 2D Ø28 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 28 ChuanRun",
+      "variantId": 6166
+    },
+    {
+      "size": "Ø28",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø28 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 28 ChuanRun",
+      "variantId": 6248
+    },
+    {
+      "size": "Ø28",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø28 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 28 ChuanRun",
+      "variantId": 6333
+    },
+    {
+      "size": "Ø28.5",
+      "option": "2D",
+      "price": 1724,
+      "title": "U-Drill ChuanRun SPMG 2D Ø28.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 28.5 ChuanRun",
+      "variantId": 6167
+    },
+    {
+      "size": "Ø28.5",
+      "option": "3D",
+      "price": 1724,
+      "title": "U-Drill ChuanRun SPMG 3D Ø28.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 28.5 ChuanRun",
+      "variantId": 6249
+    },
+    {
+      "size": "Ø28.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø28.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 28.5 ChuanRun",
+      "variantId": 6334
+    },
+    {
+      "size": "Ø29",
+      "option": "2D",
+      "price": 1755,
+      "title": "U-Drill ChuanRun SPMG 2D Ø29 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 29 ChuanRun",
+      "variantId": 6168
+    },
+    {
+      "size": "Ø29",
+      "option": "3D",
+      "price": 1755,
+      "title": "U-Drill ChuanRun SPMG 3D Ø29 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 29 ChuanRun",
+      "variantId": 6250
+    },
+    {
+      "size": "Ø29",
+      "option": "4D",
+      "price": 2074,
+      "title": "U-Drill ChuanRun SPMG 4D Ø29 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 29 ChuanRun",
+      "variantId": 6335
+    },
+    {
+      "size": "Ø29.5",
+      "option": "2D",
+      "price": 1785,
+      "title": "U-Drill ChuanRun SPMG 2D Ø29.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 29.5 ChuanRun",
+      "variantId": 6169
+    },
+    {
+      "size": "Ø29.5",
+      "option": "3D",
+      "price": 1785,
+      "title": "U-Drill ChuanRun SPMG 3D Ø29.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 29.5 ChuanRun",
+      "variantId": 6251
+    },
+    {
+      "size": "Ø29.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø29.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 29.5 ChuanRun",
+      "variantId": 6336
+    },
+    {
+      "size": "Ø30",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø30 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 30 ChuanRun",
+      "variantId": 6170
+    },
+    {
+      "size": "Ø30",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø30 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 30 ChuanRun",
+      "variantId": 6252
+    },
+    {
+      "size": "Ø30",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø30 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 30 ChuanRun",
+      "variantId": 6337
+    },
+    {
+      "size": "Ø30.5",
+      "option": "2D",
+      "price": 1845,
+      "title": "U-Drill ChuanRun SPMG 2D Ø30.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 30.5 ChuanRun",
+      "variantId": 6171
+    },
+    {
+      "size": "Ø30.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø30.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 30.5 ChuanRun",
+      "variantId": 6253
+    },
+    {
+      "size": "Ø30.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø30.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 30.5 ChuanRun",
+      "variantId": 6338
+    },
+    {
+      "size": "Ø31",
+      "option": "2D",
+      "price": 1876,
+      "title": "U-Drill ChuanRun SPMG 2D Ø31 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 31 ChuanRun",
+      "variantId": 6172
+    },
+    {
+      "size": "Ø31",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø31 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 31 ChuanRun",
+      "variantId": 6254
+    },
+    {
+      "size": "Ø31",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø31 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 31 ChuanRun",
+      "variantId": 6339
+    },
+    {
+      "size": "Ø31.5",
+      "option": "2D",
+      "price": 1906,
+      "title": "U-Drill ChuanRun SPMG 2D Ø31.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 31.5 ChuanRun",
+      "variantId": 6173
+    },
+    {
+      "size": "Ø31.5",
+      "option": "3D",
+      "price": 1906,
+      "title": "U-Drill ChuanRun SPMG 3D Ø31.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 31.5 ChuanRun",
+      "variantId": 6255
+    },
+    {
+      "size": "Ø31.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø31.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 31.5 ChuanRun",
+      "variantId": 6340
+    },
+    {
+      "size": "Ø32",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø32 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 32 ChuanRun",
+      "variantId": 6174
+    },
+    {
+      "size": "Ø32",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø32 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 32 ChuanRun",
+      "variantId": 6256
+    },
+    {
+      "size": "Ø32",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø32 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 32 ChuanRun",
+      "variantId": 6341
+    },
+    {
+      "size": "Ø32.5",
+      "option": "2D",
+      "price": 1966,
+      "title": "U-Drill ChuanRun SPMG 2D Ø32.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 32.5 ChuanRun",
+      "variantId": 6175
+    },
+    {
+      "size": "Ø32.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø32.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 32.5 ChuanRun",
+      "variantId": 6257
+    },
+    {
+      "size": "Ø32.5",
+      "option": "4D",
+      "price": 2324,
+      "title": "U-Drill ChuanRun SPMG 4D Ø32.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 32.5 ChuanRun",
+      "variantId": 6342
+    },
+    {
+      "size": "Ø33",
+      "option": "2D",
+      "price": 1997,
+      "title": "U-Drill ChuanRun SPMG 2D Ø33 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 33 ChuanRun",
+      "variantId": 6176
+    },
+    {
+      "size": "Ø33",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø33 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 33 ChuanRun",
+      "variantId": 6258
+    },
+    {
+      "size": "Ø33",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø33 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 33 ChuanRun",
+      "variantId": 6343
+    },
+    {
+      "size": "Ø33.5",
+      "option": "2D",
+      "price": 2027,
+      "title": "U-Drill ChuanRun SPMG 2D Ø33.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 33.5 ChuanRun",
+      "variantId": 6177
+    },
+    {
+      "size": "Ø33.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø33.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 33.5 ChuanRun",
+      "variantId": 6259
+    },
+    {
+      "size": "Ø33.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø33.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 33.5 ChuanRun",
+      "variantId": 6344
+    },
+    {
+      "size": "Ø34",
+      "option": "2D",
+      "price": 2057,
+      "title": "U-Drill ChuanRun SPMG 2D Ø34 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 34 ChuanRun",
+      "variantId": 6178
+    },
+    {
+      "size": "Ø34",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø34 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 34 ChuanRun",
+      "variantId": 6260
+    },
+    {
+      "size": "Ø34",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø34 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 34 ChuanRun",
+      "variantId": 6345
+    },
+    {
+      "size": "Ø34.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø34.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 34.5 ChuanRun",
+      "variantId": 6179
+    },
+    {
+      "size": "Ø34.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø34.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 34.5 ChuanRun",
+      "variantId": 6261
+    },
+    {
+      "size": "Ø34.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø34.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 34.5 ChuanRun",
+      "variantId": 6346
+    },
+    {
+      "size": "Ø35",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø35 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 35 ChuanRun",
+      "variantId": 6180
+    },
+    {
+      "size": "Ø35",
+      "option": "3D",
+      "price": 2118,
+      "title": "U-Drill ChuanRun SPMG 3D Ø35 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 35 ChuanRun",
+      "variantId": 6262
+    },
+    {
+      "size": "Ø35",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø35 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 35 ChuanRun",
+      "variantId": 6347
+    },
+    {
+      "size": "Ø35.5",
+      "option": "2D",
+      "price": 2148,
+      "title": "U-Drill ChuanRun SPMG 2D Ø35.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 35.5 ChuanRun",
+      "variantId": 6181
+    },
+    {
+      "size": "Ø35.5",
+      "option": "3D",
+      "price": 2148,
+      "title": "U-Drill ChuanRun SPMG 3D Ø35.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 35.5 ChuanRun",
+      "variantId": 6263
+    },
+    {
+      "size": "Ø35.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø35.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 35.5 ChuanRun",
+      "variantId": 6348
+    },
+    {
+      "size": "Ø36",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø36 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 36 ChuanRun",
+      "variantId": 6182
+    },
+    {
+      "size": "Ø36",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø36 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 36 ChuanRun",
+      "variantId": 6264
+    },
+    {
+      "size": "Ø36",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø36 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 36 ChuanRun",
+      "variantId": 6349
+    },
+    {
+      "size": "Ø36.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø36.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 36.5 ChuanRun",
+      "variantId": 6183
+    },
+    {
+      "size": "Ø36.5",
+      "option": "3D",
+      "price": 2208,
+      "title": "U-Drill ChuanRun SPMG 3D Ø36.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 36.5 ChuanRun",
+      "variantId": 6265
+    },
+    {
+      "size": "Ø36.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø36.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 36.5 ChuanRun",
+      "variantId": 6350
+    },
+    {
+      "size": "Ø37",
+      "option": "2D",
+      "price": 2239,
+      "title": "U-Drill ChuanRun SPMG 2D Ø37 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 37 ChuanRun",
+      "variantId": 6184
+    },
+    {
+      "size": "Ø37",
+      "option": "3D",
+      "price": 2239,
+      "title": "U-Drill ChuanRun SPMG 3D Ø37 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 37 ChuanRun",
+      "variantId": 6266
+    },
+    {
+      "size": "Ø37",
+      "option": "4D",
+      "price": 2646,
+      "title": "U-Drill ChuanRun SPMG 4D Ø37 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 37 ChuanRun",
+      "variantId": 6351
+    },
+    {
+      "size": "Ø37.5",
+      "option": "2D",
+      "price": 2269,
+      "title": "U-Drill ChuanRun SPMG 2D Ø37.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 37.5 ChuanRun",
+      "variantId": 6185
+    },
+    {
+      "size": "Ø37.5",
+      "option": "3D",
+      "price": 2269,
+      "title": "U-Drill ChuanRun SPMG 3D Ø37.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 37.5 ChuanRun",
+      "variantId": 6267
+    },
+    {
+      "size": "Ø37.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø37.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 37.5 ChuanRun",
+      "variantId": 6352
+    },
+    {
+      "size": "Ø38",
+      "option": "2D",
+      "price": 2299,
+      "title": "U-Drill ChuanRun SPMG 2D Ø38 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 38 ChuanRun",
+      "variantId": 6186
+    },
+    {
+      "size": "Ø38",
+      "option": "3D",
+      "price": 2299,
+      "title": "U-Drill ChuanRun SPMG 3D Ø38 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 38 ChuanRun",
+      "variantId": 6268
+    },
+    {
+      "size": "Ø38",
+      "option": "4D",
+      "price": 2717,
+      "title": "U-Drill ChuanRun SPMG 4D Ø38 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 38 ChuanRun",
+      "variantId": 6353
+    },
+    {
+      "size": "Ø38.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø38.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 38.5 ChuanRun",
+      "variantId": 6187
+    },
+    {
+      "size": "Ø38.5",
+      "option": "3D",
+      "price": 2329,
+      "title": "U-Drill ChuanRun SPMG 3D Ø38.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 38.5 ChuanRun",
+      "variantId": 6269
+    },
+    {
+      "size": "Ø38.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø38.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 38.5 ChuanRun",
+      "variantId": 6354
+    },
+    {
+      "size": "Ø39",
+      "option": "2D",
+      "price": 2360,
+      "title": "U-Drill ChuanRun SPMG 2D Ø39 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 39 ChuanRun",
+      "variantId": 6188
+    },
+    {
+      "size": "Ø39",
+      "option": "3D",
+      "price": 2360,
+      "title": "U-Drill ChuanRun SPMG 3D Ø39 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 39 ChuanRun",
+      "variantId": 6270
+    },
+    {
+      "size": "Ø39",
+      "option": "4D",
+      "price": 2789,
+      "title": "U-Drill ChuanRun SPMG 4D Ø39 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 39 ChuanRun",
+      "variantId": 6355
+    },
+    {
+      "size": "Ø39.5",
+      "option": "2D",
+      "price": 2390,
+      "title": "U-Drill ChuanRun SPMG 2D Ø39.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 39.5 ChuanRun",
+      "variantId": 6189
+    },
+    {
+      "size": "Ø39.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø39.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 39.5 ChuanRun",
+      "variantId": 6271
+    },
+    {
+      "size": "Ø39.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø39.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 39.5 ChuanRun",
+      "variantId": 6356
+    },
+    {
+      "size": "Ø40",
+      "option": "2D",
+      "price": 2420,
+      "title": "U-Drill ChuanRun SPMG 2D Ø40 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 40 ChuanRun",
+      "variantId": 6190
+    },
+    {
+      "size": "Ø40",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø40 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 40 ChuanRun",
+      "variantId": 6272
+    },
+    {
+      "size": "Ø40",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø40 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 40 ChuanRun",
+      "variantId": 6357
+    },
+    {
+      "size": "Ø40.5",
+      "option": "2D",
+      "price": 2450,
+      "title": "U-Drill ChuanRun SPMG 2D Ø40.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 40.5 ChuanRun",
+      "variantId": 6191
+    },
+    {
+      "size": "Ø40.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø40.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 40.5 ChuanRun",
+      "variantId": 6273
+    },
+    {
+      "size": "Ø40.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø40.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 40.5 ChuanRun",
+      "variantId": 6358
+    },
+    {
+      "size": "Ø41",
+      "option": "2D",
+      "price": 2481,
+      "title": "U-Drill ChuanRun SPMG 2D Ø41 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 41 ChuanRun",
+      "variantId": 6192
+    },
+    {
+      "size": "Ø41",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø41 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 41 ChuanRun",
+      "variantId": 6274
+    },
+    {
+      "size": "Ø41",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø41 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 41 ChuanRun",
+      "variantId": 6359
+    },
+    {
+      "size": "Ø41.5",
+      "option": "2D",
+      "price": 2511,
+      "title": "U-Drill ChuanRun SPMG 2D Ø41.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 41.5 ChuanRun",
+      "variantId": 6193
+    },
+    {
+      "size": "Ø41.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø41.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 41.5 ChuanRun",
+      "variantId": 6275
+    },
+    {
+      "size": "Ø41.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø41.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 41.5 ChuanRun",
+      "variantId": 6360
+    },
+    {
+      "size": "Ø42",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø42 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 42 ChuanRun",
+      "variantId": 6194
+    },
+    {
+      "size": "Ø42",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø42 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 42 ChuanRun",
+      "variantId": 6276
+    },
+    {
+      "size": "Ø42",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø42 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 42 ChuanRun",
+      "variantId": 6361
+    },
+    {
+      "size": "Ø42.5",
+      "option": "2D",
+      "price": 2571,
+      "title": "U-Drill ChuanRun SPMG 2D Ø42.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 42.5 ChuanRun",
+      "variantId": 6195
+    },
+    {
+      "size": "Ø42.5",
+      "option": "3D",
+      "price": 2571,
+      "title": "U-Drill ChuanRun SPMG 3D Ø42.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 42.5 ChuanRun",
+      "variantId": 6277
+    },
+    {
+      "size": "Ø42.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø42.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 42.5 ChuanRun",
+      "variantId": 6362
+    },
+    {
+      "size": "Ø43",
+      "option": "2D",
+      "price": 2602,
+      "title": "U-Drill ChuanRun SPMG 2D Ø43 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 43 ChuanRun",
+      "variantId": 6196
+    },
+    {
+      "size": "Ø43",
+      "option": "3D",
+      "price": 2602,
+      "title": "U-Drill ChuanRun SPMG 3D Ø43 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 43 ChuanRun",
+      "variantId": 6278
+    },
+    {
+      "size": "Ø43",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø43 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 43 ChuanRun",
+      "variantId": 6363
+    },
+    {
+      "size": "Ø43.5",
+      "option": "2D",
+      "price": 2632,
+      "title": "U-Drill ChuanRun SPMG 2D Ø43.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 43.5 ChuanRun",
+      "variantId": 6197
+    },
+    {
+      "size": "Ø43.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø43.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 43.5 ChuanRun",
+      "variantId": 6279
+    },
+    {
+      "size": "Ø43.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø43.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 43.5 ChuanRun",
+      "variantId": 6364
+    },
+    {
+      "size": "Ø44",
+      "option": "2D",
+      "price": 2662,
+      "title": "U-Drill ChuanRun SPMG 2D Ø44 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 44 ChuanRun",
+      "variantId": 6198
+    },
+    {
+      "size": "Ø44",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø44 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 44 ChuanRun",
+      "variantId": 6280
+    },
+    {
+      "size": "Ø44",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø44 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 44 ChuanRun",
+      "variantId": 6365
+    },
+    {
+      "size": "Ø44.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø44.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 44.5 ChuanRun",
+      "variantId": 6199
+    },
+    {
+      "size": "Ø44.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø44.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 44.5 ChuanRun",
+      "variantId": 6281
+    },
+    {
+      "size": "Ø44.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø44.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 44.5 ChuanRun",
+      "variantId": 6366
+    },
+    {
+      "size": "Ø45",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø45 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 45 ChuanRun",
+      "variantId": 6200
+    },
+    {
+      "size": "Ø45",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø45 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 45 ChuanRun",
+      "variantId": 6282
+    },
+    {
+      "size": "Ø45",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø45 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 45 ChuanRun",
+      "variantId": 6367
+    },
+    {
+      "size": "Ø45.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø45.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 45.5 ChuanRun",
+      "variantId": 6201
+    },
+    {
+      "size": "Ø45.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø45.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 45.5 ChuanRun",
+      "variantId": 6283
+    },
+    {
+      "size": "Ø45.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø45.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 45.5 ChuanRun",
+      "variantId": 6368
+    },
+    {
+      "size": "Ø46",
+      "option": "2D",
+      "price": 2783,
+      "title": "U-Drill ChuanRun SPMG 2D Ø46 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 46 ChuanRun",
+      "variantId": 6202
+    },
+    {
+      "size": "Ø46",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø46 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 46 ChuanRun",
+      "variantId": 6284
+    },
+    {
+      "size": "Ø46",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø46 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 46 ChuanRun",
+      "variantId": 6369
+    },
+    {
+      "size": "Ø46.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø46.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 46.5 ChuanRun",
+      "variantId": 6203
+    },
+    {
+      "size": "Ø46.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø46.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 46.5 ChuanRun",
+      "variantId": 6285
+    },
+    {
+      "size": "Ø46.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø46.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 46.5 ChuanRun",
+      "variantId": 6370
+    },
+    {
+      "size": "Ø47",
+      "option": "2D",
+      "price": 2844,
+      "title": "U-Drill ChuanRun SPMG 2D Ø47 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 47 ChuanRun",
+      "variantId": 6204
+    },
+    {
+      "size": "Ø47",
+      "option": "3D",
+      "price": 2844,
+      "title": "U-Drill ChuanRun SPMG 3D Ø47 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 47 ChuanRun",
+      "variantId": 6286
+    },
+    {
+      "size": "Ø47",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø47 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 47 ChuanRun",
+      "variantId": 6371
+    },
+    {
+      "size": "Ø47.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø47.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 47.5 ChuanRun",
+      "variantId": 6205
+    },
+    {
+      "size": "Ø47.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø47.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 47.5",
+      "variantId": 6287
+    },
+    {
+      "size": "Ø47.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø47.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 47.5 ChuanRun",
+      "variantId": 6372
+    },
+    {
+      "size": "Ø48",
+      "option": "2D",
+      "price": 2904,
+      "title": "U-Drill ChuanRun SPMG 2D Ø48 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 48 ChuanRun",
+      "variantId": 6206
+    },
+    {
+      "size": "Ø48",
+      "option": "3D",
+      "price": 2904,
+      "title": "U-Drill ChuanRun SPMG 3D Ø48 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 48 ChuanRun",
+      "variantId": 6288
+    },
+    {
+      "size": "Ø48",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø48 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 48 ChuanRun",
+      "variantId": 6373
+    },
+    {
+      "size": "Ø48.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø48.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 48.5 ChuanRun",
+      "variantId": 6207
+    },
+    {
+      "size": "Ø48.5",
+      "option": "3D",
+      "price": 2934,
+      "title": "U-Drill ChuanRun SPMG 3D Ø48.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 48.5 ChuanRun",
+      "variantId": 6289
+    },
+    {
+      "size": "Ø48.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø48.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 48.5 ChuanRun",
+      "variantId": 6374
+    },
+    {
+      "size": "Ø49",
+      "option": "2D",
+      "price": 2965,
+      "title": "U-Drill ChuanRun SPMG 2D Ø49 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 49 ChuanRun",
+      "variantId": 6208
+    },
+    {
+      "size": "Ø49",
+      "option": "3D",
+      "price": 2965,
+      "title": "U-Drill ChuanRun SPMG 3D Ø49 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 49 ChuanRun",
+      "variantId": 6290
+    },
+    {
+      "size": "Ø49",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø49 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 49 ChuanRun",
+      "variantId": 6375
+    },
+    {
+      "size": "Ø49.5",
+      "option": "2D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 2D Ø49.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 49.5 ChuanRun",
+      "variantId": 6209
+    },
+    {
+      "size": "Ø49.5",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø49.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 49.5 ChuanRun",
+      "variantId": 6291
+    },
+    {
+      "size": "Ø49.5",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø49.5 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 49.5 ChuanRun",
+      "variantId": 6376
+    },
+    {
+      "size": "Ø50",
+      "option": "2D",
+      "price": 3025,
+      "title": "U-Drill ChuanRun SPMG 2D Ø50 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 2D 50 ChuanRun",
+      "variantId": 6210
+    },
+    {
+      "size": "Ø50",
+      "option": "3D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 3D Ø50 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 3D 50 ChuanRun",
+      "variantId": 6292
+    },
+    {
+      "size": "Ø50",
+      "option": "4D",
+      "price": null,
+      "title": "U-Drill ChuanRun SPMG 4D Ø50 mm",
+      "isNew": false,
+      "oldTitles": "Udrill SP 4D 50 ChuanRun",
+      "variantId": 6377
+    }
+  ]
+}

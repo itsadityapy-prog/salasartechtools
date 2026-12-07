@@ -1,0 +1,20 @@
+{
+  "name": "SEMT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/semt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1101,
+  "variants": [
+    {
+      "size": "13T3",
+      "option": "AG TN FM HS5130",
+      "price": 353,
+      "title": "SEMT 13T3 AG TN FM HS5130",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7768
+    }
+  ]
+}

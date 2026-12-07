@@ -1,0 +1,245 @@
+{
+  "name": "TCMT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/tcmt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1026,
+  "variants": [
+    {
+      "size": "090204",
+      "option": "LF6018 DESKAR",
+      "price": 101,
+      "title": "TCMT 090204 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9079
+    },
+    {
+      "size": "090204",
+      "option": "LF6118 DESKAR",
+      "price": 101,
+      "title": "TCMT 090204 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2897
+    },
+    {
+      "size": "110204",
+      "option": "5FG MC2010 (Cermet) METCERA",
+      "price": 135,
+      "title": "TCMT 110204 5FG MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6414
+    },
+    {
+      "size": "110204",
+      "option": "LF6118 DESKAR",
+      "price": 84,
+      "title": "TCMT 110204 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1746
+    },
+    {
+      "size": "110204",
+      "option": "MD BPS251 CDBP",
+      "price": 80,
+      "title": "TCMT 110204 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7117
+    },
+    {
+      "size": "110204",
+      "option": "MT STT30B (Cermet)",
+      "price": 85,
+      "title": "TCMT 110204 MT STT30B (Cermet)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5828
+    },
+    {
+      "size": "110204",
+      "option": "MX BPC13K CDBP",
+      "price": 84,
+      "title": "TCMT 110204 MX BPC13K CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7126
+    },
+    {
+      "size": "110204",
+      "option": "STT70C",
+      "price": null,
+      "title": "TCMT 110204 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6043
+    },
+    {
+      "size": "110208",
+      "option": "2PS MC2010 (Cermet) METCERA",
+      "price": 135,
+      "title": "TCMT 110208 2PS MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6409
+    },
+    {
+      "size": "110208",
+      "option": "LF6118 DESKAR",
+      "price": 84,
+      "title": "TCMT 110208 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1747
+    },
+    {
+      "size": "110208",
+      "option": "MD BPS251 CDBP",
+      "price": 84,
+      "title": "TCMT 110208 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7118
+    },
+    {
+      "size": "110208",
+      "option": "MFT2 MR2500P",
+      "price": null,
+      "title": "TCMT 110208 MFT2 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5865
+    },
+    {
+      "size": "16T304",
+      "option": "5MT MC2010 (Cermet) METACERA",
+      "price": 175,
+      "title": "TCMT 16T304 5MT MC2010 (Cermet) METACERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8428
+    },
+    {
+      "size": "16T304",
+      "option": "LF3018 DESKAR",
+      "price": 216,
+      "title": "TCMT 16T304 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6012
+    },
+    {
+      "size": "16T304",
+      "option": "LF6118 DESKAR",
+      "price": 216,
+      "title": "TCMT 16T304 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1748
+    },
+    {
+      "size": "16T304",
+      "option": "MD BPS251 CDBP",
+      "price": 168,
+      "title": "TCMT 16T304 MD BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7119
+    },
+    {
+      "size": "16T304",
+      "option": "MX BPC13K CDBP",
+      "price": 168,
+      "title": "TCMT 16T304 MX BPC13K CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7127
+    },
+    {
+      "size": "16T308",
+      "option": "5MT MC2010 (Cermet) METACERA",
+      "price": 175,
+      "title": "TCMT 16T308 5MT MC2010 (Cermet) METACERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8429
+    },
+    {
+      "size": "16T308",
+      "option": "LF3018 DESKAR",
+      "price": 216,
+      "title": "TCMT 16T308 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6013
+    },
+    {
+      "size": "16T308",
+      "option": "LF6118 DESKAR",
+      "price": 216,
+      "title": "TCMT 16T308 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1749
+    },
+    {
+      "size": "16T308",
+      "option": "MRT2 MR2500P",
+      "price": null,
+      "title": "TCMT 16T308 MRT2 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5866
+    },
+    {
+      "size": "16T312",
+      "option": "TM HR7125",
+      "price": 250,
+      "title": "TCMT 16T312 TM HR7125",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5821
+    },
+    {
+      "size": "16T312",
+      "option": "TM HS7225",
+      "price": 315,
+      "title": "TCMT 16T312 TM HS7225",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6123
+    },
+    {
+      "size": "220408",
+      "option": "KM STT60D",
+      "price": 406,
+      "title": "TCMT 220408 KM STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9100
+    },
+    {
+      "size": "220408",
+      "option": "MMT1 MR2500P",
+      "price": null,
+      "title": "TCMT 220408 MMT1 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7502
+    },
+    {
+      "size": "220408",
+      "option": "PR STT60D",
+      "price": 448,
+      "title": "TCMT 220408 PR STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9099
+    }
+  ]
+}

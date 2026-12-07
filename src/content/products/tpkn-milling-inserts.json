@@ -1,0 +1,56 @@
+{
+  "name": "TPKN Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/tpkn-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1065,
+  "variants": [
+    {
+      "size": "2204",
+      "option": "LF6018 DESKAR",
+      "price": null,
+      "title": "TPKN 2204 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2607
+    },
+    {
+      "size": "2204",
+      "option": "PDR MR1000K MR WEDIA",
+      "price": null,
+      "title": "TPKN 2204 PDR MR1000K MR WEDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5873
+    },
+    {
+      "size": "2204",
+      "option": "PDR MR2500P",
+      "price": 490,
+      "title": "TPKN 2204 PDR MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5874
+    },
+    {
+      "size": "2204",
+      "option": "PDR STT10B",
+      "price": null,
+      "title": "TPKN 2204 PDR STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7084
+    },
+    {
+      "size": "2204",
+      "option": "PDR TTR WIDIA GREEN BOX",
+      "price": 749,
+      "title": "TPKN 2204 PDR TTR WIDIA GREEN BOX",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5875
+    }
+  ]
+}

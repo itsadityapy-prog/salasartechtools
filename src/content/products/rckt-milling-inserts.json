@@ -1,0 +1,20 @@
+{
+  "name": "RCKT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rckt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1067,
+  "variants": [
+    {
+      "size": "2006",
+      "option": "FM HS5130 HADSTO",
+      "price": 617,
+      "title": "RCKT 2006 FM HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2660
+    }
+  ]
+}

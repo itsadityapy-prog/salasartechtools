@@ -1,0 +1,20 @@
+{
+  "name": "XNMX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/xnmx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1074,
+  "variants": [
+    {
+      "size": "080608",
+      "option": "STT10B",
+      "price": null,
+      "title": "XNMX 080608 STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5748
+    }
+  ]
+}

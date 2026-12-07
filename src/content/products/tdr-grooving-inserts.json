@@ -1,0 +1,38 @@
+{
+  "name": "TDR Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/tdr-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1020,
+  "variants": [
+    {
+      "size": "TDR2",
+      "option": "BPG20B CDBP",
+      "price": 185,
+      "title": "TDR2 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1607
+    },
+    {
+      "size": "TDR3",
+      "option": "BPG20B CDBP",
+      "price": 196,
+      "title": "TDR3 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1608
+    },
+    {
+      "size": "TDR4",
+      "option": "BPG20B CDBP",
+      "price": 238,
+      "title": "TDR4 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1609
+    }
+  ]
+}

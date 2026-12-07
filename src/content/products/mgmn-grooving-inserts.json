@@ -1,0 +1,362 @@
+{
+  "name": "MGMN Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/mgmn-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1015,
+  "variants": [
+    {
+      "size": "150",
+      "option": "G BPG20B CDBP",
+      "price": 115,
+      "title": "MGMN 150 G BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1610
+    },
+    {
+      "size": "150",
+      "option": "G HS7125 HADSTO",
+      "price": 206,
+      "title": "MGMN 150 G HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5818
+    },
+    {
+      "size": "150",
+      "option": "G HS7225 HADSTO",
+      "price": 206,
+      "title": "MGMN 150 G HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1520
+    },
+    {
+      "size": "150",
+      "option": "G STT10G",
+      "price": 100,
+      "title": "MGMN 150 G STT10G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5755
+    },
+    {
+      "size": "150",
+      "option": "G STT90H",
+      "price": 133,
+      "title": "MGMN 150 G STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4386
+    },
+    {
+      "size": "150",
+      "option": "LDA DESKAR",
+      "price": 115,
+      "title": "MGMN 150 LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5918
+    },
+    {
+      "size": "200",
+      "option": "G BPG20B CDBP",
+      "price": 147,
+      "title": "MGMN 200 G BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1611
+    },
+    {
+      "size": "200",
+      "option": "G HS7125 HADSTO",
+      "price": 206,
+      "title": "MGMN 200 G HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8141
+    },
+    {
+      "size": "200",
+      "option": "G HS7225 HADSTO",
+      "price": 206,
+      "title": "MGMN 200 G HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1521
+    },
+    {
+      "size": "200",
+      "option": "G LDA DESKAR",
+      "price": 179,
+      "title": "MGMN 200 G LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5919
+    },
+    {
+      "size": "200",
+      "option": "G STT90H",
+      "price": 135,
+      "title": "MGMN 200 G STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4387
+    },
+    {
+      "size": "200",
+      "option": "M HS7125 HADSTO",
+      "price": 206,
+      "title": "MGMN 200 M HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8143
+    },
+    {
+      "size": "200",
+      "option": "M HS7225 HADSTO",
+      "price": 206,
+      "title": "MGMN 200 M HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8142
+    },
+    {
+      "size": "250",
+      "option": "G HS7125 HADSTO",
+      "price": 206,
+      "title": "MGMN 250 G HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8145
+    },
+    {
+      "size": "250",
+      "option": "G HS7225 HADSTO",
+      "price": 206,
+      "title": "MGMN 250 G HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8144
+    },
+    {
+      "size": "250",
+      "option": "M BPG20B CDBP",
+      "price": 140,
+      "title": "MGMN 250 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7498
+    },
+    {
+      "size": "300",
+      "option": "G BPG20B CDBP",
+      "price": 175,
+      "title": "MGMN 300 G BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1612
+    },
+    {
+      "size": "300",
+      "option": "G HS7225 HADSTO",
+      "price": 206,
+      "title": "MGMN 300 G HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5991
+    },
+    {
+      "size": "300",
+      "option": "G PV8310 METCERA",
+      "price": null,
+      "title": "MGMN 300 G PV8310 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6690
+    },
+    {
+      "size": "300",
+      "option": "LDA DESKAR",
+      "price": 179,
+      "title": "MGMN 300 LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5921
+    },
+    {
+      "size": "300",
+      "option": "M HS7225 HADSTO",
+      "price": 206,
+      "title": "MGMN 300 M HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1522
+    },
+    {
+      "size": "300",
+      "option": "M STT90H",
+      "price": 135,
+      "title": "MGMN 300 M STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4388
+    },
+    {
+      "size": "300",
+      "option": "T CP2630TN CRM",
+      "price": 189,
+      "title": "MGMN 300 T CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7271
+    },
+    {
+      "size": "400",
+      "option": "G BPG20B CDBP",
+      "price": 230,
+      "title": "MGMN 400 G BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1613
+    },
+    {
+      "size": "400",
+      "option": "G PV8310 METCERA",
+      "price": null,
+      "title": "MGMN 400 G PV8310 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6691
+    },
+    {
+      "size": "400",
+      "option": "M BPG20B CDBP",
+      "price": 230,
+      "title": "MGMN 400 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6595
+    },
+    {
+      "size": "400",
+      "option": "M CP2630TN CRM",
+      "price": 210,
+      "title": "MGMN 400 M CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7272
+    },
+    {
+      "size": "400",
+      "option": "M HS7225 HADSTO",
+      "price": 280,
+      "title": "MGMN 400 M HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1523
+    },
+    {
+      "size": "400",
+      "option": "M LDA DESKAR",
+      "price": 230,
+      "title": "MGMN 400 M LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6379
+    },
+    {
+      "size": "400",
+      "option": "T CP2630TN CRM",
+      "price": 210,
+      "title": "MGMN 400 T CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7273
+    },
+    {
+      "size": "500",
+      "option": "M BPG20B CDBP",
+      "price": 364,
+      "title": "MGMN 500 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6045
+    },
+    {
+      "size": "500",
+      "option": "M LDA DESKAR",
+      "price": 336,
+      "title": "MGMN 500 M LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2595
+    },
+    {
+      "size": "500",
+      "option": "M STT10B",
+      "price": 220,
+      "title": "MGMN 500 M STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8201
+    },
+    {
+      "size": "500",
+      "option": "STT70C",
+      "price": null,
+      "title": "MGMN 500 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7890
+    },
+    {
+      "size": "600",
+      "option": "M BPG20B",
+      "price": 392,
+      "title": "MGMN 600 M BPG20B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8049
+    },
+    {
+      "size": "600",
+      "option": "M LDA DESKAR",
+      "price": 420,
+      "title": "MGMN 600 M LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8279
+    },
+    {
+      "size": "600",
+      "option": "STT70C",
+      "price": 644,
+      "title": "MGMN 600 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7891
+    },
+    {
+      "size": "800",
+      "option": "M BPG20B CDBP",
+      "price": 577,
+      "title": "MGMN 800 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8168
+    },
+    {
+      "size": "G",
+      "option": "STT80B",
+      "price": null,
+      "title": "MGMN150 G STT80B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5809
+    }
+  ]
+}

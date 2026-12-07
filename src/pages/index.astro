@@ -1,0 +1,12 @@
+---
+/* The whole shop is one page (src/site/template.html). Business details, categories
+   and home-page text are filled in from the Keystatic content in src/content. */
+import template from '../site/template.html?raw';
+import { siteData } from '../lib/data';
+
+const data = await siteData();
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
+const html = template.replace('/*STT_DATA*/{}', json).replace(/^<!DOCTYPE html>\s*/i, '');
+---
+<!DOCTYPE html>
+<Fragment set:html={html} />

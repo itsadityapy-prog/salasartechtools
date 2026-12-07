@@ -1,0 +1,20 @@
+{
+  "name": "SEKT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/sekt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1061,
+  "variants": [
+    {
+      "size": "1204",
+      "option": "STT70N",
+      "price": null,
+      "title": "SEKT 1204 STT70N",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2502
+    }
+  ]
+}

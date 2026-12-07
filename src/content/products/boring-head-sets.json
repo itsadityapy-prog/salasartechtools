@@ -1,0 +1,52 @@
+{
+  "name": "Boring Head Sets",
+  "category": "Turning",
+  "type": "Boring Tools",
+  "photo": "/img/products/boring-head-sets/photo.jpg",
+  "description": "Boring heads, boring bars and setting accessories for precise bores.",
+  "alsoListedIn": [
+    {
+      "category": "Milling",
+      "type": "Boring Tools"
+    }
+  ],
+  "productId": 1122,
+  "variants": [
+    {
+      "size": "BT40-0818 8-180) rough and fine boring",
+      "option": "",
+      "price": 11499,
+      "title": "Boring Head Set BT40-0818 (Dia 8-180) rough and fine boring",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2628
+    },
+    {
+      "size": "BT40 NBH2084 8-203) ACCkee",
+      "option": "",
+      "price": 9800,
+      "title": "Boring Head Set BT40 NBH2084 (Dia 8-203) ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2627
+    },
+    {
+      "size": "BT40- NBH2084 8-280) with Extension Rods",
+      "option": "",
+      "price": 9800,
+      "title": "Boring Head Set BT40- NBH2084 (Dia 8-280) with Extension Rods",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2626
+    },
+    {
+      "size": "SBJ16 6-51) Fine boring",
+      "option": "",
+      "price": 10999,
+      "title": "Boring Head Set SBJ16 (Dia 6-51) Fine boring",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7191
+    }
+  ]
+}

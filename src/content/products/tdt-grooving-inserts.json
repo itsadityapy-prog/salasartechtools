@@ -1,0 +1,74 @@
+{
+  "name": "TDT Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/tdt-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1019,
+  "variants": [
+    {
+      "size": "TDT",
+      "option": "300 LF6018 DESKAR",
+      "price": 165,
+      "title": "TDT 300 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2608
+    },
+    {
+      "size": "TDT",
+      "option": "400 LF6018 DESKAR",
+      "price": 207,
+      "title": "TDT 400 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5672
+    },
+    {
+      "size": "TDT3",
+      "option": "BPG20B CDBP",
+      "price": 168,
+      "title": "TDT3 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1604
+    },
+    {
+      "size": "TDT3",
+      "option": "CP2630TN CRM",
+      "price": 203,
+      "title": "TDT3 CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7274
+    },
+    {
+      "size": "TDT4",
+      "option": "BPG20B CDBP",
+      "price": 207,
+      "title": "TDT4 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1605
+    },
+    {
+      "size": "TDT4",
+      "option": "CP2630TN CRM",
+      "price": 217,
+      "title": "TDT4 CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7275
+    },
+    {
+      "size": "TDT5",
+      "option": "BPG20B CDBP",
+      "price": 392,
+      "title": "TDT5 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1606
+    }
+  ]
+}

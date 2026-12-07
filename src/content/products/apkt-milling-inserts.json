@@ -1,0 +1,128 @@
+{
+  "name": "APKT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/apkt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1041,
+  "variants": [
+    {
+      "size": "1135",
+      "option": "STT01",
+      "price": null,
+      "title": "APKT 1135 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2024
+    },
+    {
+      "size": "1604",
+      "option": "G2 K10 DESKAR",
+      "price": 210,
+      "title": "APKT 1604 G2 K10 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8316
+    },
+    {
+      "size": "160402",
+      "option": "MA STT01",
+      "price": 205,
+      "title": "APKT 160402 MA STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6710
+    },
+    {
+      "size": "160404",
+      "option": "MA STT01",
+      "price": 205,
+      "title": "APKT 160404 MA STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2025
+    },
+    {
+      "size": "160408",
+      "option": "APM YB9320 ZCC.CT",
+      "price": 420,
+      "title": "APKT 160408 APM YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6714
+    },
+    {
+      "size": "160408",
+      "option": "MA STT01",
+      "price": 205,
+      "title": "APKT 160408 MA STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6755
+    },
+    {
+      "size": "160412",
+      "option": "APM YB9320 ZCC.CT",
+      "price": null,
+      "title": "APKT 160412 APM YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6715
+    },
+    {
+      "size": "160416",
+      "option": "APM YB9320 ZCC.CT",
+      "price": 420,
+      "title": "APKT 160416 APM YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2170
+    },
+    {
+      "size": "160420",
+      "option": "APM YB9320 ZCC.CT",
+      "price": null,
+      "title": "APKT 160420 APM YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2171
+    },
+    {
+      "size": "160424",
+      "option": "APM YB9320 ZCC.CT",
+      "price": 420,
+      "title": "APKT 160424 APM YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6716
+    },
+    {
+      "size": "160424",
+      "option": "YB9320 ZCC.CT",
+      "price": null,
+      "title": "APKT 160424 YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2172
+    },
+    {
+      "size": "160430",
+      "option": "APM YB9320 ZCC.CT",
+      "price": 420,
+      "title": "APKT 160430 APM YB9320 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2173
+    },
+    {
+      "size": "1605",
+      "option": "PDR SD25 GWCT",
+      "price": 228,
+      "title": "APKT 1605 PDR SD25 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7947
+    }
+  ]
+}

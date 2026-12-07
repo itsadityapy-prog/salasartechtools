@@ -1,0 +1,128 @@
+{
+  "name": "Carbide Machine Taps",
+  "category": "Threading",
+  "type": "Taps",
+  "photo": "/img/products/carbide-machine-taps/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1144,
+  "variants": [
+    {
+      "size": "M2×0.4",
+      "option": "",
+      "price": 1048,
+      "title": "Carbide Machine Tap M2*0.4",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7625
+    },
+    {
+      "size": "M3×0.5",
+      "option": "",
+      "price": 1048,
+      "title": "Carbide Machine Tap M3*0.5",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7626
+    },
+    {
+      "size": "M4×0.7",
+      "option": "",
+      "price": 1136,
+      "title": "Carbide Machine Tap M4*0.7",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7627
+    },
+    {
+      "size": "M5×0.8",
+      "option": "",
+      "price": 1550,
+      "title": "Carbide Machine Tap M5*0.8",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7628
+    },
+    {
+      "size": "M5×0.8 (ZCC.CT)",
+      "option": "",
+      "price": 4025,
+      "title": "Machine tap 4202C-M5*0.8-6HX YK40F SPPT ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8435
+    },
+    {
+      "size": "M6×1",
+      "option": "",
+      "price": 1937,
+      "title": "Carbide Machine Tap M6*1",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7629
+    },
+    {
+      "size": "M8×1.25",
+      "option": "",
+      "price": 3440,
+      "title": "Carbide Machine Tap M8*1.25",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7630
+    },
+    {
+      "size": "M10×1.5",
+      "option": "",
+      "price": 4027,
+      "title": "Carbide Machine Tap M10*1.5",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7631
+    },
+    {
+      "size": "M12×1.75",
+      "option": "",
+      "price": 5214,
+      "title": "Carbide Machine Tap M12*1.75",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7632
+    },
+    {
+      "size": "M14×2",
+      "option": "",
+      "price": 7005,
+      "title": "Carbide Machine Tap M14*2",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7633
+    },
+    {
+      "size": "M16×2",
+      "option": "",
+      "price": 10726,
+      "title": "Carbide Machine Tap M16*2",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7634
+    },
+    {
+      "size": "M18×2.5",
+      "option": "",
+      "price": 13401,
+      "title": "Carbide Machine Tap M18*2.5",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7635
+    },
+    {
+      "size": "M20×2.5",
+      "option": "",
+      "price": 16380,
+      "title": "Carbide Machine Tap M20*2.5",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7636
+    }
+  ]
+}

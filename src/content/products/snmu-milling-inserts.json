@@ -1,0 +1,65 @@
+{
+  "name": "SNMU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/snmu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1075,
+  "variants": [
+    {
+      "size": "1206",
+      "option": "ANEN STT10B",
+      "price": 322,
+      "title": "SNMU 1206 ANEN STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5757
+    },
+    {
+      "size": "1206",
+      "option": "ANEN STT10C",
+      "price": 330,
+      "title": "SNMU 1206 ANEN STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8188
+    },
+    {
+      "size": "120608",
+      "option": "GM LF6018 DESKAR (Black)",
+      "price": 336,
+      "title": "SNMU 120608 GM LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8189
+    },
+    {
+      "size": "120608",
+      "option": "GM LF6018 DESKAR (Copper)",
+      "price": 336,
+      "title": "SNMU 120608 GM LF6018 DESKAR (Copper)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8190
+    },
+    {
+      "size": "120612",
+      "option": "GM GA4230 GESAC",
+      "price": null,
+      "title": "SNMU 120612 GM GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8187
+    },
+    {
+      "size": "120612",
+      "option": "GM GK4125 GESAC",
+      "price": 520,
+      "title": "SNMU 120612 GM GK4125 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6042
+    }
+  ]
+}

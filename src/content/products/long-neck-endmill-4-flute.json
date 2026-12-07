@@ -1,0 +1,515 @@
+{
+  "name": "Long Neck Endmill – 4 Flute",
+  "category": "Milling",
+  "type": "Long Neck & Corner Radius",
+  "photo": "/img/products/long-neck-endmill-4-flute/photo.jpg",
+  "description": "Solid carbide endmills for slotting, side milling and profiling on CNC machining centres.",
+  "alsoListedIn": [],
+  "productId": 1007,
+  "variants": [
+    {
+      "size": "D1·neck 6·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*6*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 305
+    },
+    {
+      "size": "D1·neck 6·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*6*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9509
+    },
+    {
+      "size": "D1·neck 8·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*8*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 306
+    },
+    {
+      "size": "D1·neck 8·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*8*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9510
+    },
+    {
+      "size": "D1·neck 10·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*10*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 307
+    },
+    {
+      "size": "D1·neck 10·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*10*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9505
+    },
+    {
+      "size": "D1·neck 12·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*12*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 308
+    },
+    {
+      "size": "D1·neck 12·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*12*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9506
+    },
+    {
+      "size": "D1·neck 14·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*14*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*14*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 9534
+    },
+    {
+      "size": "D1·neck 14·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*14*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9529
+    },
+    {
+      "size": "D1·neck 16·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*16*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 309
+    },
+    {
+      "size": "D1·neck 16·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*16*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9507
+    },
+    {
+      "size": "D1·neck 20·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*20*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 310
+    },
+    {
+      "size": "D1·neck 20·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*20*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9508
+    },
+    {
+      "size": "D1.5·neck 6·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1.5*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*6*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 311
+    },
+    {
+      "size": "D1.5·neck 6·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*6*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9515
+    },
+    {
+      "size": "D1.5·neck 8·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1.5*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*8*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 312
+    },
+    {
+      "size": "D1.5·neck 8·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*8*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9516
+    },
+    {
+      "size": "D1.5·neck 10·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1.5*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*10*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 313
+    },
+    {
+      "size": "D1.5·neck 10·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*10*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9511
+    },
+    {
+      "size": "D1.5·neck 12·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1.5*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*12*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 314
+    },
+    {
+      "size": "D1.5·neck 12·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*12*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9512
+    },
+    {
+      "size": "D1.5·neck 14·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*14*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9530
+    },
+    {
+      "size": "D1.5·neck 16·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1.5*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*16*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 315
+    },
+    {
+      "size": "D1.5·neck 16·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*16*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9513
+    },
+    {
+      "size": "D1.5·neck 20·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D1.5*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*20*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 316
+    },
+    {
+      "size": "D1.5·neck 20·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D1.5*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*20*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9514
+    },
+    {
+      "size": "D2·neck 6·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*6*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 317
+    },
+    {
+      "size": "D2·neck 6·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*6*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9521
+    },
+    {
+      "size": "D2·neck 8·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*8*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 318
+    },
+    {
+      "size": "D2·neck 8·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*8*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9522
+    },
+    {
+      "size": "D2·neck 10·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*10*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 319
+    },
+    {
+      "size": "D2·neck 10·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*10*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9517
+    },
+    {
+      "size": "D2·neck 12·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*12*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 320
+    },
+    {
+      "size": "D2·neck 12·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*12*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9518
+    },
+    {
+      "size": "D2·neck 14·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*14*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*14*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 9536
+    },
+    {
+      "size": "D2·neck 14·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*14*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9531
+    },
+    {
+      "size": "D2·neck 16·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*16*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 321
+    },
+    {
+      "size": "D2·neck 16·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*16*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9519
+    },
+    {
+      "size": "D2·neck 20·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*20*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 322
+    },
+    {
+      "size": "D2·neck 20·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*20*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9520
+    },
+    {
+      "size": "D2.5·neck 6·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*6*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 323
+    },
+    {
+      "size": "D2.5·neck 6·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*6*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9527
+    },
+    {
+      "size": "D2.5·neck 8·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*8*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 324
+    },
+    {
+      "size": "D2.5·neck 8·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*8*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9528
+    },
+    {
+      "size": "D2.5·neck 10·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*10*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 325
+    },
+    {
+      "size": "D2.5·neck 10·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*10*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9523
+    },
+    {
+      "size": "D2.5·neck 12·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*12*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 326
+    },
+    {
+      "size": "D2.5·neck 12·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*12*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9524
+    },
+    {
+      "size": "D2.5·neck 14·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*14*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*14*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 9537
+    },
+    {
+      "size": "D2.5·neck 14·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*14*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9532
+    },
+    {
+      "size": "D2.5·neck 16·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*16*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 327
+    },
+    {
+      "size": "D2.5·neck 16·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*16*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9525
+    },
+    {
+      "size": "D2.5·neck 20·50L",
+      "option": "55 HRC",
+      "price": 336,
+      "title": "Long Neck Endmill 4 Flute D2.5*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*20*50 4FLUTE LONG NECK ENDMILL 55HRC",
+      "variantId": 328
+    },
+    {
+      "size": "D2.5·neck 20·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D2.5*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*20*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9526
+    },
+    {
+      "size": "D3·neck 25·50L",
+      "option": "60 HRC",
+      "price": 427,
+      "title": "Long Neck Endmill 4 Flute D3*25*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "3*25*50 4FLUTE LONG NECK ENDMILL 60HRC",
+      "variantId": 9533
+    }
+  ]
+}

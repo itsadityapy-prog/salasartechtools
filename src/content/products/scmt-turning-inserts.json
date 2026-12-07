@@ -1,0 +1,173 @@
+{
+  "name": "SCMT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/scmt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1063,
+  "variants": [
+    {
+      "size": "09T304",
+      "option": "1HQ MC2010 (Cermet) METCERA",
+      "price": 148,
+      "title": "SCMT 09T304 1HQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8411
+    },
+    {
+      "size": "09T304",
+      "option": "5MT MC2010 (Cermet) METCERA",
+      "price": 148,
+      "title": "SCMT 09T304 5MT MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8412
+    },
+    {
+      "size": "09T304",
+      "option": "LF6118 DESKAR",
+      "price": 154,
+      "title": "SCMT 09T304 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9609
+    },
+    {
+      "size": "09T304",
+      "option": "MP HS7225 HADSTO",
+      "price": 301,
+      "title": "SCMT 09T304 MP HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8146
+    },
+    {
+      "size": "09T304",
+      "option": "STT10B",
+      "price": null,
+      "title": "SCMT 09T304 STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2507
+    },
+    {
+      "size": "09T308",
+      "option": "GP GK1115 GESAC",
+      "price": 266,
+      "title": "SCMT 09T308 GP GK1115 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9339
+    },
+    {
+      "size": "09T308",
+      "option": "HQ CA5515 KYOCERA",
+      "price": 190,
+      "title": "SCMT 09T308 HQ CA5515 KYOCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8214
+    },
+    {
+      "size": "09T308",
+      "option": "LF6118 DESKAR",
+      "price": 154,
+      "title": "SCMT 09T308 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9066
+    },
+    {
+      "size": "09T308",
+      "option": "MP HS7225 HADSTO",
+      "price": 301,
+      "title": "SCMT 09T308 MP HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8147
+    },
+    {
+      "size": "09T308",
+      "option": "MRT2 MR2500P MR WEDIA",
+      "price": null,
+      "title": "SCMT 09T308 MRT2 MR2500P MR WEDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5856
+    },
+    {
+      "size": "09T308",
+      "option": "N MU AC2000 SUMITOMO",
+      "price": null,
+      "title": "SCMT 09T308N MU AC2000 SUMITOMO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8215
+    },
+    {
+      "size": "09T308",
+      "option": "PA120 WIDIA",
+      "price": 252,
+      "title": "SCMT 09T308 PA120 WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8380
+    },
+    {
+      "size": "09T308",
+      "option": "STT10B",
+      "price": null,
+      "title": "SCMT 09T308 STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2508
+    },
+    {
+      "size": "120404",
+      "option": "TM HS8225 HADSTO",
+      "price": 399,
+      "title": "SCMT 120404 TM HS8225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8149
+    },
+    {
+      "size": "120408",
+      "option": "MRT2 MR2500P MR WEDIA",
+      "price": 378,
+      "title": "SCMT 120408 MRT2 MR2500P MR WEDIA",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9648
+    },
+    {
+      "size": "120408",
+      "option": "P3 STT60D",
+      "price": 266,
+      "title": "SCMT 120408 P3 STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8151
+    },
+    {
+      "size": "120408",
+      "option": "TM HS7225 HADSTO",
+      "price": 399,
+      "title": "SCMT 120408 TM HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8148
+    },
+    {
+      "size": "120408",
+      "option": "TM HS8225 HADSTO",
+      "price": 399,
+      "title": "SCMT 120408 TM HS8225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8150
+    }
+  ]
+}

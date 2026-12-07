@@ -1,0 +1,29 @@
+{
+  "name": "JDMT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/jdmt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1108,
+  "variants": [
+    {
+      "size": "070204",
+      "option": "R LF6018 DESKAR (Black)",
+      "price": 111,
+      "title": "JDMT 070204R LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9573
+    },
+    {
+      "size": "070204",
+      "option": "R RL JGA05A ZZJG",
+      "price": 157,
+      "title": "JDMT 070204 R RL JGA05A ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8423
+    }
+  ]
+}

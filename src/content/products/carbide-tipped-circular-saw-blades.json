@@ -1,0 +1,56 @@
+{
+  "name": "Carbide Tipped Circular Saw Blades",
+  "category": "Spares & Accessories",
+  "type": "Saw Blades",
+  "photo": "/img/products/carbide-tipped-circular-saw-blades/photo.jpg",
+  "description": "Carbide-tipped circular saw blades for clean, fast cuts.",
+  "alsoListedIn": [],
+  "productId": 1157,
+  "variants": [
+    {
+      "size": "285×2.0×1.7×32×72T (H)",
+      "option": "",
+      "price": null,
+      "title": "Caribde Tipped Circular Saw Blade 285*2.0*1.7*32*72T (H)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6450
+    },
+    {
+      "size": "285×32×2.0×1.7×72T",
+      "option": "",
+      "price": 6500,
+      "title": "Caribde Tipped Circular Saw Blade 285*32*2.0*1.7*72T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6452
+    },
+    {
+      "size": "285×32×2.0×1.7×80T",
+      "option": "",
+      "price": 6204,
+      "title": "285*32*2.0*1.7*80T Caribde Tipped Circular Saw Blade",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6453
+    },
+    {
+      "size": "285×32×2.0×1.7×80T (H)",
+      "option": "",
+      "price": 6999,
+      "title": "Caribde Tipped Circular Saw Blade 285*32*2.0*1.7*80T (H)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6451
+    },
+    {
+      "size": "360×2.6×2.25×40×72T",
+      "option": "",
+      "price": 8150,
+      "title": "Caribde Tipped Circular Saw Blade 360*2.6*2.25*40*72T",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9725
+    }
+  ]
+}

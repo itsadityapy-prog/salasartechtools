@@ -1,0 +1,92 @@
+{
+  "name": "Shim Pins",
+  "category": "Spares & Accessories",
+  "type": "Shims, Pins & Clamps",
+  "photo": "/img/products/shim-pins/photo.jpg",
+  "description": "Spare parts to keep your tool holders running: torx screws, keys, shims and clamps.",
+  "alsoListedIn": [],
+  "productId": 1154,
+  "variants": [
+    {
+      "size": "ECHEN LONG",
+      "option": "",
+      "price": 20,
+      "title": "ECHEN PIN LONG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8325
+    },
+    {
+      "size": "ECHEN SHORT",
+      "option": "",
+      "price": 20,
+      "title": "ECHEN PIN SHORT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8327
+    },
+    {
+      "size": "LONG TNMG",
+      "option": "",
+      "price": 6,
+      "title": "SHIM PIN LONG TNMG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8319
+    },
+    {
+      "size": "LONG WNMG",
+      "option": "",
+      "price": 16,
+      "title": "SHIM PIN LONG WNMG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8321
+    },
+    {
+      "size": "PLAN WNMG",
+      "option": "",
+      "price": 16,
+      "title": "SHIM PIN PLAN WNMG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8326
+    },
+    {
+      "size": "SHORT TNMG",
+      "option": "",
+      "price": 6,
+      "title": "SHIM PIN SHORT TNMG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8320
+    },
+    {
+      "size": "SHORT WNMG",
+      "option": "",
+      "price": 16,
+      "title": "SHIM PIN SHORT WNMG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8322
+    },
+    {
+      "size": "THREAD WNMG",
+      "option": "",
+      "price": 16,
+      "title": "SHIM PIN THREAD WNMG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8324
+    },
+    {
+      "size": "TNMG ECHEN SHORT",
+      "option": "",
+      "price": 16,
+      "title": "TNMG ECHEN SHORT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8323
+    }
+  ]
+}

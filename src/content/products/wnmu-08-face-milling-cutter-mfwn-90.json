@@ -1,0 +1,47 @@
+{
+  "name": "WNMU 08 Face Milling Cutter MFWN 90",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/wnmu-08-face-milling-cutter-mfwn-90/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1131,
+  "variants": [
+    {
+      "size": "D50-22-4T",
+      "option": "",
+      "price": null,
+      "title": "WNMU 08 Face Mill Cutter MFWN 90 D50-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7868
+    },
+    {
+      "size": "D63-22-5T",
+      "option": "",
+      "price": 1800,
+      "title": "WNMU 08 Face Mill Cutter MFWN 90 D63-22-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7869
+    },
+    {
+      "size": "D80-27-6T",
+      "option": "",
+      "price": 3400,
+      "title": "WNMU 08 Face Mill Cutter MFWN 90 D80-27-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8053
+    },
+    {
+      "size": "D100-32-7T",
+      "option": "",
+      "price": null,
+      "title": "WNMU 08 Face Mill Cutter MFWN 90 D100-32-7T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7870
+    }
+  ]
+}

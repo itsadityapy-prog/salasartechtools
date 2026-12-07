@@ -1,0 +1,38 @@
+{
+  "name": "RPMW Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rpmw-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1102,
+  "variants": [
+    {
+      "size": "1204",
+      "option": "GW8020 GWCT",
+      "price": 180,
+      "title": "RPMW 1204 GW8020 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7956
+    },
+    {
+      "size": "1204",
+      "option": "GW8120 GWCT",
+      "price": 180,
+      "title": "RPMW 1204 GW8120 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7954
+    },
+    {
+      "size": "1204",
+      "option": "MOT BPG20B CDBP",
+      "price": 179,
+      "title": "RPMW 1204 MOT BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8166
+    }
+  ]
+}

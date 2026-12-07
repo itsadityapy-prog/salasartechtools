@@ -1,0 +1,1298 @@
+{
+  "name": "Carbide Endmill – 4 Flute",
+  "category": "Milling",
+  "type": "Endmills",
+  "photo": "/img/products/carbide-endmill-4-flute/photo.jpg",
+  "description": "Solid carbide endmills for slotting, side milling and profiling on CNC machining centres.",
+  "alsoListedIn": [],
+  "productId": 1001,
+  "variants": [
+    {
+      "size": "D1×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D1*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1*50L*FL3*d4*4F 55HRC Copper Red Nobe",
+      "variantId": 2970
+    },
+    {
+      "size": "D1×50L×d4",
+      "option": "55 HRC · Standard",
+      "price": 306,
+      "title": "Carbide Endmill 4 Flute D1*50L*d4 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1*50L*FL2*d4*4F 55HRC Copper Standard",
+      "variantId": 24
+    },
+    {
+      "size": "D1×50L×d4",
+      "option": "55 HRC · White cap",
+      "price": 267,
+      "title": "Carbide Endmill 4 Flute D1*50L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1*50L*FL3*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9278
+    },
+    {
+      "size": "D1×50L×d4",
+      "option": "60 HRC",
+      "price": 322,
+      "title": "Carbide Endmill 4 Flute D1*50L*d4 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D1*50L*FL3*d4*4F HRC60\nCarbide Endmill 4 Flute D1*50L*d4 60 HRC\nDeskar Endmill D1*50L*FL3*d4*4F LF20S",
+      "variantId": 8252
+    },
+    {
+      "size": "D1×50L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D1*50L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1*50L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 148
+    },
+    {
+      "size": "D1×50L×d6",
+      "option": "55 HRC",
+      "price": 376,
+      "title": "Carbide Endmill 4 Flute D1*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1*50L*FL3*d6*4F 55HRC COPPER (6mm shank)",
+      "variantId": 104
+    },
+    {
+      "size": "D1.2×50L×d4",
+      "option": "55 HRC",
+      "price": 198,
+      "title": "Carbide Endmill 4 Flute D1.2*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1.2*50L*d4*4F 55 HRC (Black/Blue coated)",
+      "variantId": 2942
+    },
+    {
+      "size": "D1.5×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D1.5*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1.5*50L*FL5*d4*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D1.5*50L*d4 55 HRC\nCarbide Endmill D1.5*50L*FL4*d4*4F 55HRC Copper Standard",
+      "variantId": 2969
+    },
+    {
+      "size": "D1.5×50L×d4",
+      "option": "55 HRC · White cap",
+      "price": 267,
+      "title": "Carbide Endmill 4 Flute D1.5*50L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1.5*50L*FL5*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9279
+    },
+    {
+      "size": "D1.5×50L×d4",
+      "option": "60 HRC",
+      "price": 322,
+      "title": "Carbide Endmill 4 Flute D1.5*50L*d4 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D1.5*50L*FL4*d4*4F HRC60",
+      "variantId": 8253
+    },
+    {
+      "size": "D1.5×50L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D1.5*50L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1.5*50L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 149
+    },
+    {
+      "size": "D1.5×50L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D1.5*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D1.5*50L*FL6*d6*4F 55HRC COPPER (6mm shank)",
+      "variantId": 105
+    },
+    {
+      "size": "D2×50L×d3",
+      "option": "55 HRC",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D2*50L*d3 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2*50L*FL6*d3*4F 55HRC Copper Red Nobe",
+      "variantId": 7067
+    },
+    {
+      "size": "D2×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D2*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2*50L*FL6*d4*4F 55HRC Copper Red Nobe",
+      "variantId": 4087
+    },
+    {
+      "size": "D2×50L×d4",
+      "option": "55 HRC · Standard",
+      "price": 306,
+      "title": "Carbide Endmill 4 Flute D2*50L*d4 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2*50L*FL6*d4*4F 55HRC Copper Standard",
+      "variantId": 62
+    },
+    {
+      "size": "D2×50L×d4",
+      "option": "55 HRC · White cap",
+      "price": 267,
+      "title": "Carbide Endmill 4 Flute D2*50L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2*50L*FL6*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9280
+    },
+    {
+      "size": "D2×50L×d4",
+      "option": "60 HRC",
+      "price": 322,
+      "title": "Carbide Endmill 4 Flute D2*50L*d4 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D2*50L*FL6*d4*4F HRC60",
+      "variantId": 8254
+    },
+    {
+      "size": "D2×50L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D2*50L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2*50L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 150
+    },
+    {
+      "size": "D2×50L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D2*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2*50L*FL6*d6*4F 55HRC COPPER (6mm shank)",
+      "variantId": 106
+    },
+    {
+      "size": "D2.5×50L×d4",
+      "option": "55 HRC · Black/Blue",
+      "price": 199,
+      "title": "Carbide Endmill 4 Flute D2.5*50L*d4 55 HRC (Black/Blue)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2.5*50L*d4*4F 55 HRC (Black/Blue coated)\nCarbide Endmill 4 Flute D2.5*50L*d4 55 HRC\nCarbide Endmill D2.5*50L*FL7*d4*4F 55HRC Copper Standard",
+      "variantId": 2945
+    },
+    {
+      "size": "D2.5×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D2.5*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2.5*50L*FL7*d4*4F 55HRC Copper Red Nobe",
+      "variantId": 7508
+    },
+    {
+      "size": "D2.5×50L×d4",
+      "option": "55 HRC · White cap",
+      "price": 296,
+      "title": "Carbide Endmill 4 Flute D2.5*50L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2.5*50L*FL7*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9281
+    },
+    {
+      "size": "D2.5×50L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D2.5*50L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2.5*50L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 151
+    },
+    {
+      "size": "D2.5×50L×d6",
+      "option": "55 HRC",
+      "price": 376,
+      "title": "Carbide Endmill 4 Flute D2.5*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D2.5*50L*FL8*d6*4F 55HRC COPPER (6mm shank)",
+      "variantId": 107
+    },
+    {
+      "size": "D3×50L×d3",
+      "option": "55 HRC · Red cap",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D3*50L*d3 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*50L*FL9*d3*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D3*50L*d3 55 HRC\nCarbide Endmill D3*50L*FL15*d3*4F 55HRC COPPER Red Nobe\nCarbide Endmill 4 Flute D3*50L*d3 55 HRC\nCarbide Endmill D3*50L*FL8*d3*4F 55HRC Copper Standard",
+      "variantId": 4090
+    },
+    {
+      "size": "D3×50L×d3",
+      "option": "55 HRC · White cap",
+      "price": 267,
+      "title": "Carbide Endmill 4 Flute D3*50L*d3 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*50L*FL9*d3*4F 55HRC Copper White Nobe",
+      "variantId": 9282
+    },
+    {
+      "size": "D3×50L×d3",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D3*50L*d3 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*50L*d3*4F 65 HRC (Black/Blue coated)",
+      "variantId": 7091
+    },
+    {
+      "size": "D3×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D3*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*50L*FL8*d4*4F 55HRC Copper Standard",
+      "variantId": 65
+    },
+    {
+      "size": "D3×50L×d4",
+      "option": "60 HRC",
+      "price": 322,
+      "title": "Carbide Endmill 4 Flute D3*50L*d4 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D3*50L*FL8*d4*4F HRC60",
+      "variantId": 8255
+    },
+    {
+      "size": "D3×50L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D3*50L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*50L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 153
+    },
+    {
+      "size": "D3×50L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D3*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*50L*FL9*d6*4F 55HRC COPPERR (6mm shank)",
+      "variantId": 108
+    },
+    {
+      "size": "D3×75L×d3",
+      "option": "55 HRC",
+      "price": 340,
+      "title": "Carbide Endmill 4 Flute D3*75L*d3 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*75L*FL12*d3*4F 55HRC Copper White Nobe\nCarbide Endmill 4 Flute D3*75L*d3 55 HRC\nCarbide Endmill D3*75L*FL12*d3*4F 55HRC Copper Standard\nCarbide Endmill 4 Flute D3*75L*d3 55 HRC\nCarbide Endmill D3*75L*FL12*d3*4F 55HRC Copper Red Nobe",
+      "variantId": 9283
+    },
+    {
+      "size": "D3×75L×d3",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D3*75L*d3 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*75L*d3*4F 65 HRC (Black/Blue coated)",
+      "variantId": 154
+    },
+    {
+      "size": "D3×100L×d3",
+      "option": "55 HRC · Red cap",
+      "price": 490,
+      "title": "Carbide Endmill 4 Flute D3*100L*d3 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*100L*FL17*d3*4F 55HRC Copper Red Nobe",
+      "variantId": 4022
+    },
+    {
+      "size": "D3×100L×d3",
+      "option": "55 HRC · Standard",
+      "price": 546,
+      "title": "Carbide Endmill 4 Flute D3*100L*d3 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*100L*FL20*d3*4F 55HRC Copper Standard",
+      "variantId": 67
+    },
+    {
+      "size": "D3×100L×d3",
+      "option": "55 HRC · White cap",
+      "price": 529,
+      "title": "Carbide Endmill 4 Flute D3*100L*d3 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*100L*FL17*d3*4F 55HRC Copper White Nobe",
+      "variantId": 9284
+    },
+    {
+      "size": "D3×100L×d3",
+      "option": "65 HRC",
+      "price": 472,
+      "title": "Carbide Endmill 4 Flute D3*100L*d3 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3*100L*d3*4F 65 HRC (Black/Blue coated)",
+      "variantId": 155
+    },
+    {
+      "size": "D3.5×50L×d4",
+      "option": "55 HRC",
+      "price": 250,
+      "title": "Carbide Endmill 4 Flute D3.5*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D3.5*50L*d4*4F 55 HRC (Black/Blue coated)",
+      "variantId": 4021
+    },
+    {
+      "size": "D4×50L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 217,
+      "title": "Carbide Endmill 4 Flute D4*50L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*50L*FL12*d4*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D4*50L*d4 55 HRC\nCarbide Endmill D4*50L*FL10*d4*4F 55HRC Copper Standard",
+      "variantId": 4091
+    },
+    {
+      "size": "D4×50L×d4",
+      "option": "55 HRC · White cap",
+      "price": 267,
+      "title": "Carbide Endmill 4 Flute D4*50L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*50L*FL12*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9285
+    },
+    {
+      "size": "D4×50L×d4",
+      "option": "60 HRC",
+      "price": 322,
+      "title": "Carbide Endmill 4 Flute D4*50L*d4 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D4*50L*FL10*d4*4F HRC60\nCarbide Endmill 4 Flute D4*50L*d4 60 HRC\nDeskar Endmill D4*50L*FL10*d4*4F LF20S",
+      "variantId": 8256
+    },
+    {
+      "size": "D4×50L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D4*50L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*50L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 156
+    },
+    {
+      "size": "D4×50L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D4*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*50L*FL12*d6*4F 55HRC COPPER (6mm shank)",
+      "variantId": 109
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "55 HRC · Premium black",
+      "price": 288,
+      "title": "Carbide Endmill 4 Flute D4*75L*d4 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "R0.5*D4*75L*d4*4F STT55H BLACK CORNER RADIUS ENDMILL\nCarbide Endmill 4 Flute D4*75L*d4 55 HRC\nCarbide Endmill D4*75L*FL15*d4*4F 55HRC Copper Standard",
+      "variantId": 4125
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 356,
+      "title": "Carbide Endmill 4 Flute D4*75L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*75L*FL18*d4*4F 55HRC Copper Red Nobe",
+      "variantId": 2973
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "55 HRC · White cap",
+      "price": 466,
+      "title": "Carbide Endmill 4 Flute D4*75L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*75L*FL18*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9286
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "60 HRC",
+      "price": 465,
+      "title": "Carbide Endmill 4 Flute D4*75L*d4 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D4*75L*FL17*d4*4F HRC60",
+      "variantId": 8260
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D4*75L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*75L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 157
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "55 HRC · Premium black",
+      "price": 378,
+      "title": "Carbide Endmill 4 Flute D4*100L*d4 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "R0.5*D4*100L*d4*4F STT55H BLACK CORNER RADIUS ENDMILL",
+      "variantId": 7049
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "55 HRC · Red cap",
+      "price": 490,
+      "title": "Carbide Endmill 4 Flute D4*100L*d4 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*100L*FL20*d4*4F 55HRC Copper Red Nobe",
+      "variantId": 4092
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "55 HRC · Standard",
+      "price": 650,
+      "title": "Carbide Endmill 4 Flute D4*100L*d4 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*100L*FL20*d4*4F 55HRC Copper Standard",
+      "variantId": 70
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "55 HRC · White cap",
+      "price": 630,
+      "title": "Carbide Endmill 4 Flute D4*100L*d4 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*100L*FL20*d4*4F 55HRC Copper White Nobe",
+      "variantId": 9287
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D4*100L*d4 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D4*100L*d4*4F 65 HRC (Black/Blue coated)",
+      "variantId": 158
+    },
+    {
+      "size": "D5×50L×d5",
+      "option": "55 HRC",
+      "price": 554,
+      "title": "Carbide Endmill 4 Flute D5*50L*d5 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*50L*FL15*d5*4F 55HRC Copper White Nobe\nCarbide Endmill 4 Flute D5*50L*d5 55 HRC\nCarbide Endmill D5*50L*FL15*d5*4F 55HRC Copper Standard\nCarbide Endmill 4 Flute D5*50L*d5 55 HRC\nCarbide Endmill D5*50L*FL15*d5*4F 55HRC Copper Red Nobe",
+      "variantId": 9288
+    },
+    {
+      "size": "D5×50L×d5",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D5*50L*d5 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*50L*d5*4F 65 HRC (Black/Blue coated)",
+      "variantId": 4498
+    },
+    {
+      "size": "D5×50L×d6",
+      "option": "55 HRC",
+      "price": 360,
+      "title": "Carbide Endmill 4 Flute D5*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*50L*d6*4F 55 HRC (Black/Blue coated)\nCarbide Endmill 4 Flute D5*50L*d6 55 HRC\nR0.5*D5*50L*d6*4F STT55H BLACK CORNER RADIUS ENDMILL\nCarbide Endmill 4 Flute D5*50L*d6 55 HRC\nR1*D5*50L*d6*4F STT55H BLACK CORNER RADIUS ENDMILL\nCarbide Endmill 4 Flute D5*50L*d6 55 HRC\nCarbide Endmill D5*50L*FL15*d6*4F 55HRC COPPER (6mm shank)",
+      "variantId": 8127
+    },
+    {
+      "size": "D5×50L×d6",
+      "option": "60 HRC",
+      "price": 700,
+      "title": "Carbide Endmill 4 Flute D5*50L*d6 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D5*50L*FL13*d6*4F HRC60\nCarbide Endmill 4 Flute D5*50L*d6 60 HRC\nDeskar Endmill D5*50L*FL13*d6*4F LF20S",
+      "variantId": 8257
+    },
+    {
+      "size": "D5×50L×d6",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D5*50L*d6 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*50L*FL15*d6*4F 65HRC BLUE (6mm shank)",
+      "variantId": 159
+    },
+    {
+      "size": "D5×75L×d5",
+      "option": "55 HRC · Red cap",
+      "price": 714,
+      "title": "Carbide Endmill 4 Flute D5*75L*d5 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*75L*FL20*d5*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D5*75L*d5 55 HRC\nCarbide Endmill D5*75L*FL20*d5*4F 55HRC Copper Standard",
+      "variantId": 2975
+    },
+    {
+      "size": "D5×75L×d5",
+      "option": "55 HRC · White cap",
+      "price": 857,
+      "title": "Carbide Endmill 4 Flute D5*75L*d5 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*75L*FL20*d5*4F 55HRC Copper White Nobe",
+      "variantId": 9289
+    },
+    {
+      "size": "D5×75L×d5",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D5*75L*d5 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*75L*d5*4F 65 HRC (Black/Blue coated)",
+      "variantId": 160
+    },
+    {
+      "size": "D5×100L×d5",
+      "option": "55 HRC · Red cap",
+      "price": 980,
+      "title": "Carbide Endmill 4 Flute D5*100L*d5 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*100L*FL22*d5*4F 55HRC Copper Red Nobe",
+      "variantId": 4062
+    },
+    {
+      "size": "D5×100L×d5",
+      "option": "55 HRC · Standard",
+      "price": 1118,
+      "title": "Carbide Endmill 4 Flute D5*100L*d5 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*100L*FL25*d5*4F 55HRC Copper Standard",
+      "variantId": 73
+    },
+    {
+      "size": "D5×100L×d5",
+      "option": "55 HRC · White cap",
+      "price": 1084,
+      "title": "Carbide Endmill 4 Flute D5*100L*d5 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*100L*FL22*d5*4F 55HRC Copper White Nobe",
+      "variantId": 9290
+    },
+    {
+      "size": "D5×100L×d5",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D5*100L*d5 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D5*100L*d5*4F 65 HRC (Black/Blue coated)",
+      "variantId": 161
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "55 HRC · Red cap",
+      "price": 490,
+      "title": "Carbide Endmill 4 Flute D6*50L*d6 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*50L*FL21*d6*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D6*50L*d6 55 HRC\nCarbide Endmill D6*50L*FL15*d6*4F 55HRC Copper Standard",
+      "variantId": 4161
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "55 HRC · White cap",
+      "price": 605,
+      "title": "Carbide Endmill 4 Flute D6*50L*d6 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*50L*FL21*d6*4F 55HRC Copper White Nobe",
+      "variantId": 9291
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "60 HRC",
+      "price": 700,
+      "title": "Carbide Endmill 4 Flute D6*50L*d6 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D6*50L*FL15*d6*4F HRC60\nCarbide Endmill 4 Flute D6*50L*d6 60 HRC\nDeskar Endmill D6*50L*FL15*d6*4F LF20S",
+      "variantId": 8258
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D6*50L*d6 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*50L*d6*4F 65 HRC (Black/Blue coated)",
+      "variantId": 162
+    },
+    {
+      "size": "D6×75L×d6",
+      "option": "55 HRC · Red cap",
+      "price": 714,
+      "title": "Carbide Endmill 4 Flute D6*75L*d6 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*75L*FL25*d6*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D6*75L*d6 55 HRC\nCarbide Endmill D6*75L*FL25*d6*4F 55HRC Copper Standard",
+      "variantId": 2944
+    },
+    {
+      "size": "D6×75L×d6",
+      "option": "55 HRC · White cap",
+      "price": 945,
+      "title": "Carbide Endmill 4 Flute D6*75L*d6 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*75L*FL25*d6*4F 55HRC Copper White Nobe",
+      "variantId": 9292
+    },
+    {
+      "size": "D6×75L×d6",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D6*75L*d6 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*75L*d6*4F 65 HRC (Black/Blue coated)",
+      "variantId": 163
+    },
+    {
+      "size": "D6×100L×d6",
+      "option": "55 HRC · Red cap",
+      "price": 1001,
+      "title": "Carbide Endmill 4 Flute D6*100L*d6 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*100L*FL28*d6*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D6*100L*d6 55 HRC\nCarbide Endmill D6*100L*FL30*d6*4F 55HRC Copper Standard",
+      "variantId": 4157
+    },
+    {
+      "size": "D6×100L×d6",
+      "option": "55 HRC · White cap",
+      "price": 1260,
+      "title": "Carbide Endmill 4 Flute D6*100L*d6 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*100L*FL28*d6*4F 55HRC Copper White Nobe",
+      "variantId": 9293
+    },
+    {
+      "size": "D6×100L×d6",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D6*100L*d6 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*100L*d6*4F 65 HRC (Black/Blue coated)",
+      "variantId": 164
+    },
+    {
+      "size": "D6×150L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D6*150L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "D6*150L*44*d6*4F STT55H COPPER\nCarbide Endmill 4 Flute D6*150L*d6 55 HRC\nCarbide Endmill D6*150L*FL44*d6*4F 55HRC Copper Standard",
+      "variantId": 7788
+    },
+    {
+      "size": "D6×150L×d6",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D6*150L*d6 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D6*150L*d6*4F 65 HRC (Black/Blue coated)",
+      "variantId": 165
+    },
+    {
+      "size": "D7×60L×d8",
+      "option": "55 HRC",
+      "price": 900,
+      "title": "Carbide Endmill 4 Flute D7*60L*d8 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D7*60L*d8*4F 55 HRC (Black/Blue coated)",
+      "variantId": 4477
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "55 HRC · Black/Blue",
+      "price": 1458,
+      "title": "Carbide Endmill 4 Flute D8*60L*d8 55 HRC (Black/Blue)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*60L*d8*4F 55 HRC (Black/Blue coated)",
+      "variantId": 8155
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "55 HRC · Red cap",
+      "price": 956,
+      "title": "Carbide Endmill 4 Flute D8*60L*d8 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*60L*FL25*d8*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D8*60L*d8 55 HRC\nCarbide Endmill D8*60L*FL20*d8*4F 55HRC Copper Standard",
+      "variantId": 4094
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "55 HRC · White cap",
+      "price": 1212,
+      "title": "Carbide Endmill 4 Flute D8*60L*d8 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*60L*FL25*d8*4F 55HRC Copper White Nobe",
+      "variantId": 9294
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "60 HRC",
+      "price": 1400,
+      "title": "Carbide Endmill 4 Flute D8*60L*d8 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D8*60L*FL25*d8*4F HRC60\nCarbide Endmill 4 Flute D8*60L*d8 60 HRC\nDeskar Endmill D8*60L*FL20*d8*4F LF20S",
+      "variantId": 8259
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D8*60L*d8 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*60L*d8*4F 65 HRC (Black/Blue coated)",
+      "variantId": 166
+    },
+    {
+      "size": "D8×75L×d8",
+      "option": "55 HRC · Red cap",
+      "price": 1246,
+      "title": "Carbide Endmill 4 Flute D8*75L*d8 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*75L*FL30*d8*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D8*75L*d8 55 HRC\nCarbide Endmill D8*75L*FL25*d8*4F 55HRC Copper Standard",
+      "variantId": 2976
+    },
+    {
+      "size": "D8×75L×d8",
+      "option": "55 HRC · White cap",
+      "price": 1575,
+      "title": "Carbide Endmill 4 Flute D8*75L*d8 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*75L*FL30*d8*4F 55HRC Copper White Nobe",
+      "variantId": 9295
+    },
+    {
+      "size": "D8×75L×d8",
+      "option": "60 HRC",
+      "price": 1778,
+      "title": "Carbide Endmill 4 Flute D8*75L*d8 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D8*75L*FL25*d8*4F HRC60",
+      "variantId": 8261
+    },
+    {
+      "size": "D8×75L×d8",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D8*75L*d8 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*75L*d8*4F 65 HRC (Black/Blue coated)",
+      "variantId": 167
+    },
+    {
+      "size": "D8×100L×d8",
+      "option": "55 HRC · Red cap",
+      "price": 1645,
+      "title": "Carbide Endmill 4 Flute D8*100L*d8 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*100L*FL30*d8*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D8*100L*d8 55 HRC\nCarbide Endmill D8*100L*FL35*d8*4F 55HRC Copper Standard",
+      "variantId": 4095
+    },
+    {
+      "size": "D8×100L×d8",
+      "option": "55 HRC · White cap",
+      "price": 2142,
+      "title": "Carbide Endmill 4 Flute D8*100L*d8 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*100L*FL30*d8*4F 55HRC Copper White Nobe",
+      "variantId": 9296
+    },
+    {
+      "size": "D8×100L×d8",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D8*100L*d8 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*100L*d8*4F 65 HRC (Black/Blue coated)",
+      "variantId": 168
+    },
+    {
+      "size": "D8×150L×d8",
+      "option": "55 HRC",
+      "price": 3175,
+      "title": "Carbide Endmill 4 Flute D8*150L*d8 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*150L*FL35*d8*4F 55HRC Copper White Nobe\nCarbide Endmill 4 Flute D8*150L*d8 55 HRC\nCarbide Endmill D8*150L*FL50*d8*4F 55HRC Copper Standard\nCarbide Endmill 4 Flute D8*150L*d8 55 HRC\nCarbide Endmill D8*150L*FL35*d8*4F 55HRC Copper Red Nobe",
+      "variantId": 9297
+    },
+    {
+      "size": "D8×150L×d8",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D8*150L*d8 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D8*150L*d8*4F 65 HRC (Black/Blue coated)",
+      "variantId": 169
+    },
+    {
+      "size": "D10×70L×d10",
+      "option": "55 HRC",
+      "price": 2184,
+      "title": "Carbide Endmill 4 Flute D10*70L*d10 55 HRC",
+      "isNew": false,
+      "oldTitles": "D10*70L*26*d10*4F RUHI COPPER ENDMILL",
+      "variantId": 7786
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "55 HRC · Black/Blue",
+      "price": 2100,
+      "title": "Carbide Endmill 4 Flute D10*75L*d10 55 HRC (Black/Blue)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*75L*d10*4F 55 HRC (Black/Blue coated)\nCarbide Endmill 4 Flute D10*75L*d10 55 HRC\nCarbide Endmill D10*75L*FL25*d10*4F 55HRC Black ACHTECK\nCarbide Endmill 4 Flute D10*75L*d10 55 HRC\nCarbide Endmill D10*75L*FL25*d10*4F 55HRC Black ACHTECK Grey Box",
+      "variantId": 9076
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "55 HRC · Red cap",
+      "price": 1800,
+      "title": "Carbide Endmill 4 Flute D10*75L*d10 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*75L*FL30*d10*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D10*75L*d10 55 HRC\nCarbide Endmill D10*75L*FL26*d10*4F 55HRC Copper Standard",
+      "variantId": 4066
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "55 HRC · White cap",
+      "price": 2344,
+      "title": "Carbide Endmill 4 Flute D10*75L*d10 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*75L*FL30*d10*4F 55HRC Copper White Nobe",
+      "variantId": 9298
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "60 HRC",
+      "price": 2698,
+      "title": "Carbide Endmill 4 Flute D10*75L*d10 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D10*75L*FL30*d10*4F HRC60\nCarbide Endmill 4 Flute D10*75L*d10 60 HRC\nDeskar Endmill D10*75L*FL25*d10*4F LF20S",
+      "variantId": 8262
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D10*75L*d10 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*75L*d10*4F 65 HRC (Black/Blue coated)",
+      "variantId": 170
+    },
+    {
+      "size": "D10×100L×d10",
+      "option": "55 HRC · Red cap",
+      "price": 2520,
+      "title": "Carbide Endmill 4 Flute D10*100L*d10 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*100L*FL30*d10*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D10*100L*d10 55 HRC\nCarbide Endmill D10*100L*FL30*d10*4F 55HRC Copper Standard",
+      "variantId": 2949
+    },
+    {
+      "size": "D10×100L×d10",
+      "option": "55 HRC · White cap",
+      "price": 3276,
+      "title": "Carbide Endmill 4 Flute D10*100L*d10 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*100L*FL30*d10*4F 55HRC Copper White Nobe",
+      "variantId": 9299
+    },
+    {
+      "size": "D10×100L×d10",
+      "option": "60 HRC",
+      "price": 3640,
+      "title": "Carbide Endmill 4 Flute D10*100L*d10 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D10*100L*FL45*d10*4F HRC60",
+      "variantId": 8263
+    },
+    {
+      "size": "D10×100L×d10",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D10*100L*d10 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*100L*d10*4F 65 HRC (Black/Blue coated)",
+      "variantId": 171
+    },
+    {
+      "size": "D10×150L×d10",
+      "option": "55 HRC · Red cap",
+      "price": 3822,
+      "title": "Carbide Endmill 4 Flute D10*150L*d10 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*150L*FL40*d10*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D10*150L*d10 55 HRC\nCarbide Endmill D10*150L*FL40*d10*4F 55HRC Copper Standard",
+      "variantId": 4064
+    },
+    {
+      "size": "D10×150L×d10",
+      "option": "55 HRC · White cap",
+      "price": 4914,
+      "title": "Carbide Endmill 4 Flute D10*150L*d10 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*150L*FL40*d10*4F 55HRC Copper White Nobe",
+      "variantId": 9300
+    },
+    {
+      "size": "D10×150L×d10",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D10*150L*d10 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D10*150L*d10*4F 65 HRC (Black/Blue coated)",
+      "variantId": 172
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "55 HRC · Black/Blue",
+      "price": 3924,
+      "title": "Carbide Endmill 4 Flute D12*75L*d12 55 HRC (Black/Blue)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*75L*d12*4F 55 HRC (Black/Blue coated)",
+      "variantId": 8160
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "55 HRC · Red cap",
+      "price": 2520,
+      "title": "Carbide Endmill 4 Flute D12*75L*d12 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*75L*FL33*d12*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D12*75L*d12 55 HRC\nCarbide Endmill D12*75L*FL36*d12*4F 55HRC Copper Standard",
+      "variantId": 2946
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "55 HRC · White cap",
+      "price": 3323,
+      "title": "Carbide Endmill 4 Flute D12*75L*d12 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*75L*FL33*d12*4F 55HRC Copper White Nobe",
+      "variantId": 9301
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "60 HRC",
+      "price": 3822,
+      "title": "Carbide Endmill 4 Flute D12*75L*d12 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D12*75L*FL30*d12*4F HRC60\nCarbide Endmill 4 Flute D12*75L*d12 60 HRC\nDeskar Endmill D12*75L*FL30*d12*4F LF20S",
+      "variantId": 8264
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D12*75L*d12 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*75L*d12*4F 65 HRC (Black/Blue coated)",
+      "variantId": 173
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "55 HRC · ACHTECK",
+      "price": 4350,
+      "title": "Carbide Endmill 4 Flute D12*100L*d12 55 HRC (ACHTECK)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*100L*FL45*d12*4F 55HRC Black ACHTECK",
+      "variantId": 9074
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "55 HRC · Red cap",
+      "price": 2800,
+      "title": "Carbide Endmill 4 Flute D12*100L*d12 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*100L*FL36*d12*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D12*100L*d12 55 HRC\nCarbide Endmill D12*100L*FL45*d12*4F 55HRC Copper Standard",
+      "variantId": 2947
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "55 HRC · White cap",
+      "price": 4536,
+      "title": "Carbide Endmill 4 Flute D12*100L*d12 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*100L*FL36*d12*4F 55HRC Copper White Nobe",
+      "variantId": 9302
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "60 HRC",
+      "price": 5040,
+      "title": "Carbide Endmill 4 Flute D12*100L*d12 60 HRC",
+      "isNew": false,
+      "oldTitles": "Deskar Endmill D12*100L*FL50*d12*4F HRC60",
+      "variantId": 8265
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D12*100L*d12 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*100L*d12*4F 65 HRC (Black/Blue coated)",
+      "variantId": 174
+    },
+    {
+      "size": "D12×150L×d12",
+      "option": "55 HRC · Red cap",
+      "price": 5320,
+      "title": "Carbide Endmill 4 Flute D12*150L*d12 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*150L*FL45*d12*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D12*150L*d12 55 HRC\nCarbide Endmill D12*150L*FL64*d12*4F 55HRC Copper Standard",
+      "variantId": 4065
+    },
+    {
+      "size": "D12×150L×d12",
+      "option": "55 HRC · White cap",
+      "price": 6930,
+      "title": "Carbide Endmill 4 Flute D12*150L*d12 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*150L*FL45*d12*4F 55HRC Copper White Nobe",
+      "variantId": 9303
+    },
+    {
+      "size": "D12×150L×d12",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D12*150L*d12 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D12*150L*d12*4F 65 HRC (Black/Blue coated)",
+      "variantId": 175
+    },
+    {
+      "size": "D14×80L×d14",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D14*80L*d14 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D14*80L*FL36*d14*4F 55HRC Copper Standard",
+      "variantId": 88
+    },
+    {
+      "size": "D14×80L×d14",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D14*80L*d14 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D14*80L*d14*4F 65 HRC (Black/Blue coated)",
+      "variantId": 176
+    },
+    {
+      "size": "D14×100L×d14",
+      "option": "55 HRC",
+      "price": 3672,
+      "title": "Carbide Endmill 4 Flute D14*100L*d14 55 HRC",
+      "isNew": false,
+      "oldTitles": "R2*D14*100L*d14*4F STT55H BLACK CORNER RADIUS ENDMILL\nCarbide Endmill 4 Flute D14*100L*d14 55 HRC\nCarbide Endmill D14*100L*FL45*d14*4F 55HRC Copper Standard",
+      "variantId": 4149
+    },
+    {
+      "size": "D14×100L×d14",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D14*100L*d14 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D14*100L*d14*4F 65 HRC (Black/Blue coated)",
+      "variantId": 177
+    },
+    {
+      "size": "D14×150L×d14",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D14*150L*d14 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D14*150L*FL70*d14*4F 55HRC Copper Standard",
+      "variantId": 90
+    },
+    {
+      "size": "D14×150L×d14",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D14*150L*d14 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D14*150L*d14*4F 65 HRC (Black/Blue coated)",
+      "variantId": 178
+    },
+    {
+      "size": "D16×100L×d16",
+      "option": "55 HRC · ACHTECK",
+      "price": 7560,
+      "title": "Carbide Endmill 4 Flute D16*100L*d16 55 HRC (ACHTECK)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*100L*FL36*d16*4F 55HRC Black ACHTECK",
+      "variantId": 9073
+    },
+    {
+      "size": "D16×100L×d16",
+      "option": "55 HRC · Red cap",
+      "price": 6160,
+      "title": "Carbide Endmill 4 Flute D16*100L*d16 55 HRC (Red cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*100L*FL46*d16*4F 55HRC Copper Red Nobe\nCarbide Endmill 4 Flute D16*100L*d16 55 HRC\nCarbide Endmill D16*100L*FL48*d16*4F 55HRC Copper Standard",
+      "variantId": 2948
+    },
+    {
+      "size": "D16×100L×d16",
+      "option": "55 HRC · White cap",
+      "price": 7978,
+      "title": "Carbide Endmill 4 Flute D16*100L*d16 55 HRC (White cap)",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*100L*FL46*d16*4F 55HRC Copper White Nobe",
+      "variantId": 9304
+    },
+    {
+      "size": "D16×100L×d16",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D16*100L*d16 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*100L*d16*4F 65 HRC (Black/Blue coated)",
+      "variantId": 179
+    },
+    {
+      "size": "D16×150L×d16",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D16*150L*d16 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*150L*FL80*d16*4F 55HRC Copper Standard",
+      "variantId": 92
+    },
+    {
+      "size": "D16×150L×d16",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D16*150L*d16 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*150L*d16*4F 65 HRC (Black/Blue coated)",
+      "variantId": 180
+    },
+    {
+      "size": "D16×150L×d16",
+      "option": "ZCC.CT",
+      "price": 9999,
+      "title": "Carbide Endmill 4 Flute D16*150L*d16 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D16*150L*FL55*d16*4F Black ZCC.CT",
+      "variantId": 9460
+    },
+    {
+      "size": "D18×100L×d18",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D18*100L*d18 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D18*100L*FL54*d18*4F 55HRC Copper Standard",
+      "variantId": 93
+    },
+    {
+      "size": "D18×100L×d18",
+      "option": "65 HRC",
+      "price": 6275,
+      "title": "Carbide Endmill 4 Flute D18*100L*d18 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D18*100L*d18*4F 65 HRC (Black/Blue coated)",
+      "variantId": 181
+    },
+    {
+      "size": "D18×150L×d18",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D18*150L*d18 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D18*150L*FL80*d18*4F 55HRC Copper Standard",
+      "variantId": 94
+    },
+    {
+      "size": "D18×150L×d18",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D18*150L*d18 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D18*150L*d18*4F 65 HRC (Black/Blue coated)",
+      "variantId": 182
+    },
+    {
+      "size": "D20×100L×d20",
+      "option": "55 HRC",
+      "price": 7038,
+      "title": "Carbide Endmill 4 Flute D20*100L*d20 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D20*100L*d20*4F STT55H BLACK CORNER RADIUS ENDMILL\nCarbide Endmill 4 Flute D20*100L*d20 55 HRC\nCarbide Endmill D20*100L*FL50*d20*4F 55HRC Copper Standard",
+      "variantId": 4144
+    },
+    {
+      "size": "D20×100L×d20",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D20*100L*d20 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D20*100L*d20*4F 65 HRC (Black/Blue coated)",
+      "variantId": 183
+    },
+    {
+      "size": "D20×150L×d20",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Endmill 4 Flute D20*150L*d20 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D20*150L*FL81*d20*4F 55HRC Copper Standard",
+      "variantId": 96
+    },
+    {
+      "size": "D20×150L×d20",
+      "option": "YG1",
+      "price": 12099,
+      "title": "Carbide Endmill 4 Flute D20*150L*d20 YG1",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D20*150L*FL75*d20*4F Black YG1",
+      "variantId": 9461
+    },
+    {
+      "size": "D20×150L×d20",
+      "option": "ZCC.CT",
+      "price": 13300,
+      "title": "Carbide Endmill 4 Flute D20*150L*d20 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D20*150L*FL60*d20*4F Black ZCC.CT",
+      "variantId": 9459
+    },
+    {
+      "size": "D25×100L×d25",
+      "option": "55 HRC",
+      "price": 13795,
+      "title": "Carbide Endmill 4 Flute D25*100L*d25 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D25*100L*FL54*d25*4F 55HRC Copper Standard",
+      "variantId": 2799
+    },
+    {
+      "size": "D25×150L×d25",
+      "option": "55 HRC",
+      "price": 19916,
+      "title": "Carbide Endmill 4 Flute D25*150L*d25 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D25*150L*FL72*d25*4F 55HRC Copper Standard",
+      "variantId": 2764
+    },
+    {
+      "size": "D25×200L×d25",
+      "option": "55 HRC",
+      "price": 26617,
+      "title": "Carbide Endmill 4 Flute D25*200L*d25 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill D25*200L*FL92*d25*4F 55HRC Copper Standard",
+      "variantId": 2808
+    }
+  ]
+}

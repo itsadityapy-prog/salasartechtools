@@ -1,0 +1,20 @@
+{
+  "name": "CCMT CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/ccmt-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1083,
+  "variants": [
+    {
+      "size": "09T308",
+      "option": "",
+      "price": 750,
+      "title": "CBN CCMT 09T308",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5936
+    }
+  ]
+}

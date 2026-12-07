@@ -1,0 +1,110 @@
+{
+  "name": "WCMX U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/wcmx-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1076,
+  "variants": [
+    {
+      "size": "030204",
+      "option": "FN STT10C",
+      "price": null,
+      "title": "WCMX 030204 FN STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5793
+    },
+    {
+      "size": "030208",
+      "option": "FN CP2630TN CRM",
+      "price": 84,
+      "title": "WCMX 030208 FN CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7267
+    },
+    {
+      "size": "030208",
+      "option": "MF LF6118 DESKAR",
+      "price": 76,
+      "title": "WCMX 030208 MF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5928
+    },
+    {
+      "size": "040204",
+      "option": "FN STT10C",
+      "price": 109,
+      "title": "WCMX 040204 FN STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5794
+    },
+    {
+      "size": "040208",
+      "option": "FN CP2630TN CRM",
+      "price": 84,
+      "title": "WCMX 040208 FN CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7268
+    },
+    {
+      "size": "040208",
+      "option": "MF LF6118 DESKAR",
+      "price": 76,
+      "title": "WCMX 040208 MF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5929
+    },
+    {
+      "size": "040208",
+      "option": "STT70C",
+      "price": null,
+      "title": "WCMX 040208 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7880
+    },
+    {
+      "size": "050308",
+      "option": "FN CP2630TN CRM",
+      "price": 126,
+      "title": "WCMX 050308 FN CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7269
+    },
+    {
+      "size": "06T308",
+      "option": "FN CP2430 CRM",
+      "price": 210,
+      "title": "WCMX 06T308 FN CP2430 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8315
+    },
+    {
+      "size": "06T308",
+      "option": "FN CP2630TN CRM",
+      "price": 119,
+      "title": "WCMX 06T308 FN CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7270
+    },
+    {
+      "size": "080412",
+      "option": "FN CP2630TN CRM",
+      "price": 236,
+      "title": "WCMX 080412 FN CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7277
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ENMX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/enmx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1105,
+  "variants": [
+    {
+      "size": "1206",
+      "option": "T3 GM ZSG20 ZCC.CT",
+      "price": 120,
+      "title": "ENMX 1206T3 GM ZSG20 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8222
+    }
+  ]
+}

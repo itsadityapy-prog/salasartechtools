@@ -1,0 +1,38 @@
+{
+  "name": "TNMG CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tnmg-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1116,
+  "variants": [
+    {
+      "size": "160404",
+      "option": "",
+      "price": 600,
+      "title": "CBN TNMG 160404",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9106
+    },
+    {
+      "size": "160408",
+      "option": "",
+      "price": 600,
+      "title": "CBN TNMG 160408",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9107
+    },
+    {
+      "size": "160412",
+      "option": "",
+      "price": 600,
+      "title": "CBN TNMG 160412",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9108
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "PNMU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/pnmu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1120,
+  "variants": [
+    {
+      "size": "0905",
+      "option": "XNER GM3 JGA20F ZZJG",
+      "price": 392,
+      "title": "PNMU 0905 XNER GM3 JGA20F ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8424
+    },
+    {
+      "size": "1206",
+      "option": "ST YG613",
+      "price": null,
+      "title": "PNMU 1206 ST YG613",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8274
+    }
+  ]
+}

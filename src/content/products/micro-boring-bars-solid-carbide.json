@@ -1,0 +1,56 @@
+{
+  "name": "Micro Boring Bars (Solid Carbide)",
+  "category": "Turning",
+  "type": "Boring Tools",
+  "photo": "/img/products/micro-boring-bars-solid-carbide/photo.jpg",
+  "description": "Boring heads, boring bars and setting accessories for precise bores.",
+  "alsoListedIn": [],
+  "productId": 1123,
+  "variants": [
+    {
+      "size": "MIR4A60L15",
+      "option": "",
+      "price": null,
+      "title": "MIR4A60L15 SC MICRO BORING BAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 618
+    },
+    {
+      "size": "MNR3R0.2L15",
+      "option": "",
+      "price": 700,
+      "title": "MNR3R0.2L15 SC MICRO BORING BAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8039
+    },
+    {
+      "size": "MNR4R0.2L15",
+      "option": "",
+      "price": null,
+      "title": "MNR4R0.2L15 SC MICRO BORING BAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 608
+    },
+    {
+      "size": "MNR5R0.2L15",
+      "option": "",
+      "price": null,
+      "title": "MNR5R0.2L15 SC MICRO BORING BAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 609
+    },
+    {
+      "size": "MPR4R0.2L15",
+      "option": "",
+      "price": null,
+      "title": "MPR4R0.2L15 SC MICRO BORING BAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 678
+    }
+  ]
+}

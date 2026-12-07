@@ -1,0 +1,38 @@
+{
+  "name": "TNGA PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tnga-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1045,
+  "variants": [
+    {
+      "size": "160402",
+      "option": "",
+      "price": 392,
+      "title": "PCD TNGA 160402",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8352
+    },
+    {
+      "size": "160404",
+      "option": "",
+      "price": 469,
+      "title": "PCD TNGA 160404",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5987
+    },
+    {
+      "size": "160408",
+      "option": "",
+      "price": 392,
+      "title": "PCD TNGA 160408",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2102
+    }
+  ]
+}

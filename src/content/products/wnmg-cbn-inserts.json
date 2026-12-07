@@ -1,0 +1,38 @@
+{
+  "name": "WNMG CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/wnmg-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1117,
+  "variants": [
+    {
+      "size": "080404",
+      "option": "",
+      "price": 600,
+      "title": "CBN WNMG 080404",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9109
+    },
+    {
+      "size": "080408",
+      "option": "",
+      "price": 600,
+      "title": "CBN WNMG 080408",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9110
+    },
+    {
+      "size": "080412",
+      "option": "",
+      "price": 600,
+      "title": "CBN WNMG 080412",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9111
+    }
+  ]
+}

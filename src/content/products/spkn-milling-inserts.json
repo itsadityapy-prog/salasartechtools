@@ -1,0 +1,92 @@
+{
+  "name": "SPKN Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/spkn-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1077,
+  "variants": [
+    {
+      "size": "1203",
+      "option": "EDL MR1000K MR WEDIA",
+      "price": null,
+      "title": "SPKN 1203 EDL MR1000K MR WEDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5860
+    },
+    {
+      "size": "1203",
+      "option": "EDR MR2500P MRW",
+      "price": 378,
+      "title": "SPKN 1203 EDR MR2500P MRW",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5861
+    },
+    {
+      "size": "1203",
+      "option": "EDR MR3000P WIDIA",
+      "price": 364,
+      "title": "SPKN 1203 EDR MR3000P WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5862
+    },
+    {
+      "size": "1203",
+      "option": "EDR THM WIDIA",
+      "price": 280,
+      "title": "SPKN 1203 EDR THM WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8312
+    },
+    {
+      "size": "1203",
+      "option": "EDR TTMS WIDIA",
+      "price": null,
+      "title": "SPKN 1203 EDR TTMS WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5902
+    },
+    {
+      "size": "1203",
+      "option": "EDR WP35CM WIDIA",
+      "price": 329,
+      "title": "SPKN 1203 EDR WP35CM WIDIA",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9730
+    },
+    {
+      "size": "1504",
+      "option": "EDR MR2500P",
+      "price": null,
+      "title": "SPKN 1504 EDR MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5863
+    },
+    {
+      "size": "1504",
+      "option": "EDR MR3000P",
+      "price": null,
+      "title": "SPKN 1504 EDR MR3000P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5864
+    },
+    {
+      "size": "1504",
+      "option": "HR5130",
+      "price": null,
+      "title": "SPKN 1504 HR5130",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5797
+    }
+  ]
+}

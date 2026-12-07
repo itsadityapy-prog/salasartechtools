@@ -1,0 +1,65 @@
+{
+  "name": "Torx Keys – T Handle",
+  "category": "Spares & Accessories",
+  "type": "Torx Keys",
+  "photo": "/img/products/torx-keys-t-handle/photo.jpg",
+  "description": "Spare parts to keep your tool holders running: torx screws, keys, shims and clamps.",
+  "alsoListedIn": [],
+  "productId": 1151,
+  "variants": [
+    {
+      "size": "T6",
+      "option": "",
+      "price": 40,
+      "title": "TORX KEY T HANDLE RED T6",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1164
+    },
+    {
+      "size": "T8",
+      "option": "",
+      "price": 40,
+      "title": "TORX KEY T HANDLE RED T8",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9089
+    },
+    {
+      "size": "T10",
+      "option": "",
+      "price": 40,
+      "title": "TORX KEY T HANDLE RED T10",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9090
+    },
+    {
+      "size": "T15",
+      "option": "",
+      "price": 40,
+      "title": "TORX KEY T HANDLE RED T15",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9091
+    },
+    {
+      "size": "T20",
+      "option": "",
+      "price": 40,
+      "title": "TORX KEY T HANDLE RED T20",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9092
+    },
+    {
+      "size": "T25",
+      "option": "",
+      "price": 40,
+      "title": "TORX KEY T HANDLE RED T25",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9119
+    }
+  ]
+}

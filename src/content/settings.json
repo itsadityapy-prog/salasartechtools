@@ -1,0 +1,36 @@
+{
+  "businessName": "Salasar Tech Tools",
+  "shortName": "STT",
+  "address": "1/4649/30A, New Modern Shahdara, Delhi – 110032",
+  "city": "Delhi",
+  "phone": "+91 72178 31370",
+  "whatsapp": "917217831370",
+  "email": "salasartechtools@gmail.com",
+  "gstin": "07FVMPD7053L1Z4",
+  "whatsappChannel": "https://whatsapp.com/channel/0029Vb8CMXLGehERFwgucT1q",
+  "channelText": "Follow the SALASAR TECH TOOLS channel on WhatsApp for latest price drops and exclusive discounts",
+  "dispatchCutoff": "5 PM",
+  "discountTiers": [
+    {
+      "label": "Regular buyers",
+      "percent": 14
+    },
+    {
+      "label": "₹1–3 lakh a month",
+      "percent": 16
+    },
+    {
+      "label": "₹3–5 lakh+ a month",
+      "percent": 18
+    },
+    {
+      "label": "Any order above ₹1,00,000",
+      "percent": 20
+    },
+    {
+      "label": "STT Premium members",
+      "percent": 22
+    }
+  ],
+  "bigOrderAmount": 100000
+}

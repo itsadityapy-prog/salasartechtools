@@ -1,0 +1,74 @@
+{
+  "name": "Roughing Endmill – 4 Flute",
+  "category": "Milling",
+  "type": "Endmills",
+  "photo": "/img/products/roughing-endmill-4-flute/photo.jpg",
+  "description": "Solid carbide cutters for 3D profiling, mould & die finishing and heavy stock removal.",
+  "alsoListedIn": [],
+  "productId": 1004,
+  "variants": [
+    {
+      "size": "D4×50L×d4",
+      "option": "",
+      "price": 540,
+      "title": "Roughing Endmill 4 Flute D4*50L*d4",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D4*50L*4F*d4 - 154236-2",
+      "variantId": 9231
+    },
+    {
+      "size": "D5×50L×d5",
+      "option": "",
+      "price": 728,
+      "title": "Roughing Endmill 4 Flute D5*50L*d5",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D5*50L*4F*d5 - 154236-5",
+      "variantId": 9234
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "",
+      "price": 805,
+      "title": "Roughing Endmill 4 Flute D6*50L*d6",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D6*50L*4F*d6 - 154236-8",
+      "variantId": 9237
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "",
+      "price": 1533,
+      "title": "Roughing Endmill 4 Flute D8*60L*d8",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D8*60L*4F*d8 - 154236-11",
+      "variantId": 9240
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "",
+      "price": 2800,
+      "title": "Roughing Endmill 4 Flute D10*75L*d10",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D10*75L*4F*d10 - 154236-14",
+      "variantId": 9243
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "",
+      "price": 4130,
+      "title": "Roughing Endmill 4 Flute D12*75L*d12",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D12*75L*4F*d12 - 154236-16",
+      "variantId": 9245
+    },
+    {
+      "size": "D16×100L×d16",
+      "option": "",
+      "price": 9100,
+      "title": "Roughing Endmill 4 Flute D16*100L*d16",
+      "isNew": false,
+      "oldTitles": "Roughing Endmill D16*100L*4F*d16 - 154236-19",
+      "variantId": 9248
+    }
+  ]
+}

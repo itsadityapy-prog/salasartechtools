@@ -1,0 +1,29 @@
+{
+  "name": "4NKT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/4nkt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1115,
+  "variants": [
+    {
+      "size": "060308",
+      "option": "ML PV8310 METCERA (Copper)",
+      "price": 98,
+      "title": "4NKT 060308 ML PV8310 METCERA (Copper)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9068
+    },
+    {
+      "size": "060308",
+      "option": "ML PV8510 METCERA (Black)",
+      "price": 98,
+      "title": "4NKT 060308 ML PV8510 METCERA (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9067
+    }
+  ]
+}

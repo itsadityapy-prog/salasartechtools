@@ -1,0 +1,38 @@
+{
+  "name": "Revolving Centres",
+  "category": "Turning",
+  "type": "Lathe Accessories",
+  "photo": "/img/products/revolving-centres/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1124,
+  "variants": [
+    {
+      "size": "MT3",
+      "option": "",
+      "price": null,
+      "title": "Revolving Center MT3",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6765
+    },
+    {
+      "size": "MT4",
+      "option": "",
+      "price": null,
+      "title": "Revolving Center MT4",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6766
+    },
+    {
+      "size": "MT5",
+      "option": "",
+      "price": null,
+      "title": "Revolving Center MT5",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5726
+    }
+  ]
+}

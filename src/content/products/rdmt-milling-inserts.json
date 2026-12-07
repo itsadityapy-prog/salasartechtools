@@ -1,0 +1,128 @@
+{
+  "name": "RDMT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rdmt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1033,
+  "variants": [
+    {
+      "size": "1204",
+      "option": "CP2430 CRM",
+      "price": 218,
+      "title": "RDMT 1204 CP2430 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2844
+    },
+    {
+      "size": "1204",
+      "option": "JS STT10B",
+      "price": null,
+      "title": "RDMT 1204 JS STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7197
+    },
+    {
+      "size": "1204",
+      "option": "JS STT10C",
+      "price": null,
+      "title": "RDMT 1204 JS STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2490
+    },
+    {
+      "size": "1204",
+      "option": "MOT GM GA4225 GESAC",
+      "price": 180,
+      "title": "RDMT 1204MOT GM GA4225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8308
+    },
+    {
+      "size": "1204",
+      "option": "MOT GM GA4230 GESAC",
+      "price": 180,
+      "title": "RDMT 1204MOT GM GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8309
+    },
+    {
+      "size": "1204",
+      "option": "MQ LF6018 DESKAR (BLACK)",
+      "price": 157,
+      "title": "RDMT 1204 MQ LF6018 DESKAR (BLACK)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6065
+    },
+    {
+      "size": "1204",
+      "option": "MQ LF6018 DESKAR (COPPER)",
+      "price": 157,
+      "title": "RDMT 1204 MQ LF6018 DESKAR (COPPER)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1794
+    },
+    {
+      "size": "1204",
+      "option": "MQ LF6018J DESKAR",
+      "price": 154,
+      "title": "RDMT 1204 MQ LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9456
+    },
+    {
+      "size": "1204",
+      "option": "MQ STT10B",
+      "price": null,
+      "title": "RDMT 1204 MQ STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6669
+    },
+    {
+      "size": "1204",
+      "option": "MQ STT10C",
+      "price": 140,
+      "title": "RDMT 1204 MQ STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2479
+    },
+    {
+      "size": "1204",
+      "option": "MQ STT10W",
+      "price": 185,
+      "title": "RDMT 1204 MQ STT10W",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8108
+    },
+    {
+      "size": "1204",
+      "option": "MQ STT90H",
+      "price": 165,
+      "title": "RDMT 1204 MQ STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5798
+    },
+    {
+      "size": "1605",
+      "option": "MOTN JP4020",
+      "price": 600,
+      "title": "RDMT 1605MOTN JP4020",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8225
+    }
+  ]
+}

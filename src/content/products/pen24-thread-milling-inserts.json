@@ -1,0 +1,20 @@
+{
+  "name": "PEN24 Thread Milling Inserts",
+  "category": "Threading",
+  "type": "Thread Mills",
+  "photo": "/img/products/pen24-thread-milling-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1146,
+  "variants": [
+    {
+      "size": "PEN24×1.0",
+      "option": "STT10C",
+      "price": 1170,
+      "title": "PEN24*1.0 STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6081
+    }
+  ]
+}

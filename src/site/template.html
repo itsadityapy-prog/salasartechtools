@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salasar Tech Tools</title>
+<meta name="description" content="Salasar Tech Tools (STT), Delhi — carbide inserts, endmills, drills, taps and holders at wholesale prices with pan-India delivery.">
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#2b333b">
+<meta property="og:title" content="Salasar Tech Tools — carbide inserts, endmills &amp; drills at wholesale prices">
+<meta property="og:description" content="2,900+ tool sizes in stock in Delhi. Same-day dispatch, GST invoice, pan-India delivery. Enquire on WhatsApp.">
+<meta property="og:image" content="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a no-nonsense Indian tool counter — direct, price-first, fast to scan.
+   IDEA: the shop behaves like a well-kept tool crib: labelled drawers (categories), part codes up front.
+   PICTURE: dark machining scene with orange sparks, discount ladder card beside the headline.
+   COLOUR/TYPE: STT logo slate + orange on white, steel greys; Montserrat headings, Inter body.
+   LAYOUT: white header + slate nav, hero, trust strip, grids, bands, FAQ, reviews, slate footer. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#12171c);--bg2:light-dark(#f3f5f7,#181f26);--card:light-dark(#fff,#1d252d);
+--ink:light-dark(#1f262d,#e9edf1);--mute:light-dark(#5d6873,#9aa6b2);--line:light-dark(#e4e7eb,#2c3640);
+--slate:#2b333b;--slate2:#1f262d;--or:#f26b1f;--or2:#d85a12;--wa:#25d366;--wad:#14532d;--steel:#8a939c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Montserrat,Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,32px)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(3vw,16px)}
+.band{padding:clamp(36px,5vw,64px) 0}
+.sub{color:var(--mute);margin:6px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:1.5px solid transparent;font-weight:600;font-size:15px;white-space:nowrap}
+.b-or{background:var(--or);color:#fff}.b-or:hover{background:var(--or2)}
+.b-out{border-color:var(--ink);color:var(--ink);background:transparent}.b-out:hover{border-color:var(--or);color:var(--or)}
+.b-wa{background:var(--wa);color:#06361b}.b-ghost{border-color:#ffffffaa;color:#fff}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* header */
+.top{background:#fff;border-bottom:1px solid #e4e7eb}
+.top .wrap{display:flex;align-items:center;gap:20px;height:86px}
+.logo img{height:52px;width:auto;display:block}
+.search{flex:1;max-width:440px;margin-left:auto;position:relative}
+.search input{width:100%;height:48px;border-radius:999px;border:1.5px solid #d3d8dd;padding:0 48px 0 20px;font:16px Inter,sans-serif;color:#1f262d;background:#fff}
+.search input:focus{border-color:var(--or);outline:none}
+.search .ic{position:absolute;right:16px;top:14px;color:#5d6873}
+.sugg{position:absolute;top:54px;left:0;right:0;background:#fff;color:#1f262d;border:1px solid #e4e7eb;border-radius:14px;box-shadow:0 12px 30px #0002;z-index:60;overflow:hidden}
+.sugg a{display:flex;gap:10px;align-items:center;padding:9px 14px;font-size:14px}.sugg a:hover{background:#f3f5f7}
+.sugg b{margin-left:auto;white-space:nowrap}
+.hact{display:flex;gap:14px;align-items:center;color:#1f262d}
+.hbtn{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px;background:none;border:0;color:inherit;padding:0}
+.circ{position:relative;width:44px;height:44px;border-radius:50%;background:#f3f5f7;display:grid;place-items:center}
+.cnt{position:absolute;top:-3px;right:-3px;background:var(--or);color:#fff;font-size:11px;font-weight:700;min-width:19px;height:19px;border-radius:10px;display:grid;place-items:center;padding:0 4px}
+.signin{border:1.5px solid #c9ced3;border-radius:999px;height:44px;padding:0 18px;display:flex;align-items:center;font-weight:600;color:var(--or2)}
+.nav{background:var(--slate);position:sticky;top:0;z-index:50}
+.nav .wrap{display:flex;align-items:stretch;height:54px}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:4px;flex:1;overflow-x:auto;scrollbar-width:none}
+.nav li{display:flex}
+.nav li>a,.nav li>button{display:flex;align-items:center;gap:6px;padding:0 11px;color:#fff;font-weight:500;font-size:15px;white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent}
+.nav li>a:hover,.nav li>button:hover,.nav .on{border-bottom-color:var(--or)!important;color:#ffd2b8!important}
+.nav .ic{width:17px;height:17px;color:var(--or)}
+.cata{background:var(--or);color:#fff;font-weight:600;display:flex;align-items:center;padding:0 26px;white-space:nowrap}
+.mega{position:absolute;left:0;right:0;top:54px;background:var(--card);border-bottom:3px solid var(--or);box-shadow:0 20px 40px #0003;display:none}
+.mega.open{display:block}
+.mega .wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px;padding-block:28px;height:auto}
+.mega h4{font-size:15px;margin-bottom:10px;color:var(--or2)}
+.mega a{display:block;padding:5px 0;color:var(--ink);font-size:14.5px}.mega a:hover{color:var(--or)}
+.burger{display:none}
+/* hero */
+.hero{position:relative;background:var(--slate2);color:#fff;overflow:hidden}
+.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:clamp(40px,6vw,84px)}
+.hero h1{font-size:clamp(32px,3.9vw,50px);line-height:1.08;font-weight:800}
+.hero p{font-size:18px;color:#d8dde2;margin:22px 0 26px;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips a{padding:8px 14px;border:1px solid #ffffff40;border-radius:999px;font-size:14px;background:#ffffff0d}
+.chips a:hover{border-color:var(--or);color:#ffd2b8}
+.tier{background:#fff;color:#1f262d;border-radius:18px;padding:30px 32px;box-shadow:0 30px 60px #0006}
+.tier h3{font-size:26px;margin-bottom:12px}
+.tier .row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e4e7eb;font-size:16px}
+.tier .row b{color:var(--or2);white-space:nowrap;font-size:17px}
+.tier .row.pre{font-weight:600}
+.tier .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.tier .b-out{border-color:#1f262d;color:#1f262d}
+.trust{background:var(--bg2);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;padding-block:22px}
+.trust b{display:block;font-family:Montserrat;font-size:19px}.trust span{color:var(--mute);font-size:14px}
+/* cards */
+.grid4{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.cat{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--card);transition:transform .2s,box-shadow .2s}
+.cat:hover,.pc:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0000001a}
+.thumb{aspect-ratio:4/3;background:light-dark(#f3f5f7,#232c35);border-radius:10px;display:grid;place-items:center;margin-bottom:12px}
+.thumb svg{width:70%;height:70%}
+.thumb.ph{overflow:hidden;display:block}.thumb.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.pc:hover .thumb.ph img,.cat:hover .thumb.ph img{transform:scale(1.04)}
+.cat h3{font-size:16px}.cat p{margin:4px 0 0;color:var(--mute);font-size:13.5px}
+.center{text-align:center;margin-top:26px}
+.mats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.mats a{border-radius:12px;padding:18px 10px;text-align:center;color:#fff;font-weight:700;font-family:Montserrat}
+.mats a span{display:block;font:500 13px Inter;opacity:.9;margin-top:2px}
+.mats a:hover{filter:brightness(1.1)}
+.offers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.off{border-radius:16px;padding:28px;border:1px solid var(--line);background:var(--card)}
+.off.dark{background:var(--slate2);color:#fff;border-color:var(--slate2)}
+.off h3{font-size:22px}.off.dark h3{color:var(--or)}
+.off p{margin:10px 0 18px;color:var(--mute)}.off.dark p{color:#cfd5db}
+.head{display:flex;justify-content:space-between;align-items:end;gap:12px}
+.head a{color:var(--or2);font-weight:600;white-space:nowrap}
+.car{position:relative}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 12px}
+.track>*{scroll-snap-align:start}
+.arr{position:absolute;top:38%;width:44px;height:44px;border-radius:50%;border:0;background:#8a939ccc;color:#fff;display:grid;place-items:center;z-index:2}
+.arr.l{left:-18px}.arr.r{right:-18px}
+/* product card */
+.pc{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.pc .thumb{aspect-ratio:1;margin-bottom:10px}
+.pc h4{font:500 14px/1.35 Inter;text-transform:uppercase;min-height:56px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.price{font-weight:700;font-size:16px;margin:8px 0 12px;white-space:nowrap}
+.price s{color:var(--mute);font-weight:400;font-size:13px;margin-left:6px}
+.pacts{display:flex;gap:8px;margin-top:auto}
+.rb{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;padding:0}
+.rb.cart{color:var(--or2);margin-right:auto}
+.pc{position:relative}.bdg{position:absolute;top:18px;left:18px;z-index:1;background:var(--or);color:#fff;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px}.bdg.oos{background:#6b7280}.bdg.new{background:#15803d}
+.price.por{color:var(--mute);font-weight:600;font-size:14px}
+.enq{width:100%;height:40px;border-radius:999px;border:0;background:var(--or);color:#fff;font-weight:600;font-size:14px;margin-bottom:10px}.enq:hover{background:var(--or2)}
+.side small{color:var(--mute)}.side .cl a.subl{padding-left:14px;font-size:14px;color:var(--ink)}.side .cl a.subl.on{color:var(--or2)}
+.blist{max-height:240px;overflow:auto;margin-top:8px}
+.pager span{width:30px;display:grid;place-items:center;color:var(--mute)}
+.modal{position:fixed;inset:0;background:#000a;z-index:100;display:grid;place-items:center;padding:16px}.modal[hidden]{display:none}
+.mbox{background:var(--card);color:var(--ink);border-radius:18px;width:min(460px,100%);padding:26px;position:relative;box-shadow:0 30px 70px #0007}
+.mbox h3{font-size:22px;margin-bottom:16px}.mx{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:26px}
+.mprod{display:flex;gap:14px;align-items:center;margin-bottom:16px}.mprod .thumb{width:80px;aspect-ratio:1;margin:0;flex:none}.mprod b{text-transform:uppercase;font-size:15px}
+.mbox pre{white-space:pre-wrap;background:var(--bg2);border-radius:10px;padding:12px;font:14px/1.5 Inter;margin:6px 0 18px;max-height:180px;overflow:auto}
+.mbox .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.loading{padding:80px 0;text-align:center;color:var(--mute)}
+.rb.on{color:var(--or);border-color:var(--or)}
+.rb .ic{width:18px;height:18px}
+.wide{width:100%;border-radius:999px;height:40px;border:0;background:var(--or);color:#fff;font-weight:600;font-size:14px}
+/* bands */
+.waband{background:var(--wad);color:#fff;border-radius:18px;padding:clamp(24px,4vw,44px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.waband h2{font-size:clamp(24px,3vw,34px)}.waband p{color:#d3eadb;margin:10px 0 0;max-width:560px}
+.waband .acts{display:flex;flex-direction:column;gap:10px}
+.src{text-align:center}.src p{max-width:620px;margin:10px auto 20px;color:var(--mute)}
+.faq{background:var(--bg2)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 32px;text-align:left}
+.fgrid h3{font-size:18px;display:flex;gap:8px;align-items:center;margin-bottom:12px}.fgrid h3 .ic{color:var(--or)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+summary{padding:14px 16px;font-weight:600;font-size:14.5px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"+";color:var(--or);font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 16px 14px;color:var(--mute);font-size:14.5px}
+.still{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;text-align:center;margin-top:28px}
+.still p{color:var(--mute);margin:6px 0 16px}
+.revs{text-align:center}
+.empty{border:2px dashed var(--line);border-radius:16px;padding:36px 20px;max-width:720px;margin:24px auto 0}
+.empty .stars{color:var(--or);font-size:28px;letter-spacing:4px}
+/* footer */
+footer{background:var(--slate2);color:#c4cbd2;font-size:14px}
+.fcols{display:grid;grid-template-columns:1.6fr repeat(4,minmax(0,1fr));gap:30px;padding-block:48px}
+.plate{background:#fff;border-radius:10px;padding:8px 10px;display:inline-block;margin-bottom:14px}.plate img{height:40px;display:block}
+footer h4{color:var(--or);font-size:15px;margin-bottom:12px}
+footer a{display:block;padding:3px 0}footer a:hover{color:#fff}
+.fcon div{display:flex;gap:8px;margin:6px 0}
+.fcon a{display:inline;padding:0}.fcon a:hover{color:#fff;text-decoration:underline}
+.chlink{display:flex!important;gap:12px;align-items:center;margin:14px 0 4px;padding:12px 14px!important;border-radius:12px;background:#0f3d24;border:1px solid #25d36655;color:#e7f8ee!important;text-decoration:none!important;font-size:13.5px;line-height:1.4;max-width:420px}
+.chlink b{display:block;color:#fff;font-size:14.5px;margin-bottom:2px}
+.chlink:hover{border-color:#25d366;background:#124a2c}
+.chlink.light{background:#ecfdf3;border-color:#86efac;color:#14532d!important}.chlink.light b{color:#14532d}.chlink.light:hover{background:#dcfce7}
+.chi{flex:none;width:40px;height:40px;border-radius:50%;background:#25d366;display:grid;place-items:center}.chi svg{width:22px;height:22px}
+.gst{letter-spacing:.03em;color:#fff}.mncon{margin:14px 0 0;font-size:14px;color:var(--mute);display:grid;gap:6px}.mncon a{display:inline!important;padding:0!important;border:0!important;color:var(--or2)}.fcon .ic{width:16px;height:16px;color:var(--or);margin-top:3px}
+.soc{display:flex;gap:10px;margin-top:12px}.soc a{width:34px;height:34px;border-radius:50%;background:#ffffff14;display:grid;place-items:center}
+.fbadges{border-top:1px solid #ffffff1a;padding:16px 0;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:center}
+.fbadges span::before{content:"✓ ";color:var(--or)}
+.copy{border-top:1px solid #ffffff1a;padding:16px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+.pay{display:flex;gap:6px;flex-wrap:wrap}.pay span{border:1px solid #ffffff30;border-radius:5px;padding:2px 8px;font-size:12px;font-weight:600}
+/* shop */
+.tabs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:thin;padding:18px 0 14px;border-bottom:2px solid var(--line);margin-bottom:22px}
+.tabs button{flex:none;border:0;background:var(--bg2);color:var(--ink);border-radius:999px;padding:11px 20px;font-size:14.5px}
+.tabs button.on{background:var(--or);color:#fff}
+.shop{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;padding-bottom:50px}
+.side h4{font-size:16px;margin:0 0 10px;display:flex;justify-content:space-between}
+.side .grp{border-bottom:1px solid var(--line);padding:16px 0}
+.side .cl a{display:block;padding:5px 0;color:var(--or2);font-size:15px}.side .cl a.on{text-decoration:underline;font-weight:600}
+.side input[type=text],.side select,.sortsel{width:100%;height:42px;border:1px solid var(--line);border-radius:8px;padding:0 12px;font:15px Inter;background:var(--card);color:var(--ink)}
+.side label{display:flex;gap:8px;align-items:center;padding:4px 0;font-size:14.5px}
+.side input[type=checkbox]{width:17px;height:17px;accent-color:var(--or)}
+.range{display:flex;gap:8px;align-items:center}.range input{width:100%;accent-color:var(--or)}
+.clear{color:var(--or2);font-weight:600;background:none;border:0;padding:0}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.bar .sortsel{width:220px}
+.achips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.achips button{border:1px solid var(--or);color:var(--or2);background:transparent;border-radius:999px;padding:5px 12px;font-size:13px}
+.pgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.pager{display:flex;justify-content:center;gap:6px;margin-top:28px}
+.pager button{width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--ink);font-weight:600}
+.pager button.on{background:var(--or);color:#fff}
+.fbtn{display:none}
+/* product page */
+.pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;padding:28px 0 50px}
+.pd .thumb{aspect-ratio:1;border:1px solid var(--line)}
+.crumb{color:var(--mute);font-size:14px;padding-top:20px}.crumb a{color:var(--or2)}
+.pd h1{font-size:clamp(22px,3vw,30px);text-transform:uppercase}
+.pd .price{font-size:28px}
+.meta{color:var(--mute);font-size:14px}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;height:44px}
+.qty button{width:44px;height:44px;border:0;background:none;color:var(--ink);font-size:20px}.qty input{width:48px;text-align:center;border:0;background:none;color:var(--ink);font:600 16px Inter}
+.hint{background:light-dark(#fff3eb,#3a2414);border-radius:10px;padding:10px 14px;font-size:14px;margin:14px 0}
+.buy{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
+table.spec{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:18px}
+.spec td{border-bottom:1px solid var(--line);padding:9px 6px}.spec td:first-child{color:var(--mute);width:40%}
+.page{max-width:820px;padding:36px 0 60px}.page h1{font-size:32px;margin-bottom:16px}.page p,.page li{color:var(--mute)}
+.form{display:grid;gap:12px;margin-top:18px}.form input,.form textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font:16px Inter;background:var(--card);color:var(--ink)}
+/* drawers & widgets */
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--card);z-index:90;transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:-10px 0 40px #0004}
+.drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.dh button{background:none;border:0;color:var(--ink);font-size:26px;width:44px;height:44px}
+.dl{flex:1;overflow:auto;padding:10px 20px}
+.ci{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.ci .thumb{width:62px;aspect-ratio:1;margin:0;flex:none}.ci .thumb svg{width:80%}
+.ci h5{margin:0;font:500 13px Inter;text-transform:uppercase}
+.df{padding:18px 20px;border-top:1px solid var(--line)}
+.df .row{display:flex;justify-content:space-between;margin-bottom:6px}
+.scrim{position:fixed;inset:0;background:#0007;z-index:80;display:none}.scrim.open{display:block}
+.cookie{position:fixed;left:0;right:0;bottom:0;background:#fff;color:#1f262d;z-index:70;box-shadow:0 -6px 20px #0002}
+.cookie .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;flex-wrap:wrap}
+.cookie a{color:var(--or2);font-weight:600}
+.cookie .btn{min-height:40px;padding:0 16px;border-color:var(--or);color:var(--or2)}
+.fab{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:var(--slate2);color:var(--or);display:grid;place-items:center;z-index:65;box-shadow:0 8px 24px #0005}
+.fab .ic{width:28px;height:28px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--slate2);color:#fff;padding:10px 18px;border-radius:999px;z-index:120;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+.toast{background:light-dark(#1f262d,#e9edf1);color:light-dark(#fff,#1f262d);box-shadow:0 8px 24px #0003;display:flex;align-items:center;gap:8px;max-width:calc(100vw - 32px)}
+.toast.warn{background:#fff4e5;color:#8a4b00;border:1px solid #f5b971;font-weight:600}
+.toast .ic{width:18px;height:18px;flex:none}
+.pk.need{border-radius:12px;box-shadow:0 0 0 2px #f5b971;background:light-dark(#fff8ef,#2e2214);padding:10px;margin-inline:-10px;animation:nudge .35s}
+.pk.need .pkh b{color:#c2410c}
+@keyframes nudge{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media(prefers-reduced-motion:reduce){.pk.need{animation:none}}
+.cmp{overflow-x:auto}.cmp table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}.cmp td,.cmp th{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+@media(max-width:1100px){.pgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.fcols{grid-template-columns:repeat(3,minmax(0,1fr))}.fcols>div:first-child{grid-column:1/-1}}
+@media(max-width:900px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .trust .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .mats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.mats a{flex:0 0 160px;scroll-snap-align:start}
+ .track{grid-auto-columns:calc((100% - 18px)/2)}.arr{display:none}
+ .shop{grid-template-columns:minmax(0,1fr)}.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .side{display:none;position:fixed;inset:auto 0 0 0;max-height:80vh;overflow:auto;background:var(--card);z-index:85;padding:16px 20px;border-radius:18px 18px 0 0;box-shadow:0 -10px 40px #0005}
+ .side.open{display:block}.fbtn{display:inline-flex}
+ .pd{grid-template-columns:minmax(0,1fr)}
+ .nav ul,.cata{display:none}.burger{display:flex;align-items:center;gap:8px;color:#fff;background:none;border:0;font-weight:600}
+ .nav ul.mob{display:flex;flex-direction:column;position:absolute;top:54px;left:0;right:0;background:var(--slate);padding:8px 0 16px;gap:0}
+ .nav ul.mob li>a,.nav ul.mob li>button{padding:13px 20px;width:100%}
+ .mega .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .hlabel{display:none}
+}
+@media(max-width:600px){
+ .top .wrap{flex-wrap:wrap;height:auto;padding-block:12px;gap:12px}.logo img{height:38px}
+ .search{order:3;max-width:none;flex-basis:100%}.signin{display:none}
+ .grid4,.pgrid,.offers,.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.offers,.fgrid{grid-template-columns:minmax(0,1fr)}
+ .trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tier{padding:22px}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero p{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== v3: variants, mobile-first refinements ===== */
+body.noscroll{overflow:hidden}
+.mburger{display:none;width:44px;height:44px;border:0;background:none;color:#1f262d;padding:0;align-items:center;justify-content:center;margin-left:-8px}
+.mburger .ic{width:26px;height:26px}
+.mnav{position:fixed;top:0;left:0;height:100%;width:min(320px,86%);background:var(--card);z-index:95;transform:translateX(-105%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:10px 0 40px #0004}
+.mnav.open{transform:none}
+.mnav .dl a:not(.btn){display:block;padding:12px 2px;border-bottom:1px solid var(--line);font-weight:500}
+.mnav .mnh{font:700 12px Inter;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin:18px 0 4px}
+.mnav .btn{width:100%}
+.acc{border-bottom:1px solid var(--line)}
+.acc>button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 2px;background:none;border:0;color:var(--ink);font:600 15.5px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
+.acc>button img{width:40px;height:40px;border-radius:9px;object-fit:cover;flex:none;background:var(--bg2)}
+.acc>button>span{flex:1;min-width:0}.acc>button small{display:block;font-weight:400;font-size:12.5px;color:var(--mute);margin-top:1px}
+.acc>button .chev{width:22px;height:22px;flex:none;color:var(--or);transition:transform .28s ease}
+.acc.open>button .chev{transform:rotate(180deg)}.acc.open>button{color:var(--or2)}
+.accp{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.acc.open>.accp{grid-template-rows:1fr}
+.accp>div{overflow:hidden;min-height:0}
+.accp>div>div{padding:0 0 10px;transform:translateY(-8px);opacity:0;transition:transform .3s ease,opacity .25s ease}
+.acc.open>.accp>div>div{transform:none;opacity:1}
+.accp a{display:flex!important;justify-content:space-between;align-items:center;gap:10px;padding:11px 6px 11px 52px!important;border:0!important;border-radius:8px;font-size:14.5px!important;font-weight:500;color:var(--ink)!important;text-decoration:none!important}
+.accp a:hover,.accp a.on{background:var(--bg2);color:var(--or2)!important}
+.accp a small{color:var(--mute);font-size:12.5px;font-weight:400;white-space:nowrap;flex:none}
+.accp a.all{color:var(--or2)!important;font-weight:600}
+.side .acc>button{min-height:44px;font-size:15px}.side .accp a{padding-left:14px!important}
+.side .acc>button small{display:inline;margin-left:4px}.side .accp a.on{text-decoration:none}
+.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid6 .cat p{line-height:1.45}
+.qlinks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:22px}
+.qlinks a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;font-size:13.5px;color:var(--ink)}
+.qlinks a:hover{border-color:var(--or);color:var(--or2)}
+.mega h4 a{color:inherit}.mega h4 a:hover{color:var(--or)}
+@media(max-width:600px){.grid6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid6 .cat{padding:10px}.grid6 .cat h3{font-size:15px}.grid6 .cat p{font-size:12.5px}}
+.hcta{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.pc .wbtn{position:absolute;top:18px;right:18px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:#ffffffe6;color:#1f262d;display:grid;place-items:center;box-shadow:0 2px 8px #0002;padding:0}
+.pc .wbtn .ic{width:18px;height:18px}.pc .wbtn.on{color:var(--or)}.pc .wbtn.on .ic{fill:var(--or)}
+.pc h4{-webkit-line-clamp:2;min-height:38px;text-transform:none;font-weight:600;font-size:14.5px}
+.pcmeta{font-size:12.5px;color:var(--mute);margin-top:4px;min-height:17px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pc .price{margin:6px 0 10px}
+.pc .enq{margin:0;flex:1;min-width:0}
+.pcact{display:flex;gap:8px;margin-top:auto}
+.addl{flex:none;width:48px;height:40px;border-radius:999px;border:1.5px solid var(--or);background:transparent;color:var(--or);display:inline-flex;align-items:center;justify-content:center;gap:0;padding:0;font-weight:700;font-size:15px}
+.addl .ic{width:18px;height:18px}.addl span{margin-left:-1px;line-height:1}
+.addl:hover{background:light-dark(#fff3eb,#3a2414)}
+#enqAdd.dis{opacity:.45}
+#enqAdd[hidden],#enqGo[hidden],.preview[hidden]{display:none}
+.pk{margin:18px 0 12px}
+.pkh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}.pkh b{font-size:15px}.pkh span{font-size:13px;color:var(--mute)}
+.pkf{width:100%;height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font:16px Inter;background:var(--card);color:var(--ink);margin-bottom:10px}
+.pkf:focus{border-color:var(--or);outline:none}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.chips2.scroll{max-height:236px;overflow:auto;padding:2px;overscroll-behavior:contain;border-radius:10px}
+.vchip{min-height:44px;padding:6px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:600 14px Inter;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2}
+.vchip small{font:500 11.5px Inter;color:var(--mute);margin-top:2px}
+.vchip.on{border-color:var(--or);background:light-dark(#fff3eb,#3a2414);color:var(--or2);box-shadow:0 0 0 1px var(--or) inset}
+.vchip.oos{opacity:.55;border-style:dashed}
+.vrows{display:grid;gap:8px}
+.vrow{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:50px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-align:left;font:14px Inter}
+.vrow .vr1{display:flex;flex-direction:column;gap:2px}.vrow .vr1 b{font-weight:600}
+.vrow em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--or2)}.vrow em.o{color:#6b7280}
+.vrow .vr2{font-weight:700;white-space:nowrap}
+.vrow.on{border-color:var(--or);background:light-dark(#fff3eb,#3a2414);box-shadow:0 0 0 1px var(--or) inset}
+.selbox{border-radius:12px;padding:14px 16px;background:var(--bg2);margin:6px 0 4px}
+.selbox.empty{background:transparent;border:1.5px dashed var(--line);color:var(--mute);font-size:14px}
+.sbt{font:700 15px Montserrat;text-transform:uppercase;overflow-wrap:anywhere}
+.sbp{font:700 24px Inter;margin:6px 0 4px}.sbp small{font:500 13px Inter;color:var(--mute)}
+.sbs{font-size:13.5px;font-weight:600}.sbs.ok{color:#15803d}.sbs.no{color:#b91c1c}
+.pdm{color:var(--mute);margin:8px 0 0}.pdm b{color:var(--ink)}
+.buy .grow{flex:1}
+.buy2{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.pdimg{margin:0;position:relative}.pdimg .bdg{top:12px;left:12px}.pdimg figcaption{margin-top:6px}
+.relh{font-size:22px;margin:8px 0 16px}.track.rel{margin-bottom:50px}
+.subtabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:-8px 0 18px;padding-bottom:2px}
+.subtabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:13.5px;min-height:38px}
+.subtabs button.on{border-color:var(--or);color:var(--or2);font-weight:600}
+.barh{font-size:22px}.barh small{color:var(--mute);font:500 15px Inter}
+.barc{display:flex;gap:10px}
+.nf{background:var(--or);color:#fff;border-radius:999px;font-size:12px;padding:1px 7px;margin-left:4px}
+.sideh,.sortm{display:none}
+.sidef{display:flex;gap:10px;flex-wrap:wrap}.sidef .btn{flex:1}
+.sugg a{gap:10px}.sgi{width:40px!important;height:40px;flex:none;margin:0;aspect-ratio:auto}
+.sgt{display:flex;flex-direction:column;min-width:0;overflow:hidden}.sgt small{color:#5d6873;font-size:12px}
+.sugg b{font-size:13px}.sgall{color:var(--or2)!important;font-weight:600;justify-content:center}
+.qty.sm{height:36px;width:max-content;margin-top:6px}.qty.sm button{height:36px;width:36px}.qty.sm span{padding:0 10px;font-weight:600}
+/* enquiry sheet */
+.mbox{display:flex;flex-direction:column;max-height:90vh;padding:0;overflow:hidden;width:min(520px,100%)}
+.mhead{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 12px 20px;border-bottom:1px solid var(--line)}
+.mhead h3{margin:0;font-size:20px}.mhead .mx{position:static}
+.mscroll{overflow:auto;padding:16px 20px;flex:1;overscroll-behavior:contain}
+.mfoot{border-top:1px solid var(--line);padding:12px 20px 16px;background:var(--card)}
+.qrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.qrow span{font-weight:600}
+.preview summary{font-size:13px;color:var(--mute);padding:2px 0 8px}.preview pre{margin:0 0 10px}
+.wide-btn{width:100%;min-height:50px;font-size:16px}
+.wide-btn.dis{opacity:.45}
+.mnote{margin:10px 0 0;text-align:center;font-size:13px;font-weight:600;color:#8a4b00;background:#fff4e5;border:1px solid #f5b971;border-radius:8px;padding:7px 10px}.mnote:empty{display:none}
+.mprod{margin-bottom:4px}
+.mlist{display:grid;gap:8px}.ml{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;background:var(--bg2);border-radius:10px;font-size:14px}.ml b{white-space:nowrap}
+/* sticky enquiry bar (mobile product page) */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:66;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -6px 20px #0001;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.sbar[hidden]{display:none}
+.sbi{flex:1;min-width:0;display:flex;flex-direction:column}.sbi small{font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sbi b{font-size:17px}
+.sbar .btn{min-height:48px;padding:0 20px}
+@media(min-width:901px){.sbar{display:none!important}.pdimg{position:sticky;top:72px;align-self:start}}
+@media(max-width:900px){
+ .nav{display:none}.mburger{display:inline-flex}
+ .top .wrap{gap:10px}
+ body.hasbar{padding-bottom:74px}body.hasbar .fab{display:none}body.hasbar .cookie{bottom:70px}
+ .side .sideh{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line)}
+ .side .sideh button{border:0;background:none;font-size:28px;width:44px;height:44px;color:var(--ink)}
+ .side .sortm{display:block}.sortd{display:none}
+ .side .sidef{position:sticky;bottom:-16px;background:var(--card);padding:12px 0 16px;border-top:1px solid var(--line)}
+ .pd{gap:18px;padding-top:12px}
+ .pdimg .thumb{aspect-ratio:16/10}
+ .pdi h1{font-size:22px}
+}
+@media(max-width:600px){
+ .top .wrap{padding-block:8px;gap:8px}
+ .logo img{height:34px}
+ .hact{gap:8px}.circ{width:40px;height:40px}
+ .search input{height:44px}
+ .hero .wrap{padding-block:28px 32px;gap:22px}
+ .hero h1{font-size:28px}.hero p{margin:14px 0 18px}
+ .hcta .btn{flex:1}
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.chips a{flex:none}
+ .tier{padding:18px}.tier h3{font-size:20px}.tier .row{padding:9px 0;font-size:15px}
+ .trust .wrap{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:22px;padding-block:16px;text-align:left}.trust .wrap>div{flex:0 0 auto;scroll-snap-align:start}
+ .band{padding:30px 0}
+ h2{font-size:23px}
+ .grid4{gap:10px}.cat{padding:10px}.cat h3{font-size:14.5px}.cat p{font-size:12.5px}
+ .pgrid{gap:10px}
+ .pc{padding:8px;border-radius:12px}.pc .wbtn{top:12px;right:12px;width:32px;height:32px}
+ .pc h4{font-size:13.5px;min-height:36px}.pc .price{font-size:14.5px}.pcmeta{font-size:11.5px}
+ .pc .enq{height:40px;font-size:14px}.pcact{gap:6px}.addl{width:44px}
+ .bdg{top:12px;left:12px;font-size:10.5px;padding:2px 7px}
+ .track{grid-auto-columns:calc((100% - 10px)/2);gap:10px}
+ .tabs{padding:12px 0 10px;margin-bottom:14px;gap:8px}.tabs button{padding:9px 14px;font-size:13.5px}
+ .bar{margin-bottom:10px}.barh{font-size:19px}.barh small{font-size:13px;display:block;margin-top:2px}
+ .modal{align-items:end;padding:0}
+ .mbox{width:100%;max-height:92vh;border-radius:18px 18px 0 0;animation:up .22s ease-out}
+ .mfoot{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+ .cookie .wrap{padding-block:10px;font-size:13px}.cookie .btn{min-height:38px;padding:0 12px}
+ .waband{padding:22px}.waband .acts{width:100%}.waband .btn{width:100%}
+ .fab{width:54px;height:54px;right:14px;bottom:16px}
+ .crumb{font-size:13px;padding-top:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .pdw .buy{margin:14px 0 10px}
+}
+@keyframes up{from{transform:translateY(40px);opacity:.6}to{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <button class="mburger" id="mburger" aria-label="Open menu" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="logo" href="#home" aria-label="Salasar Tech Tools home"><img src="logo.png" alt="Salasar Tech Tools"></a>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search tools, part codes…" autocomplete="off" aria-label="Search products">
+    <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <div class="sugg" id="sugg" hidden></div>
+  </div>
+  <div class="hact">
+    <button class="hbtn" data-open="cart"><span class="circ"><svg class="ic" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H6.5"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg><span class="cnt" id="cc">0</span></span><span class="hlabel">My Cart</span></button>
+    <a class="hbtn" href="#wishlist"><span class="circ"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="cnt" id="wc">0</span></span><span class="hlabel">Wishlist</span></a>
+    <a class="signin" href="#account">Sign in</a>
+  </div>
+</div></header>
+
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <button class="burger" id="burger" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
+  <ul id="menu">
+    <li><a href="#home" data-r="home"><svg class="ic" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>Home</a></li>
+    <li><button id="megaBtn" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Shop by Category ▾</button></li>
+    <li class="navcat"></li><li class="navcat"></li><li class="navcat"></li>
+    <li><a href="#membership" data-r="membership"><svg class="ic" viewBox="0 0 24 24"><path d="m3 8 4 4 5-7 5 7 4-4-2 11H5z"/></svg>STT Membership</a></li>
+    <li><a href="#source" data-r="source"><svg class="ic" viewBox="0 0 24 24"><path d="m12 3 8 4v10l-8 4-8-4V7z"/><path d="m4 7 8 4 8-4M12 11v10"/></svg>Source &amp; Import</a></li>
+    <li><a href="#pricelists" data-r="pricelists"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>Price Lists</a></li>
+  </ul>
+  <a class="cata" href="#catalogue">Catalogue</a>
+  <div class="mega" id="mega"><div class="wrap" id="megaIn"></div></div>
+</div></nav>
+
+<main id="app"></main>
+
+<footer><div class="wrap">
+  <div class="fcols">
+    <div class="fcon">
+      <span class="plate"><img src="logo.png" alt="Salasar Tech Tools"></span>
+      <p>Carbide inserts, endmills, drills, holders and spares for Indian workshops — stocked in Delhi, shipped across India.</p>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-c="address"></span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>GSTIN: <b class="gst" data-c="gstin"></b></span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-c="phone"></span></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a data-c="email"></a></div>
+      <div><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg><a class="wa" href="#" data-wa="Hello STT, I want to place an order.">Order on WhatsApp</a></div>
+      <a class="chlink" data-c="channel" target="_blank" rel="noopener"><span class="chi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10z" fill="#fff"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><span><b>WhatsApp Channel</b><span data-c="channelText"></span></span></a>
+      <div class="soc" aria-label="Social links">
+        <a href="#" data-wa="Hello STT" aria-label="WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg></a>
+        <a href="#contact" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/></svg></a>
+        <a href="#contact" aria-label="Facebook"><svg class="ic" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+        <a href="#contact" aria-label="LinkedIn"><svg class="ic" viewBox="0 0 24 24"><path d="M6 9v10M6 5v.5M10 19v-6a3 3 0 0 1 6 0v6M10 9v10"/></svg></a>
+        <a href="#contact" aria-label="YouTube"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></a>
+      </div>
+    </div>
+    <div id="fshop"><h4>Shop</h4></div>
+    <div><h4>Help</h4><a href="#contact">Contact Us</a><a href="#orders">My Orders</a><a href="#shipping">Shipping &amp; Delivery</a><a href="#cancellation">Cancellation Policy</a><a href="#pricelists">Price Lists</a></div>
+    <div><h4>Company</h4><a href="#about">About Us</a><a href="#team">Our Team</a><a href="#membership">STT Membership</a><a href="#source">Source &amp; Import</a><a href="#sell">Sell on STT</a><a href="#blog">Blog</a><a href="#feedback">Share Feedback</a></div>
+    <div><h4>Legal</h4><a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#payterms">Payment Terms</a><a href="#cookies">Cookie Policy</a><a href="#warranty">Warranty &amp; Liability</a><a href="#delete-account">Delete My Account</a></div>
+  </div>
+  <div class="fbadges" id="fbadges"></div>
+  <div class="copy"><span>© <span id="yr"></span> <span data-c="name"></span>. All rights reserved. · GSTIN <span data-c="gstin"></span></span><span>Enquiries: <span data-c="phone"></span> (WhatsApp) · <span data-c="email"></span> · Product photos are representative (Pexels; ER collet photo by Toolsmach, CC BY-SA 4.0, Wikimedia Commons, cropped)</span></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="cartD" aria-label="Cart">
+  <div class="dh"><h3>Your cart</h3><button data-close aria-label="Close">×</button></div>
+  <div class="dl" id="cartL"></div>
+  <div class="df" id="cartF"></div>
+</aside>
+<div class="cookie" id="cookie" hidden><div class="wrap"><span>We use cookies to keep your cart and improve your experience. <a href="#cookies">Cookie Policy</a></span><span style="display:flex;gap:8px"><button class="btn" data-ck>Only essentials</button><button class="btn" data-ck>I agree</button></span></div></div>
+<a class="fab" href="#" data-wa="Hello STT, I need help with a product." aria-label="Chat on WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="3"/></svg></a>
+<div class="toast" id="toast"></div>
+<div class="modal" id="enqM" hidden role="dialog" aria-modal="true" aria-labelledby="enqT"><div class="mbox">
+  <div class="mhead"><h3 id="enqT">Get a quotation</h3><button class="mx" data-mclose aria-label="Close">×</button></div>
+  <div class="mscroll" id="enqBody"></div>
+  <div class="mfoot">
+    <div class="qrow" id="enqQrow"><span>Quantity</span><div class="qty"><button data-eq="-1" aria-label="Less">−</button><input id="enqQty" value="1" inputmode="numeric" aria-label="Quantity"><button data-eq="1" aria-label="More">+</button></div></div>
+    <details class="preview"><summary>Preview WhatsApp message</summary><pre id="enqMsg"></pre></details>
+    <a class="btn b-wa wide-btn" id="enqGo" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg>Confirm &amp; send on WhatsApp</a>
+    <button class="btn b-or wide-btn" id="enqAdd" hidden><svg class="ic" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H6.5"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>Add to enquiry list</button>
+    <p class="mnote" id="enqNote"></p>
+  </div>
+</div></div>
+<aside class="mnav" id="mnav" aria-label="Menu"><div class="dh"><img src="logo.png" alt="Salasar Tech Tools" style="height:34px"><button data-close aria-label="Close menu">×</button></div><nav class="dl" id="mnavL"></nav></aside>
+<div class="sbar" id="sbar" hidden></div>
+
+<script>
+{
+/* business details, categories and home text come from Keystatic (src/content) at build time */
+const STT=/*STT_DATA*/{};
+const C=STT.C,HOME=STT.HOME;
+
+/* ---------- catalogue: products (groups) with variants ---------- */
+let G=[],V={},GS={};
+const CATS=STT.CATS;
+const CN=CATS.map(c=>c.n),CATO=n=>CATS.find(c=>c.n===n);
+const BRANDS=['ACCkee','CDBP','Ceratizit','ChuanRun','CRM','DESKAR','Duracarb','GESAC','GWCT','HADSTO','Hongjiang','HUAREAL','METCERA','RUIAN','Sandhog','STT','Taegutec','Widia','ZCC.CT','ZZJG'];
+const ATTRS=['Diameter (mm)','Flutes','Hardness'];
+const slug=s=>s.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+/* search: case-insensitive; x, X, *, × all mean "by"; spaces, dashes, slashes, brackets ignored; "10 mm" = "10" */
+const norm=x=>String(x).toLowerCase().replace(/(\d)\s*mm\b/g,'$1').replace(/[×*✕]/g,'x').replace(/[\s\-–—\/()_,·]/g,'');
+function qParse(q){q=String(q||'').toLowerCase().replace(/(\d)\s*mm\b/g,'$1').trim();return q?{j:norm(q),t:q.split(/\s+/).map(norm).filter(Boolean)}:null}
+const qIn=(Q,txt)=>txt.includes(Q.j)||Q.t.every(k=>txt.includes(k));
+const vHit=(Q,v)=>qIn(Q,v.g.k+'|'+v.k);
+function mkV(r,g){
+ const [id,t,size,rest,price,fl,aka='']=r,a={},src=t+' '+aka;
+ if(/Endmill|Drill|Ream/i.test(g.name)&&!/Ball/i.test(g.name)){const d=size.match(/^[DØ]?\s*([\d.]+)/);if(d)a['Diameter (mm)']=d[1]}
+ const f=g.name.match(/(\d)\s?Flute/i)||src.match(/(\d)\s?FLUTE|[*×x](\d)F\b/i);if(f)a['Flutes']=f[1]||f[2];
+ const h=(rest+' '+t).match(/(\d\d)\s?HRC|HRC(\d\d)/i);if(h)a['Hardness']=(h[1]||h[2])+' HRC';
+ const b=BRANDS.find(x=>new RegExp('(^|[^A-Z0-9])'+x.replace('.','\\.')+'($|[^A-Z0-9])','i').test(src));
+ return {id,t,size,rest,price,g,a,aka,k:[t,aka,size,rest].map(norm).join('|'),brand:b||'',tag:'',oos:fl.includes('o'),isnew:fl.includes('n')};
+}
+function mkG([id,name,cat,sub,photo,vs,xc,desc]){
+ const g={id,name,cat,sub,photo,x:xc||[],desc:desc||''};g.v=vs.map(r=>mkV(r,g));
+ const pr=g.v.map(v=>v.price).filter(Boolean);g.min=pr.length?Math.min(...pr):0;g.max=pr.length?Math.max(...pr):0;
+ g.tag='';g.oos=g.v.every(v=>v.oos);g.isnew=g.v.some(v=>v.isnew);
+ g.sizes=[...new Set(g.v.map(v=>v.size))];g.two=g.sizes.length<g.v.length;
+ g.brands=new Set(g.v.map(v=>v.brand).filter(Boolean));
+ g.k=[name,sub,cat,...g.x.flat()].map(norm).join('|');
+ let s=slug(name);while(GS[s])s+='-'+id;g.slug=s;GS[s]=g;
+ const c=CATO(cat);if(c&&!c.subs.includes(sub))c.subs.push(sub);
+ g.v.forEach(v=>V[v.id]=v);return g;
+}
+const opt2=g=>{const r=g.v.map(v=>v.rest).filter(Boolean);return g.photo==='collet'?'bore range':r.some(x=>/HRC/.test(x))?'hardness':r.length&&r.every(x=>/^\d+(\.\d+)?D\b/.test(x))?'drill depth':r.length&&r.every(x=>/^R[\d.]+$/.test(x))?'corner radius':/Reamer/.test(g.name)?'length':/Insert/.test(g.sub)?'grade / brand':'type'};
+const hasTag=(g,t)=>g.v.some(v=>v.tag===t);
+const inCat=(g,c)=>!c||g.cat===c||g.x.some(x=>x[0]===c);
+const inSub=(g,c,s)=>!s||((!c||g.cat===c)&&g.sub===s)||g.x.some(x=>(!c||x[0]===c)&&x[1]===s);
+const cntC=c=>G.filter(g=>inCat(g,c)).length,cntS=(c,s)=>G.filter(g=>inSub(g,c,s)).length;
+/* counts shown to buyers are sizes (every size/grade is a separate stock item), not product groups */
+const szC=c=>G.filter(g=>inCat(g,c)).reduce((a,g)=>a+g.v.length,0),szS=(c,s)=>G.filter(g=>inSub(g,c,s)).reduce((a,g)=>a+g.v.length,0);
+const nice=n=>n>=1000?(Math.floor(n/100)*100).toLocaleString('en-IN')+'+':n.toLocaleString('en-IN');
+const szTxt=n=>nice(n)+' size'+(n===1?'':'s');
+const catHref=(c,s)=>c?'#cat-'+slug(c)+(s?'/'+slug(s):''):'#shop';
+const CHEV='<svg class="ic chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+/* accordion: each category slides open (top to bottom) to show its types */
+function accHTML(big,openCat){return CATS.map((c,i)=>{const subs=c.subs.filter(s=>cntS(c.n,s)),open=c.n===openCat;
+ return `<div class="acc${open?' open':''}"><button type="button" data-acc aria-expanded="${open}" aria-controls="acc${big?'m':'s'}${i}">${big?`<img src="${c.img}" alt="" loading="lazy">`:''}<span>${esc(c.n)}${big?`<small>${esc(c.d)}</small>`:`<small>(${szTxt(szC(c.n))})</small>`}</span>${CHEV}</button>
+ <div class="accp" id="acc${big?'m':'s'}${i}"><div><div><a class="all${F.cat===c.n&&!F.sub&&location.hash.startsWith('#cat-')?' on':''}" href="${catHref(c.n)}">All ${esc(c.n)} <small>${szTxt(szC(c.n))}</small></a>${subs.map(s=>`<a class="${F.cat===c.n&&F.sub===s?'on':''}" href="${catHref(c.n,s)}">${esc(s)} <small>${szTxt(szS(c.n,s))}</small></a>`).join('')}</div></div></div></div>`}).join('')}
+
+/* ---------- helpers ---------- */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹ '+n.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const inr0=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2});
+const pt=v=>v.price?inr(v.price):'Price on request';
+const from=g=>g.min?(g.v.length>1&&g.min!==g.max?'From ':'')+inr(g.min):'Price on request';
+const waLink=m=>'https://wa.me/'+C.wa+'?text='+encodeURIComponent(m);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('stt_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('stt_'+k,JSON.stringify(v))}catch(e){}}};
+let cart=store.get('cart3',{}),wish=store.get('wish3',[]);
+const $=s=>document.querySelector(s),app=$('#app');
+const pic=g=>`<img src="${g.photo}" alt="" loading="lazy" decoding="async">`;
+const plink=(g,v)=>'#p-'+g.slug+(v?'-v'+v.id:'');
+const ICON={
+ cart:'<svg class="ic" viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H6.5"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>',
+ heart:'<svg class="ic" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>',
+ wa:'<svg class="ic" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg>',
+ shield:'<svg class="ic" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/></svg>',
+ rupee:'<svg class="ic" viewBox="0 0 24 24"><path d="M7 5h10M7 9h10M7 5c6 0 6 8 0 8l8 7"/></svg>',
+ truck:'<svg class="ic" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>',
+ chat:'<svg class="ic" viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"/></svg>'};
+const badge=g=>{if(g.oos)return '<span class="bdg oos">Out of stock</span>';const all=t=>g.v.every(v=>v.tag===t);return g.isnew?'<span class="bdg new">New</span>':''};
+const countTxt=g=>g.v.length===1?'1 option':g.two?`${g.sizes.length} sizes · ${g.v.length} options`:`${g.v.length} ${/insert|drill|tap|endmill|ballnose|reamer|bit|screw|key|cutter/i.test(g.name)?'sizes':'options'}`;
+
+/* ---------- product card (one card per product, variants inside) ---------- */
+function pcard(g,hit){
+ const w=wish.includes(g.id);
+ return `<article class="pc">${badge(g)}<button class="wbtn ${w?'on':''}" data-wish="${g.id}" aria-label="Save to wishlist">${ICON.heart}</button>
+ <a href="${plink(g,hit)}" class="thumb ph" aria-label="${esc(g.name)}">${pic(g)}</a>
+ <a href="${plink(g,hit)}" class="pcname"><h4>${esc(g.name)}</h4></a>
+ <div class="pcmeta">${hit?'Matches '+esc(hit.size):countTxt(g)}</div>
+ <div class="price${g.min?'':' por'}">${hit?pt(hit):from(g)}</div>
+ <div class="pcact"><button class="enq" data-enqg="${g.id}"${hit?` data-v="${hit.id}"`:''}>Enquire</button><button class="addl" data-addg="${g.id}"${hit?` data-v="${hit.id}"`:''} aria-label="Add to enquiry list" title="Add to enquiry list">${ICON.cart}<span>+</span></button></div></article>`;
+}
+
+/* ---------- variant picker ---------- */
+let PK={};   // picker state per context: {g, size, vid, f}
+function pickerHTML(ctx){
+ const s=PK[ctx],g=s.g;if(g.v.length===1)return '';
+ const sizes=g.sizes,filt=sizes.length>24,ft=(s.f||'').trim().replace(/[x*]/gi,'×').replace(/\s+/g,''),fre=ft?new RegExp('(^|[^0-9.])'+ft.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![0-9])','i'):null;
+ const lab=g.two?'1. Choose size':'Choose size';
+ let h=`<div class="pk" data-ctx="${ctx}"><div class="pkh"><b>${lab}</b><span>${sizes.length} available</span></div>`;
+ if(filt)h+=`<input class="pkf" data-pkf="${ctx}" type="search" inputmode="search" placeholder="Type a size, e.g. ${esc(sizes[Math.min(5,sizes.length-1)])}" value="${esc(s.f||'')}" aria-label="Filter sizes">`;
+ const shown=sizes.filter(z=>!fre||fre.test(z.replace(/\s+/g,'')));
+ h+=`<div class="chips2${filt?' scroll':''}">`+(shown.length?shown.map(z=>{
+   const vs=g.v.filter(v=>v.size===z),allOos=vs.every(v=>v.oos),p=vs.map(v=>v.price).filter(Boolean);
+   const sel=g.two?s.size===z:(s.vid&&V[s.vid].size===z);
+   const id=g.two?'':vs[0].id;
+   return `<button class="vchip${sel?' on':''}${allOos?' oos':''}" data-pk="${ctx}" ${g.two?`data-size="${esc(z)}"`:`data-vid="${id}"`}>${esc(z)}${!g.two&&p.length?`<small>${inr0(Math.min(...p))}</small>`:g.two&&/HRC/.test(vs[0].rest)?`<small>${[...new Set(vs.map(v=>v.rest))].join(' · ')}</small>`:''}</button>`}).join(''):'<p class="meta">No size matches. Clear the box to see all.</p>')+'</div>';
+ if(g.two){
+   if(s.size){
+     const all=g.v.filter(v=>v.size===s.size).sort((x,y)=>(x.oos-y.oos)||((!x.price)-(!y.price))||x.rest.localeCompare(y.rest));
+     const gq=(s.gf||'').toLowerCase().trim(),vs=gq?all.filter(v=>(v.rest+' '+v.t).toLowerCase().includes(gq)):all;
+     h+=`<div class="pkh" style="margin-top:14px"><b>2. Choose ${opt2(g)}</b><span>${all.length} for ${esc(s.size)}</span></div>`+
+      (all.length>12?`<input class="pkf" data-pkgf="${ctx}" type="search" placeholder="Filter by brand or grade, e.g. DESKAR" value="${esc(s.gf||'')}" aria-label="Filter grades">`:'')+`<div class="vrows">`+
+      (vs.length?'':'<p class="meta">No grade matches. Clear the box to see all.</p>')+vs.map(v=>`<button class="vrow${s.vid===v.id?' on':''}" data-pk="${ctx}" data-vid="${v.id}"><span class="vr1"><b>${esc(v.rest||v.t)}</b>${v.oos?'<em class="o">Out of stock</em>':v.tag==='deal'?'<em>Best deal</em>':v.tag==='clear'?'<em>Clearance</em>':''}</span><span class="vr2">${v.price?inr0(v.price):'On request'}</span></button>`).join('')+'</div>';
+   } else h+=`<p class="meta" style="margin-top:10px">Pick a size to see the ${g.photo==='collet'?'bore ranges':'grades and brands'} available.</p>`;
+ }
+ return h+'</div>';
+}
+function selBox(v){
+ if(!v)return `<div class="selbox empty">Select a size above to see the exact part code, price and stock.</div>`;
+ return `<div class="selbox"><div class="sbt">${esc(v.t)}</div><div class="sbp">${pt(v)}${v.price?' <small>+ GST · per piece</small>':''}</div>
+ <div class="sbs ${v.oos?'no':'ok'}">${v.oos?'Out of stock — enquire for the next arrival date':'In stock — ships today if confirmed before '+C.cutoff}</div></div>`;
+}
+
+/* ---------- static bits ---------- */
+function buildMega(){$('#megaIn').innerHTML=CATS.map(c=>`<div><h4><a href="${catHref(c.n)}">${esc(c.n)}</a></h4>${c.subs.filter(sb=>cntS(c.n,sb)).map(sb=>`<a href="${catHref(c.n,sb)}">${esc(sb)}</a>`).join('')}</div>`).join('')}
+const TRUST=[['1,000+','orders every month'],['Wholesale prices','for factories and dealers'],['Same-day dispatch','order before '+C.cutoff],['GST invoice','input credit on every order'],['Pan-India','delivery from '+C.city]];
+$('#fbadges').innerHTML=['1,000+ orders every month','Wholesale prices','GST invoice on every order','Same-day dispatch before '+C.cutoff,'Pan-India delivery'].map(x=>`<span>${x}</span>`).join('');
+$('#yr').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-c]').forEach(e=>{const k=e.dataset.c;if(k==='email'&&e.tagName==='A'){e.href='mailto:'+C.email;e.textContent=C.email}else if(k==='channel')e.href=C.channel;else e.textContent=C[k]||''});
+document.querySelectorAll('.navcat').forEach((li,i)=>{const c=CATS[i];if(!c){li.remove();return}const r='cat-'+slug(c.n);li.innerHTML=`<a href="#${r}" data-r="${r}">${esc(c.n)}</a>`});
+$('#fshop').insertAdjacentHTML('beforeend',CATS.map(c=>`<a href="${catHref(c.n)}">${esc(c.n)}</a>`).join('')+'<a href="#shop" data-cat="">All products</a>');
+function mnavHTML(){const h=location.hash,oc=h.startsWith('#cat-')?F.cat:h.startsWith('#p-')&&PK.pd?PK.pd.g.cat:'';return `<a href="#home">Home</a><a href="#shop" data-cat="">All products <small style="color:var(--mute);font-weight:400">(${szTxt(G.reduce((a,g)=>a+g.v.length,0))})</small></a><div class="mnh">Shop by category</div>${accHTML(true,oc)}<div class="mnh">More</div><a href="#membership">STT Membership</a><a href="#source">Source &amp; Import</a><a href="#pricelists">Price Lists</a><a href="#catalogue">Catalogue</a><a href="#contact">Contact Us</a><a href="#wishlist">Wishlist</a><a class="btn b-wa" style="margin-top:14px" href="#" data-wa="Hello STT, I need help with a product.">${ICON.wa}Chat on WhatsApp</a><div class="mncon"><div>📞 ${C.phone}</div><div>🧾 GSTIN: ${C.gstin}</div><div>✉️ <a href="mailto:${C.email}">${C.email}</a></div></div><a class="chlink light" href="${C.channel}" target="_blank" rel="noopener"><span class="chi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10z" fill="#fff"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><span><b>WhatsApp Channel</b>${esc(C.channelText)}</span></a>`}
+
+const FAQ=[['Buying from STT',ICON.shield,[
+ ['Why buy carbide tools from STT?','We keep fast-moving inserts, endmills and drills on the shelf in Delhi, price them for workshops rather than retail, and answer on WhatsApp the same day.'],
+ ['Are your products genuine?','Every tool is sourced from the brand or its authorised channel. If you need a test-cut sample before a bulk order, ask us.'],
+ ['Why are some prices higher than other sellers?','Grade, coating and origin change the price of tools that look alike. We list the grade on every item so you can compare like with like.'],
+ ['Do you supply dealers and resellers?','Yes. Dealers buying every month qualify for the monthly-volume discount tiers shown on this page.'],
+ ['Should I compare prices before buying?','Please do — send us any quote you have and we will tell you honestly whether we can match it.']]],
+ ['Prices & payment',ICON.rupee,[
+ ['Can I get wholesale prices?','Yes. Every listed price is already a wholesale price; volume tiers lower it further.'],
+ ['Do you give bulk discounts?',C.tiers.map(([a,b])=>a+': '+b+'% off').join(' · ')+'.'],
+ ['Which payment methods do you accept?','UPI, NEFT, RTGS and IMPS. Payment details are shared with your quotation on WhatsApp.'],
+ ['Do you offer credit?','Regular business customers can request credit terms after their first few orders; message us to discuss.'],
+ ['Can I get a GST invoice?','Yes, a GST invoice goes with every order so you can claim input credit. Share your GSTIN on WhatsApp.']]],
+ ['Stock & delivery',ICON.truck,[
+ ['How can I check stock?','Each size shows its stock status when you select it. For large quantities, confirm on WhatsApp before paying.'],
+ ['How quickly do you dispatch?','Orders confirmed before '+C.cutoff+' on a working day leave our Delhi store the same day.'],
+ ['Do you deliver across India?','Yes, by courier to every serviceable pin code in India.']]],
+ ['Ordering & help',ICON.chat,[
+ ['How do I get a price for a product?','Tap Enquire, pick the size (and grade, for inserts), set the quantity and confirm. WhatsApp opens with your enquiry ready to send, and we reply with a quotation.'],
+ ['Can I order on WhatsApp?','Yes. Send the part codes and quantities, or a photo of your list, to '+C.phone+' and we will reply with one quotation.'],
+ ['What if I cannot find the product I need?','Use Source & Import — tell us what you need and we will find it from makers in India or China.']]]];
+
+/* ---------- home ---------- */
+function home(){
+ const quick=[['Endmills','Milling','Endmills'],['Ball nose','Milling','Ball Nose Endmills'],['Milling inserts','Milling','Milling Inserts'],['Carbide drills','Drilling','Carbide Drills'],['U-drills','Drilling','U-Drills'],['ER collets','Tool Holding','ER Collets'],['Turning inserts','Turning','Turning Inserts'],['Threading inserts','Threading','Threading Inserts'],['Taps','Threading','Taps'],['Torx screws','Spares & Accessories','Torx Screws']];
+ const mats=[['Steel','MS, EN8, EN24','#1d4ed8',''],['Stainless','SS 304, 316','#ca8a04',''],['Cast iron','grey, ductile','#b91c1c',''],['Aluminium','& non-ferrous','#15803d','PCD'],['Hardened','steel, CBN','#374151','CBN']];
+ app.innerHTML=`
+ <section class="hero">
+  <svg class="scene" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs><radialGradient id="glow" cx="72%" cy="80%" r="55%"><stop offset="0" stop-color="#f26b1f" stop-opacity=".55"/><stop offset=".5" stop-color="#7a2f08" stop-opacity=".25"/><stop offset="1" stop-color="#1f262d" stop-opacity="0"/></radialGradient>
+   <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#1f262d"/><stop offset=".55" stop-color="#1f262d" stop-opacity=".7"/><stop offset="1" stop-color="#1f262d" stop-opacity=".15"/></linearGradient></defs>
+   <rect width="1440" height="600" fill="#262e36"/><rect width="1440" height="600" fill="url(#glow)"/>
+   <g opacity=".35" stroke="#8a939c" fill="none"><circle cx="1040" cy="470" r="150" stroke-width="40" stroke-dasharray="40 26"/><circle cx="1040" cy="470" r="70" stroke-width="10"/></g>
+   <g stroke-linecap="round">${Array.from({length:46},(_,i)=>{const a=(i*137.5)%360*Math.PI/180,l=40+(i*53)%140,x=1040+Math.cos(a)*110,y=470+Math.sin(a)*110*.6-60;return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(Math.cos(a)*l).toFixed(0)} ${(-Math.abs(Math.sin(a))*l-20).toFixed(0)}" stroke="${i%3?'#ffb27a':'#ffe3c9'}" stroke-width="${1+i%3}" opacity="${.4+(i%5)/10}"/>`}).join('')}</g>
+   <rect width="1440" height="600" fill="url(#fade)"/></svg>
+  <div class="wrap">
+   <div><h1>${esc(HOME.headline)}</h1>
+    <p>${esc(HOME.sub.replace(/\{cutoff\}/g,C.cutoff))}</p>
+    <div class="hcta"><a class="btn b-or" href="#shop" data-cat="">Browse ${szTxt(G.reduce((a,g)=>a+g.v.length,0))}</a><a class="btn b-wa" href="#" data-wa="Hello STT, I want a quotation for my requirement:">${ICON.wa}WhatsApp your list</a></div>
+    <div style="color:#c4cbd2;font-size:14px;margin-top:18px">Popular searches:</div>
+    <div class="chips">${HOME.popular.map(([s,qq])=>`<a href="#shop" data-q="${esc(qq)}">${esc(s)}</a>`).join('')}</div></div>
+   <div class="tier"><h3>Buy more, save more</h3>
+    ${C.tiers.map(([a,b],i)=>`<div class="row ${i===4?'pre':''}"><span>${a}</span><b>${b}% off</b></div>`).join('')}
+    <div class="acts"><a class="btn b-or" href="#membership">Become a member</a><a class="btn b-out" href="#" data-wa="Hello STT, I want a quote for my list:">Send your list</a></div></div>
+  </div></section>
+ <section class="trust"><div class="wrap">${TRUST.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div></section>
+ <section class="band"><div class="wrap"><h2>Shop by category</h2><p class="sub">Tooling for turning, milling, drilling and threading — in one place.</p>
+  <div class="grid6">${CATS.map(c=>`<a class="cat" href="${catHref(c.n)}"><div class="thumb ph"><img src="${c.img}" alt="" loading="lazy"></div><h3>${esc(c.n)}</h3><p>${esc(c.d)} · ${szTxt(szC(c.n))}</p></a>`).join('')}</div>
+  <div class="qlinks">${quick.map(([a,c,sb])=>`<a href="${catHref(c,sb)}">${a}</a>`).join('')}</div>
+  <div class="center" style="margin-top:18px"><a class="btn b-out" href="#shop" data-cat="">See all products</a></div></div></section>
+ <section class="band" style="padding-top:0"><div class="wrap"><h2>Pick inserts by the metal you machine</h2><p class="sub">Tap a material to see the grades made for it.</p>
+  <div class="mats">${mats.map(([a,b,c,sb])=>sb?`<a href="#shop" data-q="${sb}" style="background:${c}">${a}<span>${b}</span></a>`:`<a href="#" data-wa="Hi STT, I need inserts for machining ${a} (${b}). Please suggest grades and prices." style="background:${c}">${a}<span>${b}</span></a>`).join('')}</div></div></section>
+ <section class="band" style="padding-top:0"><div class="wrap"><div class="waband"><div><h2>Buying 20 or more items? Send us the list.</h2><p>WhatsApp a photo or Excel sheet of your requirement. We reply with one quotation covering price and dispatch date.</p></div>
+  <div class="acts"><a class="btn b-wa" href="#" data-wa="Hello STT, here is my requirement list:">WhatsApp your list</a><a class="btn b-ghost" href="#pricelists">Download price lists</a></div></div></div></section>
+ <section class="band src"><div class="wrap"><h2>Can't find a tool?</h2><p>We source special inserts and tooling from trusted makers in India and China and take care of the import for you.</p><a class="btn b-or" href="#source">Submit your requirement</a></div></section>
+ <section class="band faq"><div class="wrap"><div style="text-align:center"><h2>Frequently asked questions</h2><p class="sub">Quick answers on buying, prices, delivery and support.</p></div>
+  <div class="fgrid">${FAQ.map(([h,ic,qs])=>`<div><h3>${ic}${h}</h3>${qs.map(([q,a])=>`<details><summary>${q}</summary><p>${esc(a)}</p></details>`).join('')}</div>`).join('')}</div>
+  <div class="still"><h3>Still have a question?</h3><p>Our sales team can help with product advice, prices and quotations.</p><a class="btn b-wa" href="#" data-wa="Hello STT, I have a question.">Chat on WhatsApp</a> <a class="btn b-out" href="#contact">Contact us</a></div></div></section>
+ <section class="band revs"><div class="wrap"><h2>What our customers say</h2>
+  <div class="empty"><div class="stars">★★★★★</div><h3 style="margin:10px 0 6px">Be the first to review Salasar Tech Tools</h3><p class="sub" style="margin:0 0 18px">Reviews here come from STT's Google Business Profile once customers post them.</p><a class="btn b-out" href="#feedback">Read reviews on Google</a> <a class="btn b-or" href="#feedback">Share your experience</a></div></div></section>`;
+}
+
+/* ---------- shop ---------- */
+let F={cat:'',sub:'',q:'',brands:[],attr:{},max:0,sort:'feat',page:1};
+function matches(g){
+ const Q=qParse(F.q);
+ if(F.cat&&!inCat(g,F.cat))return false;
+ if(F.sub&&!inSub(g,F.cat,F.sub))return false;
+ if(F.max&&g.min>F.max)return false;
+ const vs=g.v.filter(v=>(!F.brands.length||F.brands.includes(v.brand))&&Object.entries(F.attr).every(([k,x])=>!x||v.a[k]===x)&&(!Q||vHit(Q,v)));
+ if(!vs.length)return false;
+ return Q&&vs.length===1&&!qIn(Q,g.k)?vs[0]:true;
+}
+function shop(){
+ const maxP=Math.ceil(Math.max(...G.map(g=>g.min))/100)*100;if(!F.max)F.max=maxP;
+ const hits=new Map();let L=G.filter(g=>{const m=matches(g);if(m&&m!==true)hits.set(g.id,m);return !!m});
+ const S={az:(a,b)=>a.name.localeCompare(b.name),lo:(a,b)=>(a.min||1e9)-(b.min||1e9),hi:(a,b)=>b.min-a.min,new:(a,b)=>Math.max(...b.v.map(v=>v.id))-Math.max(...a.v.map(v=>v.id)),feat:(a,b)=>(a.oos-b.oos)||(b.v.length-a.v.length)};
+ L=[...L].sort(S[F.sort]);
+ const per=24,pages=Math.max(1,Math.ceil(L.length/per));F.page=Math.min(F.page,pages);
+ const vis=L.slice((F.page-1)*per,F.page*per);
+ const base=G.filter(g=>inCat(g,F.cat)&&inSub(g,F.cat,F.sub));
+ const vals=k=>[...new Set(base.flatMap(g=>g.v.map(v=>v.a[k])).filter(Boolean))].sort((x,y)=>parseFloat(x)-parseFloat(y)||x.localeCompare(y));
+ const subs=F.cat?CATO(F.cat).subs.filter(s=>cntS(F.cat,s)):[];
+ const chips=[F.cat&&['cat',F.cat],F.sub&&['sub',F.sub],F.q&&['q','“'+F.q+'”'],...F.brands.map(b=>['brand',b]),...Object.entries(F.attr).filter(e=>e[1]).map(([k,v])=>['attr:'+k,k+': '+v])].filter(Boolean);
+ const pg=[];for(let i=1;i<=pages;i++)if(i===1||i===pages||Math.abs(i-F.page)<=1)pg.push(i);else if(pg[pg.length-1]!=='…')pg.push('…');
+ const nf=(F.brands.length?1:0)+Object.values(F.attr).filter(Boolean).length+(F.max<maxP?1:0);
+ app.innerHTML=`<div class="wrap">
+ <div class="tabs" id="tabs"><button class="${F.cat?'':'on'}" data-tab="">All</button>${CN.map(c=>`<button class="${F.cat===c?'on':''}" data-tab="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+ ${subs.length?`<div class="subtabs" id="subtabs">${['',...subs].map(sb=>`<button class="${F.sub===sb?'on':''}" data-subtab="${esc(sb)}">${sb?esc(sb):'All '+esc(F.cat)}</button>`).join('')}</div>`:''}
+ <div class="shop">
+  <aside class="side" id="side">
+   <div class="sideh"><b>Filter &amp; sort</b><button data-close aria-label="Close filters">×</button></div>
+   <div class="grp sortm"><h4>Sort by</h4><select class="sortsel" data-sort aria-label="Sort">${sortOpts()}</select></div>
+   <div class="grp cl"><h4>Categories</h4><a href="#shop" class="${F.cat?'':'on'}" data-cat="">All Products <small>(${szTxt(G.reduce((a,g)=>a+g.v.length,0))})</small></a>${accHTML(false,F.cat)}</div>
+   <div class="grp"><h4>Brand</h4><input type="text" id="bq" placeholder="Search brand (${BRANDS.length})"><div id="bl" class="blist">${BRANDS.map(b=>`<label data-b="${b.toLowerCase()}"><input type="checkbox" data-brand="${b}" ${F.brands.includes(b)?'checked':''}>${b}</label>`).join('')}</div></div>
+   <div class="grp"><h4>Starting price up to ${inr0(F.max)}</h4><div class="range"><input type="range" id="pr" min="100" max="${maxP}" step="100" value="${F.max}" aria-label="Maximum price"></div></div>
+   ${ATTRS.map(k=>{const v=vals(k);return v.length?`<div class="grp"><h4>${k}</h4><select data-attr="${esc(k)}"><option value="">All</option>${v.map(x=>`<option ${F.attr[k]===x?'selected':''}>${esc(x)}</option>`).join('')}</select></div>`:''}).join('')}
+   <div class="grp sidef"><button class="btn b-out" id="clr">Clear all</button><button class="btn b-or" data-close>Show ${L.length} products</button></div>
+  </aside>
+  <section>
+   <div class="bar"><h2 class="barh">${esc(F.sub||F.cat||(F.q?'Results':'All products'))} <small>${L.length} product${L.length===1?'':'s'} · ${L.reduce((a,g)=>a+g.v.length,0).toLocaleString('en-IN')} sizes</small></h2>
+    <div class="barc"><button class="btn b-out fbtn" id="sideOpen"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filter &amp; sort${nf?` <span class="nf">${nf}</span>`:''}</button>
+    <select class="sortsel sortd" data-sort aria-label="Sort">${sortOpts()}</select></div></div>
+   ${chips.length?`<div class="achips">${chips.map(([k,t])=>`<button data-rm="${esc(k)}" data-v="${esc(t)}">${esc(t)} ×</button>`).join('')}</div>`:''}
+   ${vis.length?`<div class="pgrid">${vis.map(g=>pcard(g,hits.get(g.id))).join('')}</div>`:`<div class="empty" style="text-align:center"><h3>No tools match these filters</h3><p class="sub">Try clearing a filter, or ask us to source it.</p><a class="btn b-or" href="#source">Request this tool</a></div>`}
+   ${pages>1?`<div class="pager"><button data-pg="${F.page-1}" ${F.page===1?'disabled':''} aria-label="Previous page">‹</button>${pg.map(i=>i==='…'?'<span>…</span>':`<button class="${i===F.page?'on':''}" data-pg="${i}">${i}</button>`).join('')}<button data-pg="${F.page+1}" ${F.page===pages?'disabled':''} aria-label="Next page">›</button></div>`:''}
+  </section></div></div>`;wire();
+ ['#tabs','#subtabs'].forEach(id=>{const on=document.querySelector(id+' .on'),bx=$(id);if(on&&bx)bx.scrollLeft=on.offsetLeft-bx.clientWidth/2+on.offsetWidth/2});
+ const want=F.q?(location.hash==='#shop'?'#shop':null):catHref(F.cat,F.sub);if(want&&want!==location.hash){try{history.replaceState(null,'',want)}catch(e){}}
+}
+const sortOpts=()=>[['feat','Featured'],['new','Newest arrivals'],['az','Name (A–Z)'],['lo','Price: low to high'],['hi','Price: high to low']].map(([v,t])=>`<option value="${v}" ${F.sort===v?'selected':''}>${t}</option>`).join('');
+
+/* ---------- product page ---------- */
+function product(sl,vid){
+ const g=GS[sl];if(!g){app.innerHTML='<div class="wrap page"><h1>Product not found</h1><a class="btn b-or" href="#shop">Back to shop</a></div>';return}
+ const v0=vid&&V[vid]&&V[vid].g===g?V[vid]:g.v.length===1?g.v[0]:null;
+ PK.pd={g,size:v0?v0.size:(g.two&&g.sizes.length===1?g.sizes[0]:''),vid:v0?v0.id:0,f:''};
+ const rel=G.filter(x=>inCat(x,g.cat)&&x!==g).sort((a,b)=>(a.sub===g.sub?0:1)-(b.sub===g.sub?0:1)).slice(0,10);
+ app.innerHTML=`<div class="wrap pdw"><div class="crumb"><a href="#home">Home</a> / <a href="${catHref(g.cat)}">${esc(g.cat)}</a>${g.sub&&g.sub!==g.name?` / <a href="${catHref(g.cat,g.sub)}">${esc(g.sub)}</a>`:''}</div>
+ <div class="pd"><figure class="pdimg">${badge(g)}<div class="thumb ph">${pic(g)}</div><figcaption class="meta">Representative image. Actual product may vary.</figcaption></figure>
+ <div class="pdi"><h1>${esc(g.name)}</h1><p class="pdm">${countTxt(g)} · <b>${from(g)}</b>${g.min?' + GST':''}</p>
+  <div id="pdPick">${pickerHTML('pd')}</div>
+  <div id="pdSel">${selBox(V[PK.pd.vid])}</div>
+  <div class="buy"><div class="qty"><button data-q="-1" aria-label="Less">−</button><input id="qty" value="1" inputmode="numeric" aria-label="Quantity"><button data-q="1" aria-label="More">+</button></div>
+   <button class="btn b-wa grow" data-enqpd>${ICON.wa}Enquire on WhatsApp</button></div>
+  <div class="buy2"><button class="btn b-out" data-addpd>${ICON.cart}Add to enquiry list</button><button class="rb ${wish.includes(g.id)?'on':''}" data-wish="${g.id}" aria-label="Save to wishlist">${ICON.heart}</button></div>
+  <div class="hint" id="hint"></div>
+  <div id="pdSpec"></div>
+  <details open style="margin-top:14px"><summary>About this product</summary><p>${esc(g.desc)} ${g.v.length>1?`Available in ${g.v.length} options — pick yours above.`:''} Check the size code against your holder before ordering, or send us your holder code on WhatsApp.</p></details>
+  <details><summary>Delivery</summary><p>Dispatched from Delhi the same day for orders confirmed before ${C.cutoff}, by courier to any serviceable pin code in India. GST invoice with every order.</p></details>
+ </div></div>
+ ${rel.length?`<h2 class="relh">Related products</h2><div class="track rel">${rel.map(x=>pcard(x)).join('')}</div>`:''}</div>`;
+ wire();pdUpdate();
+ $('#qty').addEventListener('input',pdUpdate);
+}
+function pdUpdate(){
+ const s=PK.pd;if(!s||!$('#pdSel'))return;const v=V[s.vid],n=Math.max(1,+$('#qty').value||1);
+ $('#pdSel').innerHTML=selBox(v);
+ $('#pdSpec').innerHTML=v?`<table class="spec"><tbody><tr><td>Part code</td><td>${esc(v.t)}</td></tr><tr><td>SKU</td><td>STT-${String(v.id).padStart(4,'0')}</td></tr><tr><td>Category</td><td>${esc(s.g.cat)} › ${esc(s.g.sub)}</td></tr>${v.rest?`<tr><td>${esc(opt2(s.g)[0].toUpperCase()+opt2(s.g).slice(1))}</td><td>${esc(v.rest)}</td></tr>`:''}${v.brand?`<tr><td>Brand</td><td>${esc(v.brand)}</td></tr>`:''}${Object.entries(v.a).filter(([k])=>!(k==='Hardness'&&/HRC/.test(v.rest))).map(([k,x])=>`<tr><td>${esc(k)}</td><td>${esc(x)}</td></tr>`).join('')}</tbody></table>`:'';
+ const need=v&&v.price?C.bigOrder-n*v.price:0;
+ $('#hint').textContent=!v?'':!v.price?'Tap Enquire and we will send you the current price on WhatsApp.':need>0?`Add ${inr(need)} more in this order to unlock ${C.tiers[3][1]}% off.`:`This order qualifies for ${C.tiers[3][1]}% off.`;
+ $('#hint').hidden=!v;
+ const sb=$('#sbar');sb.hidden=false;document.body.classList.add('hasbar');
+ sb.innerHTML=`<div class="sbi"><small>${v?esc(v.size+(v.rest?' · '+v.rest:'')):esc(s.g.name)}</small><b>${v?pt(v):from(s.g)}</b></div><button class="btn b-wa" data-enqpd>${ICON.wa}${v?'Enquire':'Select size'}</button>`;
+ if(v){try{history.replaceState(null,'',plink(s.g,v))}catch(e){}}
+}
+
+/* ---------- wishlist & pages ---------- */
+function wishlist(){const L=G.filter(g=>wish.includes(g.id));app.innerHTML=`<div class="wrap page" style="max-width:none"><h1>Wishlist</h1>${L.length?`<div class="pgrid">${L.map(g=>pcard(g)).join('')}</div>`:'<p>Nothing saved yet. Tap the heart on any product to keep it here.</p><a class="btn b-or" href="#shop">Browse tools</a>'}</div>`;wire()}
+const PAGES={
+ membership:['STT Premium Membership',`<p>Members get the top discount tier — ${C.tiers[4][1]}% off list price on every order — plus priority dispatch and a dedicated WhatsApp line.</p><ul><li>${C.tiers[4][1]}% off every order, no minimum</li><li>Priority packing before the ${C.cutoff} cutoff</li><li>Monthly statement with GST invoices in one place</li></ul><a class="btn b-or" href="#" data-wa="Hello STT, I want to become a Premium member.">Become a member</a>`],
+ source:['Source & Import','<p>Tell us the tool, size and quantity. We source from trusted makers in India and China and quote landed cost with delivery time.</p>'+form(['Your name','Company','Phone','City','Tool description / part code','Quantity'],'Submit requirement','source')],
+ pricelists:['Price Lists','<p>Brand-wise price lists for inserts, endmills, drills and taps. Ask on WhatsApp and we will send the latest PDF for the range you need.</p><a class="btn b-wa" href="#" data-wa="Hello STT, please send me your latest price list.">Get price lists on WhatsApp</a>'],
+ catalogue:['Catalogue','<p>Our full catalogue with sizes, grades and holder compatibility. Request the latest PDF on WhatsApp.</p><a class="btn b-or" href="#" data-wa="Hello STT, please send me your catalogue.">Request catalogue</a>'],
+ contact:['Contact Us',`<p><b>${esc(C.name)}</b><br>${esc(C.address)}<br>GSTIN: <b style="letter-spacing:.03em">${C.gstin}</b><br>Phone / WhatsApp: ${C.phone}<br>Email: <a href="mailto:${C.email}" style="color:var(--or2)">${C.email}</a></p><a class="chlink light" href="${C.channel}" target="_blank" rel="noopener"><span class="chi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10z" fill="#fff"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><span><b>WhatsApp Channel</b>${esc(C.channelText)}</span></a>`+form(['Your name','Phone','Message'],'Send on WhatsApp','contact')],
+ about:['About Us','<p>Salasar Tech Tools (STT) supplies carbide cutting tools to CNC workshops, toolrooms and dealers across India from our store in Shahdara, Delhi. We keep popular sizes in stock, price them for working shops, and answer every enquiry on WhatsApp.</p><p>GSTIN: <b>'+C.gstin+'</b> · GST invoice with every order.</p>'],
+ shipping:['Shipping & Delivery',`<p>Orders confirmed before ${C.cutoff} on working days are dispatched the same day from Delhi by courier to all serviceable pin codes in India. Tracking is shared on WhatsApp.</p>`],
+ feedback:['Share Feedback','<p>Your feedback helps us stock the right tools.</p>'+form(['Your name','Phone','Feedback'],'Send feedback','feedback')],
+ account:['Sign in','<p>Sign in with your mobile number to see orders and saved addresses.</p>'+form(['Mobile number'],'Send OTP','account')],
+ orders:['My Orders','<p>Sign in to see your orders. Orders placed on WhatsApp are listed here once linked to your number.</p>']};
+['team','sell','blog','cancellation','privacy','terms','payterms','cookies','warranty','delete-account'].forEach(k=>PAGES[k]=[({team:'Our Team',sell:'Sell on STT',blog:'Blog',cancellation:'Cancellation Policy',privacy:'Privacy Policy',terms:'Terms & Conditions',payterms:'Payment Terms',cookies:'Cookie Policy',warranty:'Warranty & Liability','delete-account':'Delete My Account'})[k],'<p>This page is being prepared by Salasar Tech Tools. For anything urgent, message us on WhatsApp at '+C.phone+'.</p>']);
+function form(fields,btn,id){return `<form class="form" data-form="${id}">${fields.map(f=>/Message|Feedback|description/.test(f)?`<textarea rows="4" placeholder="${f}" aria-label="${f}" required></textarea>`:`<input placeholder="${f}" aria-label="${f}" required>`).join('')}<button class="btn b-or" style="justify-self:start">${btn}</button><p class="fmsg" hidden></p></form>`}
+
+/* ---------- routing (hash links work for ads: #cat-inserts, #p-tnmg-turning-inserts) ---------- */
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1))||'home';
+ $('#mega').classList.remove('open');closeAll();$('#enqM').hidden=true;
+ const sb=$('#sbar');sb.hidden=true;document.body.classList.remove('hasbar');
+ document.querySelectorAll('.nav [data-r]').forEach(a=>a.classList.toggle('on',a.dataset.r===h||h.startsWith(a.dataset.r+'/')));
+ let m;
+ if(h==='home')home();
+ else if(h==='shop')shop();
+ else if(m=h.match(/^cat-([^/]+)(?:\/(.+))?$/)){let c=CN.find(x=>slug(x)===m[1]),sb='';
+  if(c&&m[2])sb=CATO(c).subs.find(x=>slug(x)===m[2])||'';
+  if(!c){for(const o of CATS){const x=o.subs.find(z=>slug(z)===m[1]);if(x){c=o.n;sb=x;break}}}  /* old links like #cat-ER-collets */
+  F={...F,cat:c||'',sub:sb,q:'',brands:[],attr:{},page:1};shop()}
+ else if(m=h.match(/^p-(.+?)(?:-v(\d+))?$/))product(m[1],m[2]?+m[2]:0);
+ else if(h==='wishlist')wishlist();
+ else if(PAGES[h]){app.innerHTML=`<div class="wrap page"><h1>${PAGES[h][0]}</h1>${PAGES[h][1]}</div>`;wire()}
+ else home();
+ window.scrollTo(0,0);wire();
+}
+function wire(){document.querySelectorAll('a[data-wa]').forEach(a=>{a.href=waLink(a.dataset.wa);a.target='_blank';a.rel='noopener'})}
+
+/* ---------- cart (enquiry list), enquiry sheet ---------- */
+function counts(){const n=Object.values(cart).reduce((a,b)=>a+b,0);counts.n=n;$('#cc').textContent=n;$('#wc').textContent=wish.length;store.set('cart3',cart);store.set('wish3',wish)}
+function toast(t,kind){const e=$('#toast');e.innerHTML=(kind==='warn'?'<svg class="ic" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/></svg>':'')+esc(t);e.classList.toggle('warn',kind==='warn');e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2400)}
+let enq={items:[],mode:''};
+const enqText=items=>items.length===1?`Hi STT, I want quotation for ${items[0][0].t} – Quantity: ${items[0][1]}`:'Hi STT, I want quotation for:\n'+items.map(([v,q],i)=>`${i+1}. ${v.t} – Quantity: ${q}`).join('\n');
+function enqRender(){
+ const b=$('#enqBody');
+ if(enq.mode==='g'){const s=PK.m,g=s.g;
+  b.innerHTML=`<div class="mprod"><div class="thumb ph">${pic(g)}</div><div><b>${esc(g.name)}</b><div class="meta">${countTxt(g)} · ${from(g)}</div></div></div>${pickerHTML('m')}<div id="mSel">${selBox(V[s.vid])}</div>`;
+ } else if(enq.mode==='v'){const v=enq.items[0][0];
+  b.innerHTML=`<div class="mprod"><div class="thumb ph">${pic(v.g)}</div><div><b>${esc(v.t)}</b><div class="meta">${v.price?inr(v.price)+' + GST per piece':'Price on request'}</div></div></div>`;
+ } else {
+  b.innerHTML=`<div class="mlist">${enq.items.map(([v,q])=>`<div class="ml"><span>${esc(v.t)}</span><b>× ${q}</b></div>`).join('')}</div>`;
+ }
+ enqUpdate();
+}
+function enqUpdate(){
+ const one=enq.mode!=='c';$('#enqQrow').hidden=!one;
+ if(enq.mode==='g'){const v=V[PK.m.vid];enq.items=v?[[v,Math.max(1,parseInt($('#enqQty').value)||1)]]:[];const ms=$('#mSel');if(ms)ms.innerHTML=selBox(v)}
+ else if(enq.mode==='v')enq.items[0][1]=Math.max(1,parseInt($('#enqQty').value)||1);
+ const ok=enq.items.length>0,go=$('#enqGo');
+ go.classList.toggle('dis',!ok);go.setAttribute('aria-disabled',!ok);
+ const ad=$('#enqAdd');ad.hidden=!enq.add;go.hidden=!!enq.add;document.querySelector('#enqM .preview').hidden=!!enq.add;ad.classList.toggle('dis',!ok);
+ const m=ok?enqText(enq.items):'';$('#enqMsg').textContent=ok?m:'Select a size first.';go.href=ok?waLink(m):'#';
+ $('#enqNote').textContent=ok?'':(PK.m&&PK.m.g.two&&PK.m.size?'Now choose a '+opt2(PK.m.g)+'.':'Choose a size to continue.');
+}
+function openEnqG(g,vid,q,add){
+ enq.mode='g';enq.add=!!add;PK.m={g,size:vid?V[vid].size:(g.two&&g.sizes.length===1?g.sizes[0]:''),vid:vid||(g.v.length===1?g.v[0].id:0),f:''};
+ $('#enqQty').value=q||1;$('#enqT').textContent=add?'Add to enquiry list':'Get a quotation';enqRender();showModal();
+}
+function openEnqV(v,q){enq.mode='v';enq.add=false;enq.items=[[v,q]];$('#enqQty').value=q;$('#enqT').textContent='Confirm your enquiry';enqRender();showModal()}
+function openEnqCart(items){enq.mode='c';enq.add=false;enq.items=items;$('#enqT').textContent=`Enquiry for ${items.length} items`;enqRender();showModal()}
+function showModal(){$('#enqM').hidden=false;document.body.classList.add('noscroll');setTimeout(()=>$('#enqM .mx').focus(),50)}
+function hideModal(){$('#enqM').hidden=true;document.body.classList.remove('noscroll')}
+function cartItems(){return Object.entries(cart).map(([id,q])=>[V[id],q]).filter(x=>x[0])}
+function drawCart(){
+ const items=cartItems();
+ const sub=items.reduce((s,[v,q])=>s+v.price*q,0),disc=sub>C.bigOrder?C.tiers[3][1]:0,tot=sub*(1-disc/100);
+ $('#cartL').innerHTML=items.length?items.map(([v,q])=>`<div class="ci"><div class="thumb ph">${pic(v.g)}</div><div style="flex:1"><h5>${esc(v.t)}</h5><div style="font-size:14px;font-weight:600">${pt(v)}</div>
+  <div class="qty sm"><button data-cq="${v.id}" data-d="-1" aria-label="Less">−</button><span>${q}</span><button data-cq="${v.id}" data-d="1" aria-label="More">+</button></div></div><button class="clear" data-cq="${v.id}" data-d="-999">Remove</button></div>`).join(''):'<p style="color:var(--mute)">Your enquiry list is empty. Add sizes from any product page and send them in one WhatsApp message.</p>';
+ $('#cartF').innerHTML=items.length?`<div class="row"><span>Subtotal</span><b>${inr(sub)}</b></div>${disc?`<div class="row" style="color:var(--or2)"><span>Volume discount (${disc}%)</span><b>− ${inr(sub-tot)}</b></div>`:`<div class="row" style="font-size:13px;color:var(--mute)"><span>Add ${inr(C.bigOrder-sub)} more for ${C.tiers[3][1]}% off</span></div>`}<div class="row"><span>Total (+ GST)</span><b>${inr(tot)}</b></div>
+  <button class="btn b-wa" style="width:100%;margin-top:10px" data-enqcart>${ICON.wa}Send enquiry for all items</button>`:'';
+}
+function openCart(){drawCart();$('#cartD').classList.add('open');$('#scrim').classList.add('open')}
+function closeAll(){['#cartD','#mnav'].forEach(s=>$(s).classList.remove('open'));$('#scrim').classList.remove('open');document.getElementById('side')?.classList.remove('open');document.body.classList.remove('noscroll')}
+
+/* ---------- events ---------- */
+function needSize(ctx){
+ const g=PK[ctx].g,msg=g.two&&PK[ctx].size?'Choose a '+opt2(g)+' first':'Choose a size first';
+ toast(msg,'warn');const box=document.querySelector(ctx==='pd'?'#pdPick .pk':'#enqBody .pk');
+ if(box){box.classList.remove('need');void box.offsetWidth;box.classList.add('need');box.scrollIntoView({behavior:'smooth',block:'center'})}
+}
+function pkSet(ctx,patch){
+ Object.assign(PK[ctx],patch);
+ if(ctx==='pd'){$('#pdPick').innerHTML=pickerHTML('pd');pdUpdate()}else{const y=$('#enqBody').scrollTop;enqRender();$('#enqBody').scrollTop=y}
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('a,button,input,label');if(!t)return;const d=t.dataset;
+ if(t.id==='enqGo'){if(t.classList.contains('dis')){e.preventDefault();needSize('m');return}setTimeout(()=>{hideModal();toast('Enquiry opened in WhatsApp')},300);return}
+ if(d.wa!==undefined){t.href=waLink(d.wa);return}
+ if(d.acc!==undefined){const a=t.parentElement,op=!a.classList.contains('open');a.parentElement.querySelectorAll(':scope>.acc.open').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false')});a.classList.toggle('open',op);t.setAttribute('aria-expanded',op);if(op&&t.closest('.mnav'))setTimeout(()=>a.scrollIntoView({block:'nearest',behavior:'smooth'}),320);return}
+ if(t.tagName==='A'&&d.cat===undefined&&d.q===undefined){const h=t.getAttribute('href');if(h&&h.length>1&&h===location.hash){e.preventDefault();route();return}}
+ if(d.pk){const ctx=d.pk,g=PK[ctx].g;if(d.size!==undefined){const vs=g.v.filter(v=>v.size===d.size);pkSet(ctx,{size:d.size,vid:vs.length===1?vs[0].id:0,gf:''})}else if(d.vid)pkSet(ctx,{vid:+d.vid,size:V[d.vid].size});return}
+ if(d.cat!==undefined||(d.q&&t.tagName==='A')){F={...F,cat:d.cat??'',sub:d.sub||'',q:d.q||'',brands:[],attr:{},page:1};if(location.hash==='#shop'){e.preventDefault();closeAll();shop();window.scrollTo(0,0)}return}
+ if(d.enqg){const g=G.find(x=>x.id===+d.enqg);openEnqG(g,d.v?+d.v:0);return}
+ if(d.addg){const g=G.find(x=>x.id===+d.addg),v=d.v?V[d.v]:g.v.length===1?g.v[0]:null;if(v){cart[v.id]=(cart[v.id]||0)+1;counts();toast('Added to enquiry list')}else openEnqG(g,0,1,true);return}
+ if(t.id==='enqAdd'){if(!enq.items.length){needSize('m');return}const [v,q]=enq.items[0];cart[v.id]=(cart[v.id]||0)+q;counts();hideModal();toast(`Added to enquiry list · ${counts.n} item${counts.n>1?'s':''}`);return}
+ if(d.enqpd!==undefined){const s=PK.pd,v=V[s.vid],q=Math.max(1,+$('#qty').value||1);if(v)openEnqV(v,q);else{openEnqG(s.g,0,q)}return}
+ if(d.addpd!==undefined){const v=V[PK.pd.vid];if(!v){needSize('pd');return}const q=Math.max(1,+$('#qty').value||1);cart[v.id]=(cart[v.id]||0)+q;counts();toast('Added to enquiry list');openCart();return}
+ if(d.enqcart!==undefined){const items=cartItems();if(items.length){closeAll();openEnqCart(items)}return}
+ if(d.mclose!==undefined){hideModal();return}
+ if(d.eq){const i=$('#enqQty');i.value=Math.max(1,(parseInt(i.value)||1)+(+d.eq));enqUpdate();return}
+ if(d.tab!==undefined){F.cat=d.tab;F.sub='';F.page=1;shop();return}
+ if(d.subtab!==undefined){F.sub=d.subtab;F.page=1;shop();return}
+ if(d.wish){const id=+d.wish,i=wish.indexOf(id);i<0?wish.push(id):wish.splice(i,1);t.classList.toggle('on',i<0);counts();toast(i<0?'Saved to wishlist':'Removed from wishlist');if(location.hash==='#wishlist')wishlist();return}
+ if(d.cq){const id=d.cq;cart[id]=(cart[id]||0)+(+d.d);if(cart[id]<=0)delete cart[id];counts();drawCart();return}
+ if(d.open==='cart'){openCart();return}
+ if(d.close!==undefined){closeAll();return}
+ if(d.pg){F.page=+d.pg;shop();window.scrollTo(0,0);return}
+ if(d.rm){const k=d.rm;if(k==='cat'){F.cat='';F.sub='';try{history.replaceState(null,'','#shop')}catch(e){}}else if(k==='sub')F.sub='';else if(k==='q')F.q='';else if(k==='brand')F.brands=F.brands.filter(b=>b!==d.v.replace(/ ×$/,''));else if(k.startsWith('attr:'))F.attr[k.slice(5)]='';F.page=1;shop();return}
+ if(d.ck!==undefined){store.set('ck',1);$('#cookie').hidden=true;return}
+ if(d.scroll){$('#track').scrollBy({left:+d.scroll*$('#track').clientWidth*.75,behavior:'smooth'});return}
+ if(t.id==='clr'){F={cat:F.cat,sub:F.sub,q:'',brands:[],attr:{},max:0,sort:'feat',page:1};shop();$('#side').classList.add('open');$('#scrim').classList.add('open');return}
+ if(t.id==='sideOpen'){$('#side').classList.add('open');$('#scrim').classList.add('open');document.body.classList.add('noscroll');return}
+ if(t.id==='megaBtn'){const m=$('#mega');m.classList.toggle('open');t.setAttribute('aria-expanded',m.classList.contains('open'));return}
+ if(t.id==='mburger'){$('#mnavL').innerHTML=mnavHTML();wire();$('#mnav').classList.add('open');$('#scrim').classList.add('open');document.body.classList.add('noscroll');return}
+ if(d.q&&t.tagName==='BUTTON'){const i=$('#qty');i.value=Math.max(1,(+i.value||1)+(+d.q));pdUpdate();return}
+});
+$('#scrim').addEventListener('click',closeAll);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeAll();$('#mega').classList.remove('open');hideModal()}});
+$('#enqM').addEventListener('click',e=>{if(e.target.id==='enqM')hideModal()});
+document.addEventListener('change',e=>{const t=e.target;
+ if(t.dataset.brand){const b=t.dataset.brand;F.brands=t.checked?[...F.brands,b]:F.brands.filter(x=>x!==b);F.page=1;shopKeepSide()}
+ else if(t.dataset.attr!==undefined){F.attr[t.dataset.attr]=t.value;F.page=1;shopKeepSide()}
+ else if(t.dataset.sort!==undefined){F.sort=t.value;shopKeepSide()}
+ else if(t.id==='pr'){F.max=+t.value;F.page=1;shopKeepSide()}});
+function shopKeepSide(){const open=$('#side')?.classList.contains('open');const y=$('#side')?.scrollTop||0;shop();if(open){$('#side').classList.add('open');$('#scrim').classList.add('open');$('#side').scrollTop=y}}
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id==='enqQty')enqUpdate();
+ else if(t.id==='bq'){const v=t.value.toLowerCase();document.querySelectorAll('#bl label').forEach(l=>l.hidden=!l.dataset.b.includes(v))}
+ else if(t.dataset.pkf){const ctx=t.dataset.pkf;PK[ctx].f=t.value;const box=t.closest('.pk');const tmp=document.createElement('div');tmp.innerHTML=pickerHTML(ctx);box.querySelector('.chips2').replaceWith(tmp.querySelector('.chips2'))}
+ else if(t.dataset.pkgf){const ctx=t.dataset.pkgf;PK[ctx].gf=t.value;const box=t.closest('.pk');const tmp=document.createElement('div');tmp.innerHTML=pickerHTML(ctx);box.querySelector('.vrows').replaceWith(tmp.querySelector('.vrows'))}});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,vals=[...f.querySelectorAll('input,textarea')].map(i=>i.getAttribute('aria-label')+': '+i.value).join('\n');
+ const m=f.querySelector('.fmsg');m.hidden=false;m.innerHTML=`<a class="btn b-wa" target="_blank" rel="noopener" href="${waLink('STT website — '+f.dataset.form+'\n'+vals)}">Send these details on WhatsApp</a> or call ${C.phone}.`});
+
+/* ---------- search box ---------- */
+const q=$('#q'),sg=$('#sugg');
+q.addEventListener('input',()=>{const Q=qParse(q.value);if(!Q||Q.j.length<2){sg.hidden=true;return}
+ const gs=G.filter(g=>qIn(Q,g.k)).slice(0,3);
+ const vs=[];for(const g of G){if(gs.includes(g))continue;for(const x of g.v){if(vHit(Q,x)){vs.push(x);if(vs.length>=6)break}}if(vs.length>=6)break}
+ sg.innerHTML=(gs.map(g=>`<a href="${plink(g)}"><span class="thumb ph sgi">${pic(g)}</span><span class="sgt">${esc(g.name)}<small>${countTxt(g)}</small></span><b>${from(g)}</b></a>`).join('')+vs.map(x=>`<a href="${plink(x.g,x)}"><span class="thumb ph sgi">${pic(x.g)}</span><span class="sgt">${esc(x.t)}<small>${esc(x.g.name)}</small></span><b>${pt(x)}</b></a>`).join('')+(gs.length||vs.length?'':'<p class="meta" style="padding:12px 14px;margin:0">No exact match. Press Enter to search all, or WhatsApp us the part code.</p>'))+
+  `<a href="#shop" data-q="${esc(q.value.trim())}" data-cat="" class="sgall">See all results for “${esc(q.value.trim())}”</a>`;sg.hidden=false});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){F={...F,q:q.value.trim(),cat:'',sub:'',page:1};sg.hidden=true;q.blur();location.hash==='#shop'?shop():location.hash='shop'}});
+document.addEventListener('click',e=>{if(!e.target.closest('.search'))sg.hidden=true});
+
+/* ---------- start ---------- */
+if(!store.get('ck',0))$('#cookie').hidden=false;
+app.innerHTML='<div class="loading">Loading the STT catalogue…</div>';
+fetch('catalog.json').then(r=>r.json()).then(rows=>{G=rows.map(mkG);buildMega();cart=Object.fromEntries(Object.entries(cart).filter(([id])=>V[id]));wish=wish.filter(id=>G.some(g=>g.id===id));window.addEventListener('hashchange',route);counts();route()}).catch(err=>{console.error(err);app.innerHTML='<div class="wrap loading">The catalogue could not load. Please refresh, or WhatsApp us at '+C.phone+'.</div>'});
+}
+</script>
+</body>
+</html>

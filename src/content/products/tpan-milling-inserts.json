@@ -1,0 +1,20 @@
+{
+  "name": "TPAN Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/tpan-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1069,
+  "variants": [
+    {
+      "size": "1603",
+      "option": "PPN THM",
+      "price": 280,
+      "title": "TPAN 1603 PPN THM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2882
+    }
+  ]
+}

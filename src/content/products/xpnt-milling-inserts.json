@@ -1,0 +1,20 @@
+{
+  "name": "XPNT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/xpnt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1081,
+  "variants": [
+    {
+      "size": "160412",
+      "option": "MR2500P",
+      "price": null,
+      "title": "XPNT 160412 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5876
+    }
+  ]
+}

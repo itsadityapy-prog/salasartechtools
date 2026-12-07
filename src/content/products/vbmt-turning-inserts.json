@@ -1,0 +1,236 @@
+{
+  "name": "VBMT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/vbmt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1028,
+  "variants": [
+    {
+      "size": "110304",
+      "option": "AP4015",
+      "price": 155,
+      "title": "VBMT 110304 AP4015",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9723
+    },
+    {
+      "size": "110304",
+      "option": "HAF TM8120 HongJiang",
+      "price": 182,
+      "title": "VBMT 110304 HAF TM8120 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9450
+    },
+    {
+      "size": "110304",
+      "option": "HAH TM8120 HongJiang",
+      "price": 182,
+      "title": "VBMT 110304 HAH TM8120 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8044
+    },
+    {
+      "size": "110304",
+      "option": "RC6225B",
+      "price": 135,
+      "title": "VBMT 110304 RC6225B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9071
+    },
+    {
+      "size": "110304",
+      "option": "RC6315B",
+      "price": 135,
+      "title": "VBMT 110304 RC6315B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9070
+    },
+    {
+      "size": "110304",
+      "option": "RC8215B",
+      "price": 135,
+      "title": "VBMT 110304 RC8215B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9069
+    },
+    {
+      "size": "110304",
+      "option": "RP9125C",
+      "price": 135,
+      "title": "VBMT 110304 RP9125C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9072
+    },
+    {
+      "size": "110308",
+      "option": "AP4015",
+      "price": 155,
+      "title": "VBMT 110308 AP4015",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9724
+    },
+    {
+      "size": "110308",
+      "option": "HAF TM8120 HongJiang",
+      "price": 182,
+      "title": "VBMT 110308 HAF TM8120 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8046
+    },
+    {
+      "size": "110308",
+      "option": "HAH TK9115 HongJiang",
+      "price": 182,
+      "title": "VBMT 110308 HAH TK9115 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9449
+    },
+    {
+      "size": "110308",
+      "option": "HAH TM8120 HongJiang",
+      "price": 182,
+      "title": "VBMT 110308 HAH TM8120 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8045
+    },
+    {
+      "size": "160404",
+      "option": "1HQ MC2010 (Cermet) METCERA",
+      "price": 224,
+      "title": "VBMT 160404 1HQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6756
+    },
+    {
+      "size": "160404",
+      "option": "5FG MC2010 (Cermet) METCERA",
+      "price": 224,
+      "title": "VBMT 160404 5FG MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6739
+    },
+    {
+      "size": "160404",
+      "option": "HAF TM8120 HongJiang",
+      "price": 322,
+      "title": "VBMT 160404 HAF TM8120 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8047
+    },
+    {
+      "size": "160404",
+      "option": "HAH TK9115 HongJiang",
+      "price": 322,
+      "title": "VBMT 160404 HAH TK9115 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8230
+    },
+    {
+      "size": "160404",
+      "option": "MV LF6018",
+      "price": 199,
+      "title": "VBMT 160404 MV LF6018",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2618
+    },
+    {
+      "size": "160404",
+      "option": "MV LF6118 DESKAR",
+      "price": 304,
+      "title": "VBMT 160404 MV LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1760
+    },
+    {
+      "size": "160404",
+      "option": "MV LF9218 DESKAR",
+      "price": 322,
+      "title": "VBMT 160404 MV LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6055
+    },
+    {
+      "size": "160404",
+      "option": "MV STT70C",
+      "price": 364,
+      "title": "VBMT 160404 MV STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7886
+    },
+    {
+      "size": "160408",
+      "option": "1HQ MC2010 (Cermet) METCERA",
+      "price": null,
+      "title": "VBMT 160408 1HQ MC2010 (Cermet) METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8273
+    },
+    {
+      "size": "160408",
+      "option": "HAH TM8120 HongJiang",
+      "price": 322,
+      "title": "VBMT 160408 HAH TM8120 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8048
+    },
+    {
+      "size": "160408",
+      "option": "MV LF6018",
+      "price": 199,
+      "title": "VBMT 160408 MV LF6018",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2617
+    },
+    {
+      "size": "160408",
+      "option": "MV LF6118 DESKAR",
+      "price": 304,
+      "title": "VBMT 160408 MV LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1761
+    },
+    {
+      "size": "160408",
+      "option": "MV LF9218 DESKAR",
+      "price": 322,
+      "title": "VBMT 160408 MV LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6054
+    },
+    {
+      "size": "160408",
+      "option": "MV STT60D",
+      "price": null,
+      "title": "VBMT 160408 MV STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6584
+    }
+  ]
+}

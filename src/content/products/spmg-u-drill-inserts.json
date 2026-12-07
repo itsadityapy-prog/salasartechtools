@@ -1,0 +1,650 @@
+{
+  "name": "SPMG U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/spmg-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1016,
+  "variants": [
+    {
+      "size": "040204",
+      "option": "PC LF6018 DESKAR (Black)",
+      "price": 106,
+      "title": "SPMG 040204 PC LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8710
+    },
+    {
+      "size": "050204",
+      "option": "5DG PV8510 METCERA",
+      "price": null,
+      "title": "SPMG 050204 5DG PV8510 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6643
+    },
+    {
+      "size": "050204",
+      "option": "DG CP2630TN CRM",
+      "price": 98,
+      "title": "SPMG 050204 DG CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7262
+    },
+    {
+      "size": "050204",
+      "option": "DG HS5130 HADSTO",
+      "price": 176,
+      "title": "SPMG 050204 DG HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5974
+    },
+    {
+      "size": "050204",
+      "option": "DG HS5131 HADSTO",
+      "price": 176,
+      "title": "SPMG 050204 DG HS5131 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1529
+    },
+    {
+      "size": "050204",
+      "option": "PG LF6018J DESKAR",
+      "price": 78,
+      "title": "SPMG 050204 PG LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7932
+    },
+    {
+      "size": "050204",
+      "option": "PG LF6118 DESKAR",
+      "price": 78,
+      "title": "SPMG 050204 PG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1767
+    },
+    {
+      "size": "050204",
+      "option": "TG LF6018 DESKAR",
+      "price": 78,
+      "title": "SPMG 050204 TG LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2257
+    },
+    {
+      "size": "050204",
+      "option": "TG LF6118 DESKAR",
+      "price": 78,
+      "title": "SPMG 050204 TG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7778
+    },
+    {
+      "size": "050204",
+      "option": "TG STT10B",
+      "price": 104,
+      "title": "SPMG 050204 TG STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2459
+    },
+    {
+      "size": "050204",
+      "option": "TG STT70C",
+      "price": 104,
+      "title": "SPMG 050204 TG STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7280
+    },
+    {
+      "size": "050204",
+      "option": "ZV BPG20B CDBP",
+      "price": 87,
+      "title": "SPMG 050204 ZV BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1592
+    },
+    {
+      "size": "060204",
+      "option": "5DG PV8510 METCERA",
+      "price": 75,
+      "title": "SPMG 060204 5DG PV8510 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6642
+    },
+    {
+      "size": "060204",
+      "option": "DG CP2630TN CRM",
+      "price": 98,
+      "title": "SPMG 060204 DG CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7263
+    },
+    {
+      "size": "060204",
+      "option": "DG HS5130 HADSTO",
+      "price": 186,
+      "title": "SPMG 060204 DG HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1525
+    },
+    {
+      "size": "060204",
+      "option": "DG HS5131 HADSTO",
+      "price": 186,
+      "title": "SPMG 060204 DG HS5131 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1530
+    },
+    {
+      "size": "060204",
+      "option": "PG LF6018J DESKAR",
+      "price": 78,
+      "title": "SPMG 060204 PG LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7933
+    },
+    {
+      "size": "060204",
+      "option": "PG LF6018S DESKAR",
+      "price": 78,
+      "title": "SPMG 060204 PG LF6018S DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6120
+    },
+    {
+      "size": "060204",
+      "option": "PG LF6118 DESKAR",
+      "price": 78,
+      "title": "SPMG 060204 PG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1768
+    },
+    {
+      "size": "060204",
+      "option": "PG STT10C",
+      "price": null,
+      "title": "SPMG 060204 PG STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7085
+    },
+    {
+      "size": "060204",
+      "option": "TG LF6018 DESKAR",
+      "price": 87,
+      "title": "SPMG 060204 TG LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2258
+    },
+    {
+      "size": "060204",
+      "option": "TG LF6118 DESKAR",
+      "price": 78,
+      "title": "SPMG 060204 TG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6022
+    },
+    {
+      "size": "060204",
+      "option": "TG STT10B",
+      "price": null,
+      "title": "SPMG 060204 TG STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2460
+    },
+    {
+      "size": "060204",
+      "option": "TG STT10C",
+      "price": null,
+      "title": "SPMG 060204 TG STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7281
+    },
+    {
+      "size": "060204",
+      "option": "TG STT90H",
+      "price": 78,
+      "title": "SPMG 060204 TG STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8405
+    },
+    {
+      "size": "060204",
+      "option": "ZV BPG20B CDBP",
+      "price": 87,
+      "title": "SPMG 060204 ZV BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1593
+    },
+    {
+      "size": "060204",
+      "option": "ZV STT20B",
+      "price": 84,
+      "title": "SPMG 060204 ZV STT20B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7092
+    },
+    {
+      "size": "07T308",
+      "option": "5DG PV8510 METCERA",
+      "price": null,
+      "title": "SPMG 07T308 5DG PV8510 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6644
+    },
+    {
+      "size": "07T308",
+      "option": "AS20",
+      "price": null,
+      "title": "SPMG 07T308 AS20",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2455
+    },
+    {
+      "size": "07T308",
+      "option": "DG CP2630TN CRM",
+      "price": 112,
+      "title": "SPMG 07T308 DG CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7264
+    },
+    {
+      "size": "07T308",
+      "option": "DG HR52522B HADSTO",
+      "price": 206,
+      "title": "SPMG 07T308 DG HR52522B HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8203
+    },
+    {
+      "size": "07T308",
+      "option": "DG HS5130 HADSTO",
+      "price": 206,
+      "title": "SPMG 07T308 DG HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1526
+    },
+    {
+      "size": "07T308",
+      "option": "DG HS5131 HADSTO",
+      "price": 206,
+      "title": "SPMG 07T308 DG HS5131 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1531
+    },
+    {
+      "size": "07T308",
+      "option": "PG LF6018J DESKAR",
+      "price": 106,
+      "title": "SPMG 07T308 PG LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7934
+    },
+    {
+      "size": "07T308",
+      "option": "PG LF6118 DESKAR",
+      "price": 114,
+      "title": "SPMG 07T308 PG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1769
+    },
+    {
+      "size": "07T308",
+      "option": "TG LF6018 DESKAR",
+      "price": 106,
+      "title": "SPMG 07T308 TG LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2259
+    },
+    {
+      "size": "07T308",
+      "option": "TG LF6118 DESKAR",
+      "price": 106,
+      "title": "SPMG 07T308 TG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7057
+    },
+    {
+      "size": "07T308",
+      "option": "TG STT10B",
+      "price": 130,
+      "title": "SPMG 07T308 TG STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2461
+    },
+    {
+      "size": "07T308",
+      "option": "TG STT10C",
+      "price": null,
+      "title": "SPMG 07T308 TG STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7282
+    },
+    {
+      "size": "07T308",
+      "option": "TG STT90H",
+      "price": 104,
+      "title": "SPMG 07T308 TG STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8406
+    },
+    {
+      "size": "07T308",
+      "option": "ZV BPG15B CDBP",
+      "price": 130,
+      "title": "SPMG 07T308 ZV BPG15B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2454
+    },
+    {
+      "size": "07T308",
+      "option": "ZV BPG20B CDBP",
+      "price": 130,
+      "title": "SPMG 07T308 ZV BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1594
+    },
+    {
+      "size": "090408",
+      "option": "5DG PV8510 METCERA",
+      "price": null,
+      "title": "SPMG 090408 5DG PV8510 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6645
+    },
+    {
+      "size": "090408",
+      "option": "DG CP2630TN CRM",
+      "price": 126,
+      "title": "SPMG 090408 DG CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7265
+    },
+    {
+      "size": "090408",
+      "option": "DG HR52522B HADSTO",
+      "price": 235,
+      "title": "SPMG 090408 DG HR52522B HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8204
+    },
+    {
+      "size": "090408",
+      "option": "DG HS5130 HADSTO",
+      "price": 235,
+      "title": "SPMG 090408 DG HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1527
+    },
+    {
+      "size": "090408",
+      "option": "DG HS5131 HADSTO",
+      "price": 235,
+      "title": "SPMG 090408 DG HS5131 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1532
+    },
+    {
+      "size": "090408",
+      "option": "DG HS5231 HADSTO",
+      "price": 235,
+      "title": "SPMG 090408 DG HS5231 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8205
+    },
+    {
+      "size": "090408",
+      "option": "PG LF6018J DESKAR",
+      "price": 144,
+      "title": "SPMG 090408 PG LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7935
+    },
+    {
+      "size": "090408",
+      "option": "PG LF6118 DESKAR",
+      "price": 138,
+      "title": "SPMG 090408 PG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1770
+    },
+    {
+      "size": "090408",
+      "option": "TG LF6018 DESKAR",
+      "price": 144,
+      "title": "SPMG 090408 TG LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2260
+    },
+    {
+      "size": "090408",
+      "option": "TG LF6018S DESKAR",
+      "price": 144,
+      "title": "SPMG 090408 TG LF6018S DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6385
+    },
+    {
+      "size": "090408",
+      "option": "TG STT10B",
+      "price": 146,
+      "title": "SPMG 090408 TG STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2462
+    },
+    {
+      "size": "090408",
+      "option": "TG STT10C",
+      "price": null,
+      "title": "SPMG 090408 TG STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7283
+    },
+    {
+      "size": "090408",
+      "option": "TG STT90H",
+      "price": 140,
+      "title": "SPMG 090408 TG STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8407
+    },
+    {
+      "size": "090408",
+      "option": "ZV BPG15B CDBP",
+      "price": 161,
+      "title": "SPMG 090408 ZV BPG15B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6380
+    },
+    {
+      "size": "090408",
+      "option": "ZV BPG20B CDBP",
+      "price": 161,
+      "title": "SPMG 090408 ZV BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1595
+    },
+    {
+      "size": "110408",
+      "option": "DG CP2630TN CRM",
+      "price": 154,
+      "title": "SPMG 110408 DG CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7266
+    },
+    {
+      "size": "110408",
+      "option": "DG HR52522B HADSTO",
+      "price": 294,
+      "title": "SPMG 110408 DG HR52522B HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8206
+    },
+    {
+      "size": "110408",
+      "option": "DG HS5130 HADSTO",
+      "price": 294,
+      "title": "SPMG 110408 DG HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1528
+    },
+    {
+      "size": "110408",
+      "option": "DG HS5131 HADSTO",
+      "price": 294,
+      "title": "SPMG 110408 DG HS5131 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1533
+    },
+    {
+      "size": "110408",
+      "option": "PG LF6018J DESKAR",
+      "price": 203,
+      "title": "SPMG 110408 PG LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7936
+    },
+    {
+      "size": "110408",
+      "option": "PG LF6118 DESKAR",
+      "price": 203,
+      "title": "SPMG 110408 PG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1771
+    },
+    {
+      "size": "110408",
+      "option": "TG LF6018 DESKAR",
+      "price": 203,
+      "title": "SPMG 110408 TG LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2261
+    },
+    {
+      "size": "110408",
+      "option": "TG STT90H",
+      "price": 196,
+      "title": "SPMG 110408 TG STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8408
+    },
+    {
+      "size": "110408",
+      "option": "ZV BPG20B CDBP",
+      "price": 245,
+      "title": "SPMG 110408 ZV BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1596
+    },
+    {
+      "size": "140512",
+      "option": "DG HS5130 HADSTO",
+      "price": 441,
+      "title": "SPMG 140512 DG HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7769
+    },
+    {
+      "size": "140512",
+      "option": "DG HS5131 HADSTO",
+      "price": 441,
+      "title": "SPMG 140512 DG HS5131 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6048
+    },
+    {
+      "size": "140512",
+      "option": "PG LF6118 DESKAR",
+      "price": 319,
+      "title": "SPMG 140512 PG LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1772
+    },
+    {
+      "size": "140512",
+      "option": "TG LF6018 DESKAR",
+      "price": 319,
+      "title": "SPMG 140512 TG LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2464
+    },
+    {
+      "size": "140512",
+      "option": "ZV BPG20B CDBP",
+      "price": 343,
+      "title": "SPMG 140512 ZV BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1597
+    }
+  ]
+}

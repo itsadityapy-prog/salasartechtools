@@ -1,0 +1,74 @@
+{
+  "name": "SNMX 1206 Face Milling Cutter - 45 Degree",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/snmx-1206-face-milling-cutter-45-degree/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1138,
+  "variants": [
+    {
+      "size": "D50-22-4T",
+      "option": "",
+      "price": 3850,
+      "title": "SNMX 1206 Face Mill Cutter D50-22-4T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9753
+    },
+    {
+      "size": "D63-22-5T",
+      "option": "",
+      "price": 4840,
+      "title": "SNMX 1206 Face Mill Cutter D63-22-5T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9684
+    },
+    {
+      "size": "D80-27-6T",
+      "option": "",
+      "price": 6160,
+      "title": "SNMX 1206 Face Mill Cutter D80-27-6T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9685
+    },
+    {
+      "size": "D100-32-6T",
+      "option": "",
+      "price": 7700,
+      "title": "SNMX 1206 Face Mill Cutter D100-32-6T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9686
+    },
+    {
+      "size": "D125-40-8T",
+      "option": "",
+      "price": 11000,
+      "title": "SNMX 1206 Face Mill Cutter D125-40-8T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9687
+    },
+    {
+      "size": "D160-40-10T",
+      "option": "",
+      "price": 14080,
+      "title": "SNMX 1206 Face Mill Cutter D160-40-10T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9688
+    },
+    {
+      "size": "D200-60-12T",
+      "option": "",
+      "price": 19800,
+      "title": "SNMX 1206 Face Mill Cutter D200-60-12T - 45 Degree",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9689
+    }
+  ]
+}

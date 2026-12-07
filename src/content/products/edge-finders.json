@@ -1,0 +1,38 @@
+{
+  "name": "Edge Finders",
+  "category": "Spares & Accessories",
+  "type": "Edge Finders",
+  "photo": "/img/products/edge-finders/photo.jpg",
+  "description": "Boring heads, boring bars and setting accessories for precise bores.",
+  "alsoListedIn": [],
+  "productId": 1156,
+  "variants": [
+    {
+      "size": "PHOTOELECTRIC ALARMS SOUND",
+      "option": "",
+      "price": 1099,
+      "title": "EDGE FINDER PHOTOELECTRIC ALARMS SOUND",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6659
+    },
+    {
+      "size": "PP A+",
+      "option": "",
+      "price": 199,
+      "title": "EDGE FINDER MECHANICAL PP A+",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 3738
+    },
+    {
+      "size": "PS",
+      "option": "",
+      "price": null,
+      "title": "EDGE FINDER MECHANICAL PS",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 3737
+    }
+  ]
+}

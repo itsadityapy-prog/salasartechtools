@@ -1,0 +1,38 @@
+{
+  "name": "Insert Clamps",
+  "category": "Spares & Accessories",
+  "type": "Shims, Pins & Clamps",
+  "photo": "/img/products/insert-clamps/photo.jpg",
+  "description": "Spare parts to keep your tool holders running: torx screws, keys, shims and clamps.",
+  "alsoListedIn": [],
+  "productId": 1155,
+  "variants": [
+    {
+      "size": "22204",
+      "option": "",
+      "price": 46,
+      "title": "CLAMP E TNMG 22204",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8343
+    },
+    {
+      "size": "B 22201",
+      "option": "",
+      "price": 40,
+      "title": "CLAMP B TNMG 22201",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8342
+    },
+    {
+      "size": "CNMG 22211",
+      "option": "",
+      "price": 46,
+      "title": "CLAMP E CNMG 22211",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8344
+    }
+  ]
+}

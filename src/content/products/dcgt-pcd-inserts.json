@@ -1,0 +1,56 @@
+{
+  "name": "DCGT PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/dcgt-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1050,
+  "variants": [
+    {
+      "size": "070204",
+      "option": "",
+      "price": null,
+      "title": "PCD DCGT 070204",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5953
+    },
+    {
+      "size": "070208",
+      "option": "",
+      "price": 392,
+      "title": "PCD DCGT 070208",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2118
+    },
+    {
+      "size": "11T302",
+      "option": "",
+      "price": 392,
+      "title": "PCD DCGT 11T302",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6582
+    },
+    {
+      "size": "11T304",
+      "option": "",
+      "price": 392,
+      "title": "PCD DCGT 11T304",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2119
+    },
+    {
+      "size": "11T308",
+      "option": "",
+      "price": 392,
+      "title": "PCD DCGT 11T308",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2120
+    }
+  ]
+}

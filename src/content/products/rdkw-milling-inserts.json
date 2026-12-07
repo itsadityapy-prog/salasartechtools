@@ -1,0 +1,74 @@
+{
+  "name": "RDKW Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rdkw-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1057,
+  "variants": [
+    {
+      "size": "1204",
+      "option": "GW8120 GWCT",
+      "price": 175,
+      "title": "RDKW 1204 GW8120 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7948
+    },
+    {
+      "size": "1204",
+      "option": "MO STT10B",
+      "price": 208,
+      "title": "RDKW 1204 MO STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7899
+    },
+    {
+      "size": "1204",
+      "option": "MO YBG205 ZCC.CT",
+      "price": null,
+      "title": "RDKW 1204 MO YBG205 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6713
+    },
+    {
+      "size": "1204",
+      "option": "STT10G",
+      "price": null,
+      "title": "RDKW 1204 STT10G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7196
+    },
+    {
+      "size": "1204",
+      "option": "STT9320",
+      "price": 145,
+      "title": "RDKW 1204 STT9320",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2169
+    },
+    {
+      "size": "1605",
+      "option": "MO YBG202 ZCC.CT",
+      "price": null,
+      "title": "RDKW 1605 MO YBG202 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6687
+    },
+    {
+      "size": "1605",
+      "option": "MO YBG205 ZCC.CT",
+      "price": 406,
+      "title": "RDKW 1605 MO YBG205 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8347
+    }
+  ]
+}

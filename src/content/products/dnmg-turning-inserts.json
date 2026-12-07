@@ -1,0 +1,236 @@
+{
+  "name": "DNMG Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/dnmg-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1068,
+  "variants": [
+    {
+      "size": "110408",
+      "option": "GM GP1225 GESAC",
+      "price": 252,
+      "title": "DNMG 110408 GM GP1225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9639
+    },
+    {
+      "size": "150408",
+      "option": "BM STT70G",
+      "price": 442,
+      "title": "DNMG 150408 BM STT70G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4370
+    },
+    {
+      "size": "150408",
+      "option": "PM STT10B",
+      "price": null,
+      "title": "DNMG 150408 PM STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8353
+    },
+    {
+      "size": "150604",
+      "option": "HPM YP9220 HongJiang",
+      "price": 469,
+      "title": "DNMG 150604 HPM YP9220 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7808
+    },
+    {
+      "size": "150604",
+      "option": "PM LF9218 DESKAR",
+      "price": 455,
+      "title": "DNMG 150604 PM LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9638
+    },
+    {
+      "size": "150608",
+      "option": "BM HS7125 HADSTO",
+      "price": 529,
+      "title": "DNMG 150608 BM HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7227
+    },
+    {
+      "size": "150608",
+      "option": "BM STT70G",
+      "price": 427,
+      "title": "DNMG 150608 BM STT70G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8179
+    },
+    {
+      "size": "150608",
+      "option": "CQ LF9218 DESKAR",
+      "price": 455,
+      "title": "DNMG 150608 CQ LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9102
+    },
+    {
+      "size": "150608",
+      "option": "EN TMR C5117",
+      "price": null,
+      "title": "DNMG 150608 EN TMR C5117",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6062
+    },
+    {
+      "size": "150608",
+      "option": "GT HS8225 HADSTO",
+      "price": 529,
+      "title": "DNMG 150608 GT HS8225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5784
+    },
+    {
+      "size": "150608",
+      "option": "HPM TP9110 HongJiang",
+      "price": 469,
+      "title": "DNMG 150608 HPM TP9110 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9455
+    },
+    {
+      "size": "150608",
+      "option": "HS STT70C",
+      "price": 330,
+      "title": "DNMG 150608 HS STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7485
+    },
+    {
+      "size": "150608",
+      "option": "JC3 JGP25SP ZZJG",
+      "price": 400,
+      "title": "DNMG 150608 JC3 JGP25SP ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8372
+    },
+    {
+      "size": "150608",
+      "option": "PM LF3018 DESKAR",
+      "price": 455,
+      "title": "DNMG 150608 PM LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6695
+    },
+    {
+      "size": "150608",
+      "option": "PM LF9018 DESKAR",
+      "price": 455,
+      "title": "DNMG 150608 PM LF9018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8650
+    },
+    {
+      "size": "150608",
+      "option": "PM LF9218 DESKAR",
+      "price": 455,
+      "title": "DNMG 150608 PM LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2690
+    },
+    {
+      "size": "150608",
+      "option": "PM YBC252",
+      "price": 350,
+      "title": "DNMG 150608 PM YBC252",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8355
+    },
+    {
+      "size": "150608",
+      "option": "TM BPS251 CDBP",
+      "price": 476,
+      "title": "DNMG 150608 TM BPS251 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6046
+    },
+    {
+      "size": "150608",
+      "option": "TN4000 WIDIA",
+      "price": null,
+      "title": "DNMG 150608 TN4000 WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6044
+    },
+    {
+      "size": "150608",
+      "option": "TSF T9125 Tungaloy",
+      "price": null,
+      "title": "DNMG 150608 TSF T9125 Tungaloy",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8213
+    },
+    {
+      "size": "150612",
+      "option": "GT HS8225 HADSTO",
+      "price": 529,
+      "title": "DNMG 150612 GT HS8225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7767
+    },
+    {
+      "size": "150612",
+      "option": "KN5 JGK10R ZZJG",
+      "price": 400,
+      "title": "DNMG 150612 KN5 JGK10R ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8375
+    },
+    {
+      "size": "150612",
+      "option": "PM LF9218 DESKAR",
+      "price": 455,
+      "title": "DNMG 150612 PM LF9218 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7490
+    },
+    {
+      "size": "150612",
+      "option": "PM TC9015 Metaldur",
+      "price": 400,
+      "title": "DNMG 150612 PM TC9015 Metaldur",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9742
+    },
+    {
+      "size": "150612",
+      "option": "PM TC9025 Metaldur",
+      "price": 400,
+      "title": "DNMG 150612 PM TC9025 Metaldur",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9651
+    }
+  ]
+}

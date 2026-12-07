@@ -1,0 +1,20 @@
+{
+  "name": "TNGA Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/tnga-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1095,
+  "variants": [
+    {
+      "size": "160404",
+      "option": "A66N KYOCERA",
+      "price": 358,
+      "title": "TNGA 160404 A66N KYOCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6050
+    }
+  ]
+}

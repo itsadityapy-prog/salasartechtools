@@ -1,0 +1,218 @@
+{
+  "name": "Aluminium Endmill (Uncoated / Golden)",
+  "category": "Milling",
+  "type": "Endmills",
+  "photo": "/img/products/aluminium-endmill-uncoated-golden/photo.jpg",
+  "description": "Solid carbide endmills for slotting, side milling and profiling on CNC machining centres.",
+  "alsoListedIn": [],
+  "productId": 1003,
+  "variants": [
+    {
+      "size": "D1×50L",
+      "option": "3 Flute uncoated",
+      "price": 297,
+      "title": "Aluminium Endmill D1*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "1*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 203
+    },
+    {
+      "size": "D1.5×50L",
+      "option": "3 Flute uncoated",
+      "price": 297,
+      "title": "Aluminium Endmill D1.5*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "1.5*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 204
+    },
+    {
+      "size": "D2×50L",
+      "option": "3 Flute uncoated",
+      "price": 297,
+      "title": "Aluminium Endmill D2*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "2*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 205
+    },
+    {
+      "size": "D2.5×50L",
+      "option": "3 Flute uncoated",
+      "price": 297,
+      "title": "Aluminium Endmill D2.5*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "2.5*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 206
+    },
+    {
+      "size": "D3×50L",
+      "option": "3 Flute uncoated",
+      "price": 297,
+      "title": "Aluminium Endmill D3*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "3*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 207
+    },
+    {
+      "size": "D3×75L",
+      "option": "3 Flute uncoated",
+      "price": null,
+      "title": "Aluminium Endmill D3*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "3*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 208
+    },
+    {
+      "size": "D4×50L",
+      "option": "3 Flute uncoated",
+      "price": 297,
+      "title": "Aluminium Endmill D4*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "4*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 209
+    },
+    {
+      "size": "D4×50L",
+      "option": "4 Flute uncoated (R0.2 corner)",
+      "price": 306,
+      "title": "Aluminium Endmill D4*50L 4 Flute uncoated (R0.2 corner)",
+      "isNew": false,
+      "oldTitles": "4*50 4FLUTE FLAT UNCOATED (D4*R0.2*12*d4*50L*4F)",
+      "variantId": 5759
+    },
+    {
+      "size": "D4×75L",
+      "option": "3 Flute uncoated",
+      "price": 467,
+      "title": "Aluminium Endmill D4*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "4*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 210
+    },
+    {
+      "size": "D5×50L",
+      "option": "3 Flute uncoated",
+      "price": 555,
+      "title": "Aluminium Endmill D5*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "5*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 211
+    },
+    {
+      "size": "D5×75L",
+      "option": "3 Flute uncoated",
+      "price": null,
+      "title": "Aluminium Endmill D5*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "5*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 212
+    },
+    {
+      "size": "D6×50L",
+      "option": "3 Flute uncoated",
+      "price": 605,
+      "title": "Aluminium Endmill D6*50L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "6*50 3FLUTE UNCOATED ENDMILL",
+      "variantId": 213
+    },
+    {
+      "size": "D6×75L",
+      "option": "3 Flute uncoated",
+      "price": 945,
+      "title": "Aluminium Endmill D6*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "6*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 214
+    },
+    {
+      "size": "D6×100L",
+      "option": "3 Flute uncoated",
+      "price": 1260,
+      "title": "Aluminium Endmill D6*100L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "6*100 3FLUTE UNCOATED ENDMILL",
+      "variantId": 7482
+    },
+    {
+      "size": "D8×60L",
+      "option": "3 Flute golden coated",
+      "price": 999,
+      "title": "Aluminium Endmill D8*60L 3 Flute golden coated",
+      "isNew": false,
+      "oldTitles": "Carbide Endmill 8*60 3Flute Endmill Golden Coating",
+      "variantId": 3787
+    },
+    {
+      "size": "D8×60L",
+      "option": "3 Flute uncoated",
+      "price": 1213,
+      "title": "Aluminium Endmill D8*60L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "8*60 3FLUTE UNCOATED ENDMILL",
+      "variantId": 215
+    },
+    {
+      "size": "D8×75L",
+      "option": "3 Flute uncoated",
+      "price": 1575,
+      "title": "Aluminium Endmill D8*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "8*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 216
+    },
+    {
+      "size": "D8×100L",
+      "option": "3 Flute uncoated",
+      "price": 2142,
+      "title": "Aluminium Endmill D8*100L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "8*100 3FLUTE UNCOATED ENDMILL",
+      "variantId": 9324
+    },
+    {
+      "size": "D10×75L",
+      "option": "3 Flute uncoated",
+      "price": 2344,
+      "title": "Aluminium Endmill D10*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "10*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 217
+    },
+    {
+      "size": "D10×100L",
+      "option": "3 Flute uncoated",
+      "price": 3276,
+      "title": "Aluminium Endmill D10*100L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "10*100 3FLUTE UNCOATED ENDMILL",
+      "variantId": 218
+    },
+    {
+      "size": "D12×75L",
+      "option": "3 Flute uncoated",
+      "price": 3323,
+      "title": "Aluminium Endmill D12*75L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "12*75 3FLUTE UNCOATED ENDMILL",
+      "variantId": 219
+    },
+    {
+      "size": "D12×100L",
+      "option": "3 Flute uncoated",
+      "price": 4536,
+      "title": "Aluminium Endmill D12*100L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "12*100 3FLUTE UNCOATED ENDMILL",
+      "variantId": 220
+    },
+    {
+      "size": "D16×100L",
+      "option": "3 Flute uncoated",
+      "price": 7979,
+      "title": "Aluminium Endmill D16*100L 3 Flute uncoated",
+      "isNew": false,
+      "oldTitles": "16*100 3FLUTE UNCOATED ENDMILL",
+      "variantId": 9323
+    }
+  ]
+}

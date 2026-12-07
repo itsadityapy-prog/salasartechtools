@@ -1,0 +1,128 @@
+{
+  "name": "WNMA Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/wnma-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1031,
+  "variants": [
+    {
+      "size": "080404",
+      "option": "LF3018 DESKAR",
+      "price": 271,
+      "title": "WNMA 080404 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2396
+    },
+    {
+      "size": "080408",
+      "option": "BPC102 CDBP",
+      "price": 287,
+      "title": "WNMA 080408 BPC102 CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8386
+    },
+    {
+      "size": "080408",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "WNMA 080408 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7758
+    },
+    {
+      "size": "080408",
+      "option": "LF3018 DESKAR",
+      "price": 271,
+      "title": "WNMA 080408 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1777
+    },
+    {
+      "size": "080412",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "WNMA 080412 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7759
+    },
+    {
+      "size": "080412",
+      "option": "IC4028 ISCAR",
+      "price": 286,
+      "title": "WNMA 080412 IC4028 ISCAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7799
+    },
+    {
+      "size": "080412",
+      "option": "IC5005 ISCAR",
+      "price": 286,
+      "title": "WNMA 080412 IC5005 ISCAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7801
+    },
+    {
+      "size": "080412",
+      "option": "IC5010 ISCAR",
+      "price": 286,
+      "title": "WNMA 080412 IC5010 ISCAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7797
+    },
+    {
+      "size": "080412",
+      "option": "IC9007",
+      "price": 286,
+      "title": "WNMA 080412 IC9007",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7806
+    },
+    {
+      "size": "080412",
+      "option": "LF3018 DESKAR",
+      "price": 271,
+      "title": "WNMA 080412 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1778
+    },
+    {
+      "size": "080412",
+      "option": "OC5152H",
+      "price": 224,
+      "title": "WNMA 080412 OC5152H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9444
+    },
+    {
+      "size": "080412",
+      "option": "STT80B",
+      "price": null,
+      "title": "WNMA 080412 STT80B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7082
+    },
+    {
+      "size": "080412",
+      "option": "STT80GR",
+      "price": 252,
+      "title": "WNMA 080412 STT80GR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2397
+    }
+  ]
+}

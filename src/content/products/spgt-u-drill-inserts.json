@@ -1,0 +1,65 @@
+{
+  "name": "SPGT U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/spgt-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1098,
+  "variants": [
+    {
+      "size": "050204",
+      "option": "STT01",
+      "price": 140,
+      "title": "SPGT 050204 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6720
+    },
+    {
+      "size": "060204",
+      "option": "STT01",
+      "price": 133,
+      "title": "SPGT 060204 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6721
+    },
+    {
+      "size": "07T308",
+      "option": "STT01",
+      "price": 175,
+      "title": "SPGT 07T308 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6722
+    },
+    {
+      "size": "090408",
+      "option": "STT01",
+      "price": 197,
+      "title": "SPGT 090408 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6727
+    },
+    {
+      "size": "110408",
+      "option": "STT01",
+      "price": 242,
+      "title": "SPGT 110408 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6729
+    },
+    {
+      "size": "140512",
+      "option": "STT01",
+      "price": 325,
+      "title": "SPGT 140512 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6730
+    }
+  ]
+}

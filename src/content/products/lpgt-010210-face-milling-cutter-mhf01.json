@@ -1,0 +1,29 @@
+{
+  "name": "LPGT 010210 Face Milling Cutter MHF01",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/lpgt-010210-face-milling-cutter-mhf01/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1137,
+  "variants": [
+    {
+      "size": "10×C10×2T×100",
+      "option": "",
+      "price": 1125,
+      "title": "LPGT 010210 Face Milling Cutter MHF01 10*C10*2T*100",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9652
+    },
+    {
+      "size": "12×C12×3T×125",
+      "option": "",
+      "price": 1125,
+      "title": "LPGT 010210 Face Milling Cutter MHF01 12*C12*3T*125",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9653
+    }
+  ]
+}

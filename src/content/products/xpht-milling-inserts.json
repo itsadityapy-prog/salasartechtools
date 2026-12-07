@@ -1,0 +1,29 @@
+{
+  "name": "XPHT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/xpht-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1106,
+  "variants": [
+    {
+      "size": "160408",
+      "option": "WU20PM WIDIA",
+      "price": null,
+      "title": "XPHT 160408 WU20PM WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8223
+    },
+    {
+      "size": "160412",
+      "option": "HX WU20PM WIDIA",
+      "price": null,
+      "title": "XPHT 160412HX WU20PM WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8224
+    }
+  ]
+}

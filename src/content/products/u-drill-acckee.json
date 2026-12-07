@@ -1,0 +1,803 @@
+{
+  "name": "U-Drill – ACCkee",
+  "category": "Drilling",
+  "type": "U-Drills",
+  "photo": "/img/products/u-drill-acckee/photo.jpg",
+  "description": "Drills and reamers for accurate, high-feed holes on CNC machines.",
+  "alsoListedIn": [],
+  "productId": 1142,
+  "variants": [
+    {
+      "size": "Ø13",
+      "option": "3D · C20 shank",
+      "price": 564,
+      "title": "U-Drill ACCkee C20 3D Ø13 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 13",
+      "variantId": 8987
+    },
+    {
+      "size": "Ø13.5",
+      "option": "3D · C20 shank",
+      "price": 586,
+      "title": "U-Drill ACCkee C20 3D Ø13.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 13.5",
+      "variantId": 8988
+    },
+    {
+      "size": "Ø14",
+      "option": "3D · C20 shank",
+      "price": 608,
+      "title": "U-Drill ACCkee C20 3D Ø14 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 14",
+      "variantId": 8989
+    },
+    {
+      "size": "Ø14.5",
+      "option": "2D · C20 shank",
+      "price": 568,
+      "title": "U-Drill ACCkee C20 2D Ø14.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 2D 14.5",
+      "variantId": 8977
+    },
+    {
+      "size": "Ø14.5",
+      "option": "3D · C20 shank",
+      "price": 629,
+      "title": "U-Drill ACCkee C20 3D Ø14.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 14.5",
+      "variantId": 8990
+    },
+    {
+      "size": "Ø14.5",
+      "option": "4D · C20 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C20 4D Ø14.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 4D 14.5",
+      "variantId": 9004
+    },
+    {
+      "size": "Ø15",
+      "option": "3D · C20 shank",
+      "price": 651,
+      "title": "U-Drill ACCkee C20 3D Ø15 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 15",
+      "variantId": 8991
+    },
+    {
+      "size": "Ø15.5",
+      "option": "3D · C20 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C20 3D Ø15.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 15.5",
+      "variantId": 8992
+    },
+    {
+      "size": "Ø15.5",
+      "option": "4D · C20 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C20 4D Ø15.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 4D15.5",
+      "variantId": 9005
+    },
+    {
+      "size": "Ø16",
+      "option": "3D · C20 shank",
+      "price": 694,
+      "title": "U-Drill ACCkee C20 3D Ø16 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 16",
+      "variantId": 8993
+    },
+    {
+      "size": "Ø16.5",
+      "option": "3D · C20 shank",
+      "price": 694,
+      "title": "U-Drill ACCkee C20 3D Ø16.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 3D 16.5",
+      "variantId": 8995
+    },
+    {
+      "size": "Ø17",
+      "option": "4D · C20 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C20 4D Ø17 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C20 4D 17",
+      "variantId": 9006
+    },
+    {
+      "size": "Ø17.5",
+      "option": "3D · C25 shank",
+      "price": 760,
+      "title": "U-Drill ACCkee C25 3D Ø17.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 17.5",
+      "variantId": 8994
+    },
+    {
+      "size": "Ø17.5",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø17.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 17.5",
+      "variantId": 9007
+    },
+    {
+      "size": "Ø18",
+      "option": "3D · C25 shank",
+      "price": 781,
+      "title": "U-Drill ACCkee C25 3D Ø18 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 18",
+      "variantId": 8996
+    },
+    {
+      "size": "Ø18",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø18 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 18",
+      "variantId": 9008
+    },
+    {
+      "size": "Ø18.5",
+      "option": "3D · C25 shank",
+      "price": 803,
+      "title": "U-Drill ACCkee C25 3D Ø18.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 18.5",
+      "variantId": 8997
+    },
+    {
+      "size": "Ø18.5",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø18.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 18.5",
+      "variantId": 9009
+    },
+    {
+      "size": "Ø19",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø19 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 19",
+      "variantId": 9010
+    },
+    {
+      "size": "Ø19.5",
+      "option": "3D · C25 shank",
+      "price": 846,
+      "title": "U-Drill ACCkee C25 3D Ø19.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 19.5",
+      "variantId": 8998
+    },
+    {
+      "size": "Ø20",
+      "option": "3D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 3D Ø20 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 20",
+      "variantId": 8999
+    },
+    {
+      "size": "Ø21.5",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø21.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 21.5",
+      "variantId": 9011
+    },
+    {
+      "size": "Ø22",
+      "option": "3D · C25 shank",
+      "price": 955,
+      "title": "U-Drill ACCkee C25 3D Ø22 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 22",
+      "variantId": 9000
+    },
+    {
+      "size": "Ø22.5",
+      "option": "3D · C25 shank",
+      "price": 977,
+      "title": "U-Drill ACCkee C25 3D Ø22.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 22.5",
+      "variantId": 9001
+    },
+    {
+      "size": "Ø23",
+      "option": "3D · C25 shank",
+      "price": 998,
+      "title": "U-Drill ACCkee C25 3D Ø23 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 23",
+      "variantId": 9002
+    },
+    {
+      "size": "Ø23",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø23 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 23",
+      "variantId": 9012
+    },
+    {
+      "size": "Ø23.5",
+      "option": "3D · C25 shank",
+      "price": 1020,
+      "title": "U-Drill ACCkee C25 3D Ø23.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 23.5",
+      "variantId": 9003
+    },
+    {
+      "size": "Ø23.5",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø23.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 23.5",
+      "variantId": 9013
+    },
+    {
+      "size": "Ø24",
+      "option": "3D · C25 shank",
+      "price": 1042,
+      "title": "U-Drill ACCkee C25 3D Ø24 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 24",
+      "variantId": 9043
+    },
+    {
+      "size": "Ø24",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø24 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 24",
+      "variantId": 9014
+    },
+    {
+      "size": "Ø25",
+      "option": "3D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 3D Ø25 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 3D 25",
+      "variantId": 9044
+    },
+    {
+      "size": "Ø25",
+      "option": "4D · C25 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C25 4D Ø25 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C25 4D 25",
+      "variantId": 9015
+    },
+    {
+      "size": "Ø25.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø25.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 25.5",
+      "variantId": 9016
+    },
+    {
+      "size": "Ø26",
+      "option": "3D · C32 shank",
+      "price": 1128,
+      "title": "U-Drill ACCkee C32 3D Ø26 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 26",
+      "variantId": 9045
+    },
+    {
+      "size": "Ø26",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø26 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 26",
+      "variantId": 9017
+    },
+    {
+      "size": "Ø26.5",
+      "option": "3D · C32 shank",
+      "price": 1149,
+      "title": "U-Drill ACCkee C32 3D Ø26.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 26.5",
+      "variantId": 9046
+    },
+    {
+      "size": "Ø27",
+      "option": "2D · C32 shank",
+      "price": 1058,
+      "title": "U-Drill ACCkee C32 2D Ø27 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 27",
+      "variantId": 8978
+    },
+    {
+      "size": "Ø27.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø27.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 27.5",
+      "variantId": 9018
+    },
+    {
+      "size": "Ø28",
+      "option": "3D · C32 shank",
+      "price": 1215,
+      "title": "U-Drill ACCkee C32 3D Ø28 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 28",
+      "variantId": 9047
+    },
+    {
+      "size": "Ø28.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø28.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 28.5",
+      "variantId": 9019
+    },
+    {
+      "size": "Ø29.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø29.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 29.5",
+      "variantId": 9020
+    },
+    {
+      "size": "Ø30",
+      "option": "2D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 2D Ø30 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 30",
+      "variantId": 8979
+    },
+    {
+      "size": "Ø30",
+      "option": "3D · C32 shank",
+      "price": 1302,
+      "title": "U-Drill ACCkee C32 3D Ø30 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 30",
+      "variantId": 9048
+    },
+    {
+      "size": "Ø31",
+      "option": "3D · C32 shank",
+      "price": 1345,
+      "title": "U-Drill ACCkee C32 3D Ø31 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 31",
+      "variantId": 9049
+    },
+    {
+      "size": "Ø31",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø31 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 31",
+      "variantId": 9021
+    },
+    {
+      "size": "Ø31.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø31.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 31.5",
+      "variantId": 9022
+    },
+    {
+      "size": "Ø32.5",
+      "option": "3D · C32 shank",
+      "price": 1410,
+      "title": "U-Drill ACCkee C32 3D Ø32.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 32.5",
+      "variantId": 9050
+    },
+    {
+      "size": "Ø33.5",
+      "option": "3D · C32 shank",
+      "price": 1453,
+      "title": "U-Drill ACCkee C32 3D Ø33.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 33.5",
+      "variantId": 9051
+    },
+    {
+      "size": "Ø33.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø33.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 33.5",
+      "variantId": 9023
+    },
+    {
+      "size": "Ø34.5",
+      "option": "2D · C32 shank",
+      "price": 1352,
+      "title": "U-Drill ACCkee C32 2D Ø34.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 34.5",
+      "variantId": 8980
+    },
+    {
+      "size": "Ø34.5",
+      "option": "3D · C32 shank",
+      "price": 1497,
+      "title": "U-Drill ACCkee C32 3D Ø34.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 34.5",
+      "variantId": 9052
+    },
+    {
+      "size": "Ø34.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø34.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 34.5",
+      "variantId": 9024
+    },
+    {
+      "size": "Ø35",
+      "option": "2D · C32 shank",
+      "price": 1372,
+      "title": "U-Drill ACCkee C32 2D Ø35 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 35",
+      "variantId": 8981
+    },
+    {
+      "size": "Ø35",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø35 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 35",
+      "variantId": 9025
+    },
+    {
+      "size": "Ø35.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø35.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 35.5",
+      "variantId": 9026
+    },
+    {
+      "size": "Ø36",
+      "option": "2D · C32 shank",
+      "price": 1411,
+      "title": "U-Drill ACCkee C32 2D Ø36 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 36",
+      "variantId": 8982
+    },
+    {
+      "size": "Ø36",
+      "option": "3D · C32 shank",
+      "price": 1562,
+      "title": "U-Drill ACCkee C32 3D Ø36 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 36",
+      "variantId": 9053
+    },
+    {
+      "size": "Ø36",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø36 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 36",
+      "variantId": 9027
+    },
+    {
+      "size": "Ø36.5",
+      "option": "2D · C32 shank",
+      "price": 1431,
+      "title": "U-Drill ACCkee C32 2D Ø36.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 36.5",
+      "variantId": 8983
+    },
+    {
+      "size": "Ø36.5",
+      "option": "3D · C32 shank",
+      "price": 1583,
+      "title": "U-Drill ACCkee C32 3D Ø36.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 36.5",
+      "variantId": 9054
+    },
+    {
+      "size": "Ø36.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø36.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 36.5",
+      "variantId": 9028
+    },
+    {
+      "size": "Ø37",
+      "option": "3D · C32 shank",
+      "price": 1606,
+      "title": "U-Drill ACCkee C32 3D Ø37 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 37",
+      "variantId": 9055
+    },
+    {
+      "size": "Ø37.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø37.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 37.5",
+      "variantId": 9029
+    },
+    {
+      "size": "Ø38",
+      "option": "3D · C32 shank",
+      "price": 1649,
+      "title": "U-Drill ACCkee C32 3D Ø38 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 38",
+      "variantId": 9056
+    },
+    {
+      "size": "Ø38.5",
+      "option": "2D · C32 shank",
+      "price": 1509,
+      "title": "U-Drill ACCkee C32 2D Ø38.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 2D 38.5",
+      "variantId": 8984
+    },
+    {
+      "size": "Ø38.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø38.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 38.5",
+      "variantId": 9030
+    },
+    {
+      "size": "Ø39",
+      "option": "3D · C32 shank",
+      "price": 1693,
+      "title": "U-Drill ACCkee C32 3D Ø39 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 39",
+      "variantId": 9057
+    },
+    {
+      "size": "Ø39.5",
+      "option": "3D · C32 shank",
+      "price": 1714,
+      "title": "U-Drill ACCkee C32 3D Ø39.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 3D 39.5",
+      "variantId": 9058
+    },
+    {
+      "size": "Ø39.5",
+      "option": "4D · C32 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C32 4D Ø39.5 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C32 4D 39.5",
+      "variantId": 9031
+    },
+    {
+      "size": "Ø40",
+      "option": "3D · C40 shank",
+      "price": 1736,
+      "title": "U-Drill ACCkee C40 3D Ø40 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 3D 40",
+      "variantId": 9059
+    },
+    {
+      "size": "Ø40",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø40 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 40",
+      "variantId": 9032
+    },
+    {
+      "size": "Ø41",
+      "option": "3D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 3D Ø41 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 3D 41",
+      "variantId": 9060
+    },
+    {
+      "size": "Ø41",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø41 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 41",
+      "variantId": 9033
+    },
+    {
+      "size": "Ø42",
+      "option": "2D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 2D Ø42 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 2D 42",
+      "variantId": 8985
+    },
+    {
+      "size": "Ø42",
+      "option": "3D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 3D Ø42 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 3D 42",
+      "variantId": 9061
+    },
+    {
+      "size": "Ø42",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø42 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 42",
+      "variantId": 9034
+    },
+    {
+      "size": "Ø43",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø43 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 43",
+      "variantId": 9035
+    },
+    {
+      "size": "Ø44",
+      "option": "3D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 3D Ø44 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 3D 44",
+      "variantId": 9062
+    },
+    {
+      "size": "Ø44",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø44 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 44",
+      "variantId": 9036
+    },
+    {
+      "size": "Ø45",
+      "option": "2D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 2D Ø45 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 2D 45",
+      "variantId": 8986
+    },
+    {
+      "size": "Ø45",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø45 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 45",
+      "variantId": 9037
+    },
+    {
+      "size": "Ø46",
+      "option": "3D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 3D Ø46 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 3D 46",
+      "variantId": 9063
+    },
+    {
+      "size": "Ø46",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø46 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 46",
+      "variantId": 9038
+    },
+    {
+      "size": "Ø47",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø47 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 47",
+      "variantId": 9039
+    },
+    {
+      "size": "Ø48",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø48 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 48",
+      "variantId": 9040
+    },
+    {
+      "size": "Ø49",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø49 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 49",
+      "variantId": 9041
+    },
+    {
+      "size": "Ø50",
+      "option": "3D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 3D Ø50 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 3D 50",
+      "variantId": 9064
+    },
+    {
+      "size": "Ø50",
+      "option": "4D · C40 shank",
+      "price": null,
+      "title": "U-Drill ACCkee C40 4D Ø50 mm",
+      "isNew": false,
+      "oldTitles": "ACCkee Udrill C40 4D 50",
+      "variantId": 9042
+    }
+  ]
+}

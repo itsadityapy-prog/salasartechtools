@@ -1,0 +1,38 @@
+{
+  "name": "MGMN PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/mgmn-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1054,
+  "variants": [
+    {
+      "size": "200",
+      "option": "",
+      "price": 392,
+      "title": "PCD MGMN 200",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2131
+    },
+    {
+      "size": "300",
+      "option": "",
+      "price": 392,
+      "title": "PCD MGMN 300",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2129
+    },
+    {
+      "size": "400",
+      "option": "",
+      "price": 392,
+      "title": "PCD MGMN 400",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2130
+    }
+  ]
+}

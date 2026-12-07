@@ -1,0 +1,326 @@
+{
+  "name": "Carbide Short (Stub) Drill",
+  "category": "Drilling",
+  "type": "Carbide Drills",
+  "photo": "/img/products/carbide-short-stub-drill/photo.jpg",
+  "description": "Solid carbide short (stub) drills for rigid, high-feed drilling of shallow holes. Size is shown as drill diameter × flute length × overall length, in mm.",
+  "alsoListedIn": [],
+  "productId": 1140,
+  "variants": [
+    {
+      "size": "1.5×16×46",
+      "option": "",
+      "price": 780,
+      "title": "Carbide Short (Stub) Drill 1.5x16x46 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20036
+    },
+    {
+      "size": "2×16×46",
+      "option": "",
+      "price": 600,
+      "title": "Carbide Short (Stub) Drill 2x16x46 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20037
+    },
+    {
+      "size": "2.3×16×46",
+      "option": "",
+      "price": 650,
+      "title": "Carbide Short (Stub) Drill 2.3x16x46 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20038
+    },
+    {
+      "size": "2.5×16×46",
+      "option": "",
+      "price": 650,
+      "title": "Carbide Short (Stub) Drill 2.5x16x46 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20039
+    },
+    {
+      "size": "3×16×46",
+      "option": "",
+      "price": 700,
+      "title": "Carbide Short (Stub) Drill 3x16x46 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20040
+    },
+    {
+      "size": "3.2×18×49",
+      "option": "",
+      "price": 750,
+      "title": "Carbide Short (Stub) Drill 3.2x18x49 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20041
+    },
+    {
+      "size": "3.5×20×52",
+      "option": "",
+      "price": 750,
+      "title": "Carbide Short (Stub) Drill 3.5x20x52 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20042
+    },
+    {
+      "size": "3.8×22×55",
+      "option": "",
+      "price": 750,
+      "title": "Carbide Short (Stub) Drill 3.8x22x55 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20043
+    },
+    {
+      "size": "4×22×55",
+      "option": "",
+      "price": 850,
+      "title": "Carbide Short (Stub) Drill 4x22x55 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20044
+    },
+    {
+      "size": "4.2×22×55",
+      "option": "",
+      "price": 1150,
+      "title": "Carbide Short (Stub) Drill 4.2x22x55 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20045
+    },
+    {
+      "size": "4.5×24×58",
+      "option": "",
+      "price": 1150,
+      "title": "Carbide Short (Stub) Drill 4.5x24x58 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20046
+    },
+    {
+      "size": "5×26×62",
+      "option": "",
+      "price": 1550,
+      "title": "Carbide Short (Stub) Drill 5x26x62 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20047
+    },
+    {
+      "size": "5.1×26×62",
+      "option": "",
+      "price": 1780,
+      "title": "Carbide Short (Stub) Drill 5.1x26x62 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20048
+    },
+    {
+      "size": "5.2×26×62",
+      "option": "",
+      "price": 1780,
+      "title": "Carbide Short (Stub) Drill 5.2x26x62 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20049
+    },
+    {
+      "size": "5.5×28×66",
+      "option": "",
+      "price": 1780,
+      "title": "Carbide Short (Stub) Drill 5.5x28x66 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20050
+    },
+    {
+      "size": "6×28×66",
+      "option": "",
+      "price": 1900,
+      "title": "Carbide Short (Stub) Drill 6x28x66 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20051
+    },
+    {
+      "size": "6.2×31×70",
+      "option": "",
+      "price": 2450,
+      "title": "Carbide Short (Stub) Drill 6.2x31x70 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20052
+    },
+    {
+      "size": "6.5×31×70",
+      "option": "",
+      "price": 2450,
+      "title": "Carbide Short (Stub) Drill 6.5x31x70 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20053
+    },
+    {
+      "size": "6.8×34×74",
+      "option": "",
+      "price": 2550,
+      "title": "Carbide Short (Stub) Drill 6.8x34x74 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20054
+    },
+    {
+      "size": "7×34×74",
+      "option": "",
+      "price": 2900,
+      "title": "Carbide Short (Stub) Drill 7x34x74 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20055
+    },
+    {
+      "size": "7.5×34×74",
+      "option": "",
+      "price": 3250,
+      "title": "Carbide Short (Stub) Drill 7.5x34x74 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20056
+    },
+    {
+      "size": "8×37×79",
+      "option": "",
+      "price": 3850,
+      "title": "Carbide Short (Stub) Drill 8x37x79 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20057
+    },
+    {
+      "size": "8.5×37×79",
+      "option": "",
+      "price": 4100,
+      "title": "Carbide Short (Stub) Drill 8.5x37x79 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20058
+    },
+    {
+      "size": "9×40×84",
+      "option": "",
+      "price": 4250,
+      "title": "Carbide Short (Stub) Drill 9x40x84 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20059
+    },
+    {
+      "size": "9.5×43×89",
+      "option": "",
+      "price": 4810,
+      "title": "Carbide Short (Stub) Drill 9.5x43x89 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20060
+    },
+    {
+      "size": "10×43×89",
+      "option": "",
+      "price": 5550,
+      "title": "Carbide Short (Stub) Drill 10x43x89 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20061
+    },
+    {
+      "size": "10.2×43×89",
+      "option": "",
+      "price": 5770,
+      "title": "Carbide Short (Stub) Drill 10.2x43x89 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20062
+    },
+    {
+      "size": "10.5×43×89",
+      "option": "",
+      "price": 5770,
+      "title": "Carbide Short (Stub) Drill 10.5x43x89 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20063
+    },
+    {
+      "size": "11×47×95",
+      "option": "",
+      "price": 6380,
+      "title": "Carbide Short (Stub) Drill 11x47x95 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20064
+    },
+    {
+      "size": "11.5×47×95",
+      "option": "",
+      "price": 6730,
+      "title": "Carbide Short (Stub) Drill 11.5x47x95 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20065
+    },
+    {
+      "size": "12×51×102",
+      "option": "",
+      "price": 7830,
+      "title": "Carbide Short (Stub) Drill 12x51x102 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20066
+    },
+    {
+      "size": "13×51×102",
+      "option": "",
+      "price": 9500,
+      "title": "Carbide Short (Stub) Drill 13x51x102 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20067
+    },
+    {
+      "size": "14×51×102",
+      "option": "",
+      "price": 10850,
+      "title": "Carbide Short (Stub) Drill 14x51x102 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20068
+    },
+    {
+      "size": "15×51×102",
+      "option": "",
+      "price": 12650,
+      "title": "Carbide Short (Stub) Drill 15x51x102 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20069
+    },
+    {
+      "size": "16×51×102",
+      "option": "",
+      "price": 14450,
+      "title": "Carbide Short (Stub) Drill 16x51x102 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20070
+    }
+  ]
+}

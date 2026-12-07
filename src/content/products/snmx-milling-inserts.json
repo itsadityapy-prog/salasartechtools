@@ -1,0 +1,146 @@
+{
+  "name": "SNMX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/snmx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1066,
+  "variants": [
+    {
+      "size": "1205",
+      "option": "ANN M DPM15",
+      "price": 322,
+      "title": "SNMX 1205 ANN M DPM15",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8707
+    },
+    {
+      "size": "1205",
+      "option": "ANN M HS5120 HADSTO",
+      "price": 368,
+      "title": "SNMX 1205 ANN M HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2655
+    },
+    {
+      "size": "1205",
+      "option": "ANN M HS5130 HADSTO",
+      "price": 368,
+      "title": "SNMX 1205 ANN M HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7100
+    },
+    {
+      "size": "1205",
+      "option": "ANTN STT10C",
+      "price": 322,
+      "title": "SNMX 1205 ANTN STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2750
+    },
+    {
+      "size": "1206",
+      "option": "ANN MN LF6018 DESKAR (Black)",
+      "price": 332,
+      "title": "SNMX 1206 ANN MN LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9123
+    },
+    {
+      "size": "1206",
+      "option": "ANN STT10B 45 Degree Black",
+      "price": 332,
+      "title": "SNMX 1206 ANN STT10B 45 Degree Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7083
+    },
+    {
+      "size": "1206",
+      "option": "ANN STT10C 45 Degree Copper",
+      "price": 330,
+      "title": "SNMX 1206 ANN STT10C 45 Degree Copper",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2751
+    },
+    {
+      "size": "1206",
+      "option": "ANN STT10G 45 Degree Golden",
+      "price": 336,
+      "title": "SNMX 1206 ANN STT10G 45 Degree Golden",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6019
+    },
+    {
+      "size": "1206",
+      "option": "PPN MR2500P",
+      "price": null,
+      "title": "SNMX 1206 PPN MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5857
+    },
+    {
+      "size": "1206",
+      "option": "PPN STT10B 45 Degree Black",
+      "price": 330,
+      "title": "SNMX 1206 PPN STT10B 45 Degree Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8219
+    },
+    {
+      "size": "1206",
+      "option": "PPN STT10C 45 Degree Copper",
+      "price": 336,
+      "title": "SNMX 1206 PPN STT10C 45 Degree Copper",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8218
+    },
+    {
+      "size": "1206",
+      "option": "ZNN STT10B 45 Degree Black",
+      "price": 330,
+      "title": "SNMX 1206 ZNN STT10B 45 Degree Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9083
+    },
+    {
+      "size": "120608",
+      "option": "QNN STT10C",
+      "price": null,
+      "title": "SNMX 120608 QNN STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2752
+    },
+    {
+      "size": "120608",
+      "option": "ZNN STT10B 88 Degree Black",
+      "price": 336,
+      "title": "SNMX 120608 ZNN STT10B 88 Degree Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8220
+    },
+    {
+      "size": "120608",
+      "option": "ZNN STT10C 88 Degree Copper",
+      "price": 329,
+      "title": "SNMX 120608 ZNN STT10C 88 Degree Copper",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7506
+    }
+  ]
+}

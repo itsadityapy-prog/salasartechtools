@@ -1,0 +1,20 @@
+{
+  "name": "HNGX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/hngx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1110,
+  "variants": [
+    {
+      "size": "0906",
+      "option": "ANSN PLT JGA20F ZZJG",
+      "price": 618,
+      "title": "HNGX 0906 ANSN PLT JGA20F ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8425
+    }
+  ]
+}

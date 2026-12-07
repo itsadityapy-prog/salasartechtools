@@ -1,0 +1,92 @@
+{
+  "name": "CCGT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/ccgt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1039,
+  "variants": [
+    {
+      "size": "060202",
+      "option": "STT01",
+      "price": 108,
+      "title": "CCGT 060202 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2003
+    },
+    {
+      "size": "060204",
+      "option": "STT01",
+      "price": 108,
+      "title": "CCGT 060204 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2004
+    },
+    {
+      "size": "060208",
+      "option": "STT01",
+      "price": 108,
+      "title": "CCGT 060208 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2005
+    },
+    {
+      "size": "09T302",
+      "option": "STT01",
+      "price": 140,
+      "title": "CCGT 09T302 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2006
+    },
+    {
+      "size": "09T304",
+      "option": "STT01",
+      "price": 140,
+      "title": "CCGT 09T304 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2007
+    },
+    {
+      "size": "09T308",
+      "option": "STT01",
+      "price": 140,
+      "title": "CCGT 09T308 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2008
+    },
+    {
+      "size": "120402",
+      "option": "STT01",
+      "price": null,
+      "title": "CCGT 120402 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2009
+    },
+    {
+      "size": "120404",
+      "option": "STT01",
+      "price": 255,
+      "title": "CCGT 120404 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2010
+    },
+    {
+      "size": "120408",
+      "option": "STT01",
+      "price": 255,
+      "title": "CCGT 120408 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2011
+    }
+  ]
+}

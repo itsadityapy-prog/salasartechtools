@@ -1,0 +1,65 @@
+{
+  "name": "SOMT U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/somt-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1080,
+  "variants": [
+    {
+      "size": "060204",
+      "option": "ML MR2500P",
+      "price": null,
+      "title": "SOMT 060204 ML MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5859
+    },
+    {
+      "size": "060204",
+      "option": "STT10B",
+      "price": 72,
+      "title": "SOMT 060204 STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6057
+    },
+    {
+      "size": "060204",
+      "option": "STT70C",
+      "price": 150,
+      "title": "SOMT 060204 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7892
+    },
+    {
+      "size": "070306",
+      "option": "STT70C",
+      "price": 169,
+      "title": "SOMT 070306 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7893
+    },
+    {
+      "size": "09T306",
+      "option": "MRT2 MR2500P",
+      "price": null,
+      "title": "SOMT 09T306 MRT2 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5858
+    },
+    {
+      "size": "1205",
+      "option": "GW8120 GWCT",
+      "price": 270,
+      "title": "SOMT 1205 GW8120 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7958
+    }
+  ]
+}

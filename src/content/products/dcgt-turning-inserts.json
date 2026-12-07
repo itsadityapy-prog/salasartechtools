@@ -1,0 +1,65 @@
+{
+  "name": "DCGT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/dcgt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1040,
+  "variants": [
+    {
+      "size": "070202",
+      "option": "STT01",
+      "price": 108,
+      "title": "DCGT 070202 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2012
+    },
+    {
+      "size": "070204",
+      "option": "STT01",
+      "price": 108,
+      "title": "DCGT 070204 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2013
+    },
+    {
+      "size": "070208",
+      "option": "STT01",
+      "price": 108,
+      "title": "DCGT 070208 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2014
+    },
+    {
+      "size": "11T302",
+      "option": "STT01",
+      "price": 144,
+      "title": "DCGT 11T302 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2015
+    },
+    {
+      "size": "11T304",
+      "option": "STT01",
+      "price": 151,
+      "title": "DCGT 11T304 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2016
+    },
+    {
+      "size": "11T308",
+      "option": "STT01",
+      "price": 151,
+      "title": "DCGT 11T308 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2017
+    }
+  ]
+}

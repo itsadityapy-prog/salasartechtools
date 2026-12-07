@@ -1,0 +1,137 @@
+{
+  "name": "SDMT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/sdmt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1034,
+  "variants": [
+    {
+      "size": "09T312",
+      "option": "CM3 JGA10A ZZJG",
+      "price": 175,
+      "title": "SDMT 09T312 CM3 JGA10A ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8377
+    },
+    {
+      "size": "09T312",
+      "option": "CM3 JGA20F ZZJG",
+      "price": 175,
+      "title": "SDMT 09T312 CM3 JGA20F ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8376
+    },
+    {
+      "size": "09T312",
+      "option": "DM YBG202 ZCC.CT",
+      "price": null,
+      "title": "SDMT 09T312 DM YBG202 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6000
+    },
+    {
+      "size": "1204",
+      "option": "PDRMH WU20PM WIDIA GREEN BOX",
+      "price": 462,
+      "title": "SDMT 1204PDRMH WU20PM WIDIA GREEN BOX",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9622
+    },
+    {
+      "size": "1204",
+      "option": "WU20PM WIDIA White Box",
+      "price": null,
+      "title": "SDMT 1204 WU20PM WIDIA White Box",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8379
+    },
+    {
+      "size": "120412",
+      "option": "MR2500 MR WEDIA",
+      "price": 448,
+      "title": "SDMT 120412 MR2500 MR WEDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9650
+    },
+    {
+      "size": "1205",
+      "option": "PH STT10G",
+      "price": null,
+      "title": "SDMT 1205 PH STT10G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5796
+    },
+    {
+      "size": "120512",
+      "option": "GM3 JGA10A ZZJG",
+      "price": null,
+      "title": "SDMT 120512 GM3 JGA10A ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9094
+    },
+    {
+      "size": "120512",
+      "option": "GM3 JGA20F ZZJG",
+      "price": 259,
+      "title": "SDMT 120512 GM3 JGA20F ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9468
+    },
+    {
+      "size": "120512",
+      "option": "PH LF6018 DESKAR",
+      "price": 249,
+      "title": "SDMT 120512 PH LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1795
+    },
+    {
+      "size": "120512",
+      "option": "PH STT90H",
+      "price": 260,
+      "title": "SDMT 120512 PH STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5878
+    },
+    {
+      "size": "120512",
+      "option": "PH TF618",
+      "price": 299,
+      "title": "SDMT 120512 PH TF618",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8167
+    },
+    {
+      "size": "120512",
+      "option": "SH945 SANDHOG",
+      "price": 224,
+      "title": "SDMT 120512 SH945 SANDHOG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9466
+    },
+    {
+      "size": "120512",
+      "option": "WS9080 SANDHOG",
+      "price": 224,
+      "title": "SDMT 120512 WS9080 SANDHOG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9465
+    }
+  ]
+}

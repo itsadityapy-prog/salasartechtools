@@ -1,0 +1,263 @@
+{
+  "name": "TDC Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/tdc-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1014,
+  "variants": [
+    {
+      "size": "TDC2",
+      "option": "BPG20B CDBP",
+      "price": 134,
+      "title": "TDC2 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1598
+    },
+    {
+      "size": "TDC2",
+      "option": "CP9030 CRM",
+      "price": 175,
+      "title": "TDC2 CP9030 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7803
+    },
+    {
+      "size": "TDC2",
+      "option": "HS7125 HADSTO",
+      "price": 255,
+      "title": "TDC2 HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5815
+    },
+    {
+      "size": "TDC2",
+      "option": "HS7225 HADSTO",
+      "price": 255,
+      "title": "TDC2 HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1514
+    },
+    {
+      "size": "TDC2",
+      "option": "LF6018 DESKAR",
+      "price": 140,
+      "title": "TDC2 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6032
+    },
+    {
+      "size": "TDC2",
+      "option": "MP3166 SOLL",
+      "price": 135,
+      "title": "TDC2 MP3166 SOLL",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9738
+    },
+    {
+      "size": "TDC2",
+      "option": "STT10B",
+      "price": null,
+      "title": "TDC2 STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6609
+    },
+    {
+      "size": "TDC2",
+      "option": "STT10C",
+      "price": null,
+      "title": "TDC2 STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6610
+    },
+    {
+      "size": "TDC2",
+      "option": "STT10G",
+      "price": null,
+      "title": "TDC2 STT10G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6604
+    },
+    {
+      "size": "TDC2",
+      "option": "STT90H",
+      "price": 161,
+      "title": "TDC2 STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6454
+    },
+    {
+      "size": "TDC3",
+      "option": "BPG20B CDBP",
+      "price": 182,
+      "title": "TDC3 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1599
+    },
+    {
+      "size": "TDC3",
+      "option": "CP2630TN CRM",
+      "price": 190,
+      "title": "TDC3 CP2630TN CRM",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9739
+    },
+    {
+      "size": "TDC3",
+      "option": "CP9030 CRM",
+      "price": 185,
+      "title": "TDC3 CP9030 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7802
+    },
+    {
+      "size": "TDC3",
+      "option": "HS7125 HADSTO",
+      "price": 255,
+      "title": "TDC3 HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1517
+    },
+    {
+      "size": "TDC3",
+      "option": "HS7225 HADSTO",
+      "price": 255,
+      "title": "TDC3 HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1516
+    },
+    {
+      "size": "TDC3",
+      "option": "LF6018 DESKAR",
+      "price": 168,
+      "title": "TDC3 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6033
+    },
+    {
+      "size": "TDC3",
+      "option": "STT10G",
+      "price": null,
+      "title": "TDC3 STT10G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6605
+    },
+    {
+      "size": "TDC3",
+      "option": "STT90H",
+      "price": 161,
+      "title": "TDC3 STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6455
+    },
+    {
+      "size": "TDC4",
+      "option": "BPG20B CDBP",
+      "price": 207,
+      "title": "TDC4 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1600
+    },
+    {
+      "size": "TDC4",
+      "option": "CP2630TN CRM",
+      "price": 205,
+      "title": "TDC4 CP2630TN CRM",
+      "isNew": true,
+      "oldTitles": "",
+      "variantId": 9740
+    },
+    {
+      "size": "TDC4",
+      "option": "HS7125 HADSTO",
+      "price": 294,
+      "title": "TDC4 HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1519
+    },
+    {
+      "size": "TDC4",
+      "option": "HS7225 HADSTO",
+      "price": 294,
+      "title": "TDC4 HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1518
+    },
+    {
+      "size": "TDC4",
+      "option": "LF6018 DESKAR",
+      "price": 179,
+      "title": "TDC4 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6034
+    },
+    {
+      "size": "TDC4",
+      "option": "MD2725",
+      "price": null,
+      "title": "TDC4 MD2725",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4193
+    },
+    {
+      "size": "TDC4",
+      "option": "STT10G",
+      "price": null,
+      "title": "TDC4 STT10G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6606
+    },
+    {
+      "size": "TDC5",
+      "option": "BPG20B CDBP",
+      "price": 345,
+      "title": "TDC5 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1637
+    },
+    {
+      "size": "TDC5",
+      "option": "HS7125 HADSTO",
+      "price": 417,
+      "title": "TDC5 HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7190
+    },
+    {
+      "size": "TDC5",
+      "option": "HS7225 HADSTO",
+      "price": 417,
+      "title": "TDC5 HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7770
+    }
+  ]
+}

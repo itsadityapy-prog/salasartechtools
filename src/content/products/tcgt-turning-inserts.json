@@ -1,0 +1,92 @@
+{
+  "name": "TCGT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/tcgt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1038,
+  "variants": [
+    {
+      "size": "090202",
+      "option": "STT01",
+      "price": null,
+      "title": "TCGT 090202 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1994
+    },
+    {
+      "size": "090204",
+      "option": "STT01",
+      "price": 108,
+      "title": "TCGT 090204 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1995
+    },
+    {
+      "size": "090208",
+      "option": "STT01",
+      "price": 108,
+      "title": "TCGT 090208 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1996
+    },
+    {
+      "size": "110202",
+      "option": "STT01",
+      "price": 108,
+      "title": "TCGT 110202 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1997
+    },
+    {
+      "size": "110204",
+      "option": "STT01",
+      "price": 108,
+      "title": "TCGT 110204 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1998
+    },
+    {
+      "size": "110208",
+      "option": "STT01",
+      "price": 108,
+      "title": "TCGT 110208 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1999
+    },
+    {
+      "size": "16T302",
+      "option": "STT01",
+      "price": 209,
+      "title": "TCGT 16T302 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2000
+    },
+    {
+      "size": "16T304",
+      "option": "STT01",
+      "price": 209,
+      "title": "TCGT 16T304 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2001
+    },
+    {
+      "size": "16T308",
+      "option": "STT01",
+      "price": 209,
+      "title": "TCGT 16T308 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2002
+    }
+  ]
+}

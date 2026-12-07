@@ -1,0 +1,101 @@
+{
+  "name": "GKD Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/gkd-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1104,
+  "variants": [
+    {
+      "size": "GKD2002",
+      "option": "MT GA4230 GESAC",
+      "price": 378,
+      "title": "GKD2002 MT GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8301
+    },
+    {
+      "size": "GKD2502",
+      "option": "MT GA4230 GESAC",
+      "price": 405,
+      "title": "GKD2502 MT GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8299
+    },
+    {
+      "size": "GKD2502",
+      "option": "MT GK1115 GESAC",
+      "price": 405,
+      "title": "GKD2502 MT GK1115 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8300
+    },
+    {
+      "size": "GKD3004",
+      "option": "MT GA4230 GESAC",
+      "price": 447,
+      "title": "GKD3004 MT GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8177
+    },
+    {
+      "size": "GKD3004",
+      "option": "MT GK1115 GESAC",
+      "price": 447,
+      "title": "GKD3004 MT GK1115 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8302
+    },
+    {
+      "size": "GKD4004",
+      "option": "MT GA4230 GESAC",
+      "price": 515,
+      "title": "GKD4004 MT GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8303
+    },
+    {
+      "size": "GKD4004",
+      "option": "MT GK1115 GESAC",
+      "price": 515,
+      "title": "GKD4004 MT GK1115 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8304
+    },
+    {
+      "size": "GKD4004",
+      "option": "MT GP1225 GESAC",
+      "price": 515,
+      "title": "GKD4004 MT GP1225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8305
+    },
+    {
+      "size": "GKD5008",
+      "option": "MT GA4230 GESAC",
+      "price": 662,
+      "title": "GKD5008 MT GA4230 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8306
+    },
+    {
+      "size": "GKD6008",
+      "option": "MT GK1115 GESAC",
+      "price": 735,
+      "title": "GKD6008 MT GK1115 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8307
+    }
+  ]
+}

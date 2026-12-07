@@ -1,0 +1,20 @@
+{
+  "name": "ONHU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/onhu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1107,
+  "variants": [
+    {
+      "size": "08T508",
+      "option": "PM YBD152 ZCC.CT",
+      "price": 840,
+      "title": "ONHU 08T508 PM YBD152 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8410
+    }
+  ]
+}

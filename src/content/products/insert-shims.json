@@ -1,0 +1,137 @@
+{
+  "name": "Insert Shims",
+  "category": "Spares & Accessories",
+  "type": "Shims, Pins & Clamps",
+  "photo": "/img/products/insert-shims/photo.jpg",
+  "description": "Spare parts to keep your tool holders running: torx screws, keys, shims and clamps.",
+  "alsoListedIn": [],
+  "productId": 1153,
+  "variants": [
+    {
+      "size": "CNMG 1203 WIDIA 22114",
+      "option": "",
+      "price": 26,
+      "title": "SHIM CNMG 1203 WIDIA 22114",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8332
+    },
+    {
+      "size": "CNMG 1204 ECHEN 22116",
+      "option": "",
+      "price": 40,
+      "title": "SHIM CNMG 1204 ECHEN 22116",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8333
+    },
+    {
+      "size": "DNMG 1503 B TYPE 22138",
+      "option": "",
+      "price": 40,
+      "title": "SHIM DNMG 1503 B TYPE 22138",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8339
+    },
+    {
+      "size": "DNMG 1503 ECHEN 22139",
+      "option": "",
+      "price": 48,
+      "title": "SHIM DNMG 1503 ECHEN 22139",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8340
+    },
+    {
+      "size": "DNMG 1504 WIDIA 22137",
+      "option": "",
+      "price": 40,
+      "title": "SHIM DNMG 1504 WIDIA 22137",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8338
+    },
+    {
+      "size": "DNMG 1506 FT 22140",
+      "option": "",
+      "price": 62,
+      "title": "SHIM DNMG 1506 FT 22140",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8341
+    },
+    {
+      "size": "SNMG 1203 WIDIA 22124",
+      "option": "",
+      "price": 26,
+      "title": "SHIM SNMG 1203 WIDIA 22124",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8334
+    },
+    {
+      "size": "SNMG 1204 ECHEN 22116",
+      "option": "",
+      "price": 40,
+      "title": "SHIM SNMG 1204 ECHEN 22116",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8345
+    },
+    {
+      "size": "THREADING 1603 22141",
+      "option": "",
+      "price": 26,
+      "title": "SHIM THREADING 1603 22141",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8336
+    },
+    {
+      "size": "TNMG 1603 ECHEN 22102",
+      "option": "",
+      "price": 18,
+      "title": "SHIM TNMG 1603 ECHEN 22102",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8329
+    },
+    {
+      "size": "TNMG 1603 WIDIA 22101",
+      "option": "",
+      "price": 16,
+      "title": "SHIM TNMG 1603 WIDIA 22101",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8328
+    },
+    {
+      "size": "VNMG 1603 22134",
+      "option": "",
+      "price": 36,
+      "title": "SHIM VNMG 1603 22134",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8337
+    },
+    {
+      "size": "WNMG 0803 WIDIA 22110",
+      "option": "",
+      "price": 30,
+      "title": "SHIM WNMG 0803 WIDIA 22110",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8330
+    },
+    {
+      "size": "WNMG 0804 WIDIA 22112",
+      "option": "",
+      "price": 40,
+      "title": "SHIM WNMG 0804 WIDIA 22112",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8331
+    }
+  ]
+}

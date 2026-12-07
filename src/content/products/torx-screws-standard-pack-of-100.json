@@ -1,0 +1,497 @@
+{
+  "name": "Torx Screws – Standard (Pack of 100)",
+  "category": "Spares & Accessories",
+  "type": "Torx Screws",
+  "photo": "/img/products/torx-screws-standard-pack-of-100/photo.jpg",
+  "description": "Spare parts to keep your tool holders running: torx screws, keys, shims and clamps.",
+  "alsoListedIn": [],
+  "productId": 1150,
+  "variants": [
+    {
+      "size": "1.6×3",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 1.6*3 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6536
+    },
+    {
+      "size": "1.6×4",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 1.6*4 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7745
+    },
+    {
+      "size": "1.8×4",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 1.8*4 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6537
+    },
+    {
+      "size": "2×5",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2*5 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6539
+    },
+    {
+      "size": "2×6",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 2*6 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6540
+    },
+    {
+      "size": "2×8",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2*8 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6541
+    },
+    {
+      "size": "2.2×5",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.2*5 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6542
+    },
+    {
+      "size": "2.2×6",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.2*6 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6544
+    },
+    {
+      "size": "2.2×7",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.2*7 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6545
+    },
+    {
+      "size": "2.5×5",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.5*5 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6546
+    },
+    {
+      "size": "2.5×6",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.5*6 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6547
+    },
+    {
+      "size": "2.5×7",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.5*7 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6577
+    },
+    {
+      "size": "2.5×8",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.5*8 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6548
+    },
+    {
+      "size": "2.5×10",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.5*10 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6570
+    },
+    {
+      "size": "2.5×12",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 2.5*12 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6571
+    },
+    {
+      "size": "3×8",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 3*8 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6549
+    },
+    {
+      "size": "3×10",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 3*10 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6550
+    },
+    {
+      "size": "3×12",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 3*12 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6551
+    },
+    {
+      "size": "3×15 Big Head",
+      "option": "",
+      "price": 600,
+      "title": "Torx Screw 3*15 Big Head Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7905
+    },
+    {
+      "size": "3.5×8",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 3.5*8 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6552
+    },
+    {
+      "size": "3.5×9",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 3.5*9 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6553
+    },
+    {
+      "size": "3.5×10",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 3.5*10 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6554
+    },
+    {
+      "size": "3.5×12",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 3.5*12 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6555
+    },
+    {
+      "size": "3.5×14",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 3.5*14 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6602
+    },
+    {
+      "size": "3.5×15",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 3.5*15 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6578
+    },
+    {
+      "size": "3.5×16",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 3.5*16 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6601
+    },
+    {
+      "size": "4×7 Big Head",
+      "option": "",
+      "price": 1300,
+      "title": "Torx Screw 4*7 Big Head Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7906
+    },
+    {
+      "size": "4×8",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4*8 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6556
+    },
+    {
+      "size": "4×9 Standard",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4*9 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6557
+    },
+    {
+      "size": "4×10",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4*10 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6558
+    },
+    {
+      "size": "4×12",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4*12 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6559
+    },
+    {
+      "size": "4×14",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4*14 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6572
+    },
+    {
+      "size": "4×14 B TYPE",
+      "option": "",
+      "price": 1300,
+      "title": "Torx Screw 4*14 B TYPE Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7900
+    },
+    {
+      "size": "4×16",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4*16 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6573
+    },
+    {
+      "size": "4.5×10 Standard",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4.5*10 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6560
+    },
+    {
+      "size": "4.5×12",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4.5*12 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6561
+    },
+    {
+      "size": "4.5×14 Standard",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4.5*14 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6574
+    },
+    {
+      "size": "4.5×16 Standard",
+      "option": "",
+      "price": 200,
+      "title": "Torx Screw 4.5*16 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6575
+    },
+    {
+      "size": "5×7",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 5*7 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7505
+    },
+    {
+      "size": "5×10 Standard",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 5*10 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6576
+    },
+    {
+      "size": "5×12",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 5*12 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6562
+    },
+    {
+      "size": "5×14 Standard",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 5*14 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6563
+    },
+    {
+      "size": "5×15 Big Head Standard",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 5*15 Big Head Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7904
+    },
+    {
+      "size": "5×16 Standard",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 5*16 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6564
+    },
+    {
+      "size": "5×17 B TYPE Standard",
+      "option": "",
+      "price": 1500,
+      "title": "Torx Screw 5*17 B TYPE Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7901
+    },
+    {
+      "size": "5×17 Standard",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 5*17 Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6565
+    },
+    {
+      "size": "5×21",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 5*21 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6566
+    },
+    {
+      "size": "5×21 B TYPE Standard",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 5*21 B TYPE Standard(Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8040
+    },
+    {
+      "size": "6×16",
+      "option": "",
+      "price": 1000,
+      "title": "Torx Screw 6*16 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6567
+    },
+    {
+      "size": "6×20",
+      "option": "",
+      "price": 1000,
+      "title": "Torx Screw 6*20 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6568
+    },
+    {
+      "size": "6×20 L TYPE",
+      "option": "",
+      "price": 800,
+      "title": "Torx Screw 6*20 L TYPE Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7902
+    },
+    {
+      "size": "6×21 B TYPE",
+      "option": "",
+      "price": null,
+      "title": "Torx Screw 6*21 B TYPE Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7903
+    },
+    {
+      "size": "6×25",
+      "option": "",
+      "price": 1000,
+      "title": "Torx Screw 6*25 Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6569
+    },
+    {
+      "size": "6×25 B TYPE",
+      "option": "",
+      "price": 1000,
+      "title": "Torx Screw 6*25 B TYPE Standard (Pack of 100)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8005
+    }
+  ]
+}

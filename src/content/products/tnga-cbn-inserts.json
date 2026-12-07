@@ -1,0 +1,92 @@
+{
+  "name": "TNGA CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tnga-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1058,
+  "variants": [
+    {
+      "size": "160404",
+      "option": "",
+      "price": 750,
+      "title": "CBN TNGA 160404",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9717
+    },
+    {
+      "size": "160404",
+      "option": "BERLT",
+      "price": 910,
+      "title": "CBN TNGA 160404 BERLT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2410
+    },
+    {
+      "size": "160404",
+      "option": "FUNIK",
+      "price": null,
+      "title": "CBN TNGA 160404 FUNIK",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7938
+    },
+    {
+      "size": "160408",
+      "option": "",
+      "price": 750,
+      "title": "CBN TNGA 160408",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9718
+    },
+    {
+      "size": "160408",
+      "option": "BERLT",
+      "price": 770,
+      "title": "CBN TNGA 160408 BERLT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5932
+    },
+    {
+      "size": "160408",
+      "option": "FUNIK",
+      "price": null,
+      "title": "CBN TNGA 160408 FUNIK",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7939
+    },
+    {
+      "size": "160412",
+      "option": "",
+      "price": 750,
+      "title": "CBN TNGA 160412",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9719
+    },
+    {
+      "size": "160412",
+      "option": "BERLT",
+      "price": 770,
+      "title": "CBN TNGA 160412 BERLT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7056
+    },
+    {
+      "size": "160412",
+      "option": "FUNIK",
+      "price": 749,
+      "title": "CBN TNGA 160412 FUNIK",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7937
+    }
+  ]
+}

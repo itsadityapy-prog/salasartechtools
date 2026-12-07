@@ -1,0 +1,29 @@
+{
+  "name": "APKT PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/apkt-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1052,
+  "variants": [
+    {
+      "size": "1135",
+      "option": "",
+      "price": 392,
+      "title": "PCD APKT 1135",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2124
+    },
+    {
+      "size": "160404",
+      "option": "",
+      "price": 392,
+      "title": "PCD APKT 160404",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5951
+    }
+  ]
+}

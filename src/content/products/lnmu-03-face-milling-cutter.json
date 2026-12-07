@@ -1,0 +1,137 @@
+{
+  "name": "LNMU 03 Face Milling Cutter",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/lnmu-03-face-milling-cutter/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1129,
+  "variants": [
+    {
+      "size": "C16-16-150-2T",
+      "option": "",
+      "price": 1232,
+      "title": "LNMU 03 Face Milling Cutter C16-16-150-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7871
+    },
+    {
+      "size": "C16-16-200-2T",
+      "option": "",
+      "price": 1232,
+      "title": "LNMU 03 Face Milling Cutter C16-16-200-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9679
+    },
+    {
+      "size": "C20-20-150-3T",
+      "option": "",
+      "price": 1540,
+      "title": "LNMU 03 Face Milling Cutter C20-20-150-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7872
+    },
+    {
+      "size": "C20-20-160-3T(B)",
+      "option": "",
+      "price": 1324,
+      "title": "LNMU 03 Face Milling Cutter C20-20-160-3T(B)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8116
+    },
+    {
+      "size": "C20-20-200-3T",
+      "option": "",
+      "price": 1540,
+      "title": "LNMU 03 Face Milling Cutter C20-20-200-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7873
+    },
+    {
+      "size": "C25-25-150-4T",
+      "option": "",
+      "price": null,
+      "title": "LNMU 03 Face Milling Cutter C25-25-150-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7874
+    },
+    {
+      "size": "C25-25-160-4T",
+      "option": "",
+      "price": 1663,
+      "title": "LNMU 03 Face Milling Cutter C25-25-160-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8117
+    },
+    {
+      "size": "C25-25-200-4T",
+      "option": "",
+      "price": 2169,
+      "title": "LNMU 03 Face Milling Cutter C25-25-200-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7875
+    },
+    {
+      "size": "C32-32-200-5T",
+      "option": "",
+      "price": 3584,
+      "title": "LNMU 03 Face Milling Cutter C32-32-200-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7876
+    },
+    {
+      "size": "D40-22-6T",
+      "option": "",
+      "price": 2086,
+      "title": "LNMU 03 Face Milling Cutter D40-22-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7877
+    },
+    {
+      "size": "D50-22-6T",
+      "option": "",
+      "price": 2312,
+      "title": "LNMU 03 Face Milling Cutter D50-22-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6661
+    },
+    {
+      "size": "D50-22-8T",
+      "option": "",
+      "price": 2312,
+      "title": "LNMU 03 Face Milling Cutter D50-22-8T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8121
+    },
+    {
+      "size": "D63-22-8T",
+      "option": "",
+      "price": 3055,
+      "title": "LNMU 03 Face Milling Cutter D63-22-8T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6662
+    },
+    {
+      "size": "D80-27-10T",
+      "option": "",
+      "price": 3596,
+      "title": "LNMU 03 Face Milling Cutter D80-27-10T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 920
+    }
+  ]
+}

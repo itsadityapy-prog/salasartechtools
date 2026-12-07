@@ -1,0 +1,268 @@
+{
+  "name": "22ER Threading Inserts",
+  "category": "Threading",
+  "type": "Threading Inserts",
+  "photo": "/img/products/22er-threading-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [
+    {
+      "category": "Turning",
+      "type": "Threading Inserts"
+    }
+  ],
+  "productId": 1071,
+  "variants": [
+    {
+      "size": "3.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22ER 3.5ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5646
+    },
+    {
+      "size": "3.5 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22ER 350 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7203
+    },
+    {
+      "size": "4 ACME",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 4 ACME LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9487
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22ER 4.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5647
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22ER 400 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7204
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 4.0 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9501
+    },
+    {
+      "size": "4 TR",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 4TR LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9503
+    },
+    {
+      "size": "4.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22ER 4.5ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5648
+    },
+    {
+      "size": "4.5 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22ER 450 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7790
+    },
+    {
+      "size": "4.5 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 4.5 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9492
+    },
+    {
+      "size": "5 ACME",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 5 ACME LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9499
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22ER 5.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5649
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22ER 500 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7205
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22ER 500 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8130
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 5.0 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9498
+    },
+    {
+      "size": "5 TR",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 5TR LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9495
+    },
+    {
+      "size": "5.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22ER 5.5ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5650
+    },
+    {
+      "size": "5.5 ISO",
+      "option": "HR5125 HADSTO",
+      "price": 539,
+      "title": "22ER 550 HR5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5786
+    },
+    {
+      "size": "5.5 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 5.5 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9480
+    },
+    {
+      "size": "6 ACME",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 6 ACME LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9496
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22ER 6.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5651
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22ER 600 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7206
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22ER 600 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8131
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 6.0 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9482
+    },
+    {
+      "size": "6 TR",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22ER 6TR LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9494
+    },
+    {
+      "size": "N",
+      "option": "55 LDA DESKAR",
+      "price": 385,
+      "title": "22ER N 55 LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9478
+    },
+    {
+      "size": "N",
+      "option": "60 LDA DESKAR",
+      "price": 385,
+      "title": "22ER N 60 LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9479
+    },
+    {
+      "size": "N60",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "22ER N60 GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5652
+    }
+  ]
+}

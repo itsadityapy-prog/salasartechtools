@@ -1,0 +1,20 @@
+{
+  "name": "SNEW PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/snew-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1056,
+  "variants": [
+    {
+      "size": "09T304",
+      "option": "",
+      "price": 392,
+      "title": "PCD SNEW 09T304",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2135
+    }
+  ]
+}

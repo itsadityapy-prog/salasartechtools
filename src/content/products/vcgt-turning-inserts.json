@@ -1,0 +1,65 @@
+{
+  "name": "VCGT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/vcgt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1044,
+  "variants": [
+    {
+      "size": "110302",
+      "option": "STT01",
+      "price": 140,
+      "title": "VCGT 110302 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2030
+    },
+    {
+      "size": "110304",
+      "option": "STT01",
+      "price": 140,
+      "title": "VCGT 110304 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2031
+    },
+    {
+      "size": "110308",
+      "option": "STT01",
+      "price": 140,
+      "title": "VCGT 110308 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2032
+    },
+    {
+      "size": "160402",
+      "option": "STT01",
+      "price": null,
+      "title": "VCGT 160402 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2033
+    },
+    {
+      "size": "160404",
+      "option": "STT01",
+      "price": 255,
+      "title": "VCGT 160404 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2034
+    },
+    {
+      "size": "160408",
+      "option": "STT01",
+      "price": 255,
+      "title": "VCGT 160408 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2035
+    }
+  ]
+}

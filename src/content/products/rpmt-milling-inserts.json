@@ -1,0 +1,146 @@
+{
+  "name": "RPMT Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rpmt-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1012,
+  "variants": [
+    {
+      "size": "10T3",
+      "option": "FM HS5120 HADSTO",
+      "price": 140,
+      "title": "RPMT 10T3 FM HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5977
+    },
+    {
+      "size": "10T3",
+      "option": "FM HS5130 HADSTO",
+      "price": 154,
+      "title": "RPMT 10T3 FM HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5976
+    },
+    {
+      "size": "10T3",
+      "option": "JS STT10B",
+      "price": null,
+      "title": "RPMT 10T3 JS STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2489
+    },
+    {
+      "size": "10T3",
+      "option": "MO-M GW8020 GWCT",
+      "price": 125,
+      "title": "RPMT 10T3MO-M GW8020 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7944
+    },
+    {
+      "size": "10T3",
+      "option": "MO-M GW8120 GWCT",
+      "price": 125,
+      "title": "RPMT 10T3MO-M GW8120 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7942
+    },
+    {
+      "size": "1204",
+      "option": "FM HS5120 HADSTO",
+      "price": 235,
+      "title": "RPMT 1204 FM HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5984
+    },
+    {
+      "size": "1204",
+      "option": "FM HS5130 HADSTO",
+      "price": 235,
+      "title": "RPMT 1204 FM HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1511
+    },
+    {
+      "size": "1204",
+      "option": "FM HS5210 HADSTO",
+      "price": 235,
+      "title": "RPMT 1204 FM HS5210 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4383
+    },
+    {
+      "size": "1204",
+      "option": "GW8120 GWCT (PLAIN)",
+      "price": 180,
+      "title": "RPMT 1204 GW8120 GWCT (PLAIN)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7949
+    },
+    {
+      "size": "1204",
+      "option": "GW8120 GWCT CHIP BREAKER",
+      "price": 177,
+      "title": "RPMT 1204 GW8120 GWCT CHIP BREAKER",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7955
+    },
+    {
+      "size": "1204",
+      "option": "JM STT10B",
+      "price": 208,
+      "title": "RPMT 1204 JM STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7898
+    },
+    {
+      "size": "1204",
+      "option": "JS LF6018 DESKAR (Black)",
+      "price": 154,
+      "title": "RPMT 1204 JS LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2250
+    },
+    {
+      "size": "1204",
+      "option": "JS LF6018 DESKAR (Copper)",
+      "price": 154,
+      "title": "RPMT 1204 JS LF6018 DESKAR (Copper)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7940
+    },
+    {
+      "size": "1204",
+      "option": "JS STT10B",
+      "price": 208,
+      "title": "RPMT 1204 JS STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2480
+    },
+    {
+      "size": "1204",
+      "option": "M GW8020 GWCT",
+      "price": 177,
+      "title": "RPMT 1204 M GW8020 GWCT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7957
+    }
+  ]
+}

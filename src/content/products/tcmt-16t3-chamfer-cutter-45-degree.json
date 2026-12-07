@@ -1,0 +1,47 @@
+{
+  "name": "TCMT 16T3 Chamfer Cutter 45 Degree",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/tcmt-16t3-chamfer-cutter-45-degree/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1135,
+  "variants": [
+    {
+      "size": "20-7-C20-120-1T",
+      "option": "",
+      "price": null,
+      "title": "TCMT 16T3 Chamfer Cutter 45 Degree 20-7-C20-120-1T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8104
+    },
+    {
+      "size": "25-9-C20-120-1T",
+      "option": "",
+      "price": null,
+      "title": "TCMT 16T3 Chamfer Cutter 45 Degree 25-9-C20-120-1T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8105
+    },
+    {
+      "size": "30-14-C20-110-2T",
+      "option": "",
+      "price": 995,
+      "title": "TCMT 16T3 Chamfer Cutter 45 Degree 30-14-C20-110-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8106
+    },
+    {
+      "size": "40-24-C25-120-2T",
+      "option": "",
+      "price": null,
+      "title": "TCMT 16T3 Chamfer Cutter 45 Degree 40-24-C25-120-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8107
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "BLMP Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/blmp-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1096,
+  "variants": [
+    {
+      "size": "0603",
+      "option": "R TT JGA10A ZZJG",
+      "price": 157,
+      "title": "BLMP 0603R TT JGA10A ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8426
+    },
+    {
+      "size": "0603",
+      "option": "R YC STT10B",
+      "price": null,
+      "title": "BLMP 0603R YC STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7086
+    },
+    {
+      "size": "0603",
+      "option": "R YC STT70C",
+      "price": 126,
+      "title": "BLMP 0603R YC STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6462
+    },
+    {
+      "size": "0904",
+      "option": "R YC STT10B",
+      "price": null,
+      "title": "BLMP 0904R YC STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7087
+    },
+    {
+      "size": "0904",
+      "option": "R YC STT70C",
+      "price": null,
+      "title": "BLMP 0904R YC STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7052
+    }
+  ]
+}

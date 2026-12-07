@@ -1,0 +1,29 @@
+{
+  "name": "DNGA CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/dnga-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1119,
+  "variants": [
+    {
+      "size": "150604",
+      "option": "",
+      "price": 750,
+      "title": "CBN DNGA 150604",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9712
+    },
+    {
+      "size": "150608",
+      "option": "",
+      "price": 750,
+      "title": "CBN DNGA 150608",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9711
+    }
+  ]
+}

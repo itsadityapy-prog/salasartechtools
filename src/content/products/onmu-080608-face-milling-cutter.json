@@ -1,0 +1,47 @@
+{
+  "name": "ONMU 080608 Face Milling Cutter",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/onmu-080608-face-milling-cutter/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1134,
+  "variants": [
+    {
+      "size": "D50",
+      "option": "",
+      "price": null,
+      "title": "ONMU 080608 Face Milling Cutter D50",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8100
+    },
+    {
+      "size": "D63",
+      "option": "",
+      "price": null,
+      "title": "ONMU 080608 Face Milling Cutter D63",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8101
+    },
+    {
+      "size": "D80",
+      "option": "",
+      "price": null,
+      "title": "ONMU 080608 Face Milling Cutter D80",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8102
+    },
+    {
+      "size": "D100",
+      "option": "",
+      "price": null,
+      "title": "ONMU 080608 Face Milling Cutter D100",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8103
+    }
+  ]
+}

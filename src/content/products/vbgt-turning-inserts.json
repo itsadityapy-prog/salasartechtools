@@ -1,0 +1,20 @@
+{
+  "name": "VBGT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/vbgt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1093,
+  "variants": [
+    {
+      "size": "160402",
+      "option": "STT01",
+      "price": 351,
+      "title": "VBGT 160402 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6014
+    }
+  ]
+}

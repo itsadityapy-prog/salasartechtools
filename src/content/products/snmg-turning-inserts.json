@@ -1,0 +1,218 @@
+{
+  "name": "SNMG Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/snmg-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1062,
+  "variants": [
+    {
+      "size": "120404",
+      "option": "BM HS7225 HADSTO",
+      "price": 339,
+      "title": "SNMG 120404 BM HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7098
+    },
+    {
+      "size": "120404",
+      "option": "KHA OP9125B",
+      "price": 224,
+      "title": "SNMG 120404 KHA OP9125B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9361
+    },
+    {
+      "size": "120404",
+      "option": "KMA OP9125B",
+      "price": 224,
+      "title": "SNMG 120404 KMA OP9125B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9353
+    },
+    {
+      "size": "120404",
+      "option": "KMS RP9125B",
+      "price": 224,
+      "title": "SNMG 120404 KMS RP9125B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9358
+    },
+    {
+      "size": "120404",
+      "option": "KTM OC6221AK-1",
+      "price": 224,
+      "title": "SNMG 120404 KTM OC6221AK-1",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9357
+    },
+    {
+      "size": "120404",
+      "option": "LF3018 DESKAR",
+      "price": 287,
+      "title": "SNMG 120404 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7491
+    },
+    {
+      "size": "120404",
+      "option": "SM3 JGA10A ZZJG",
+      "price": 331,
+      "title": "SNMG 120404 SM3 JGA10A ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8422
+    },
+    {
+      "size": "120404",
+      "option": "TM STT60D",
+      "price": 168,
+      "title": "SNMG 120404 TM STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9337
+    },
+    {
+      "size": "120408",
+      "option": "BM HS7225 HADSTO",
+      "price": 339,
+      "title": "SNMG 120408 BM HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7099
+    },
+    {
+      "size": "120408",
+      "option": "GM HS8125 HADSTO",
+      "price": 339,
+      "title": "SNMG 120408 GM HS8125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7230
+    },
+    {
+      "size": "120408",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "SNMG 120408 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7231
+    },
+    {
+      "size": "120408",
+      "option": "KMA OP9125B",
+      "price": 224,
+      "title": "SNMG 120408 KMA OP9125B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9352
+    },
+    {
+      "size": "120408",
+      "option": "KMS OP1225",
+      "price": 224,
+      "title": "SNMG 120408 KMS OP1225",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9359
+    },
+    {
+      "size": "120408",
+      "option": "KTM OC6221AK-1",
+      "price": 224,
+      "title": "SNMG 120408 KTM OC6221AK-1",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9356
+    },
+    {
+      "size": "120408",
+      "option": "LF3018 DESKAR",
+      "price": 297,
+      "title": "SNMG 120408 LF3018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2505
+    },
+    {
+      "size": "120408",
+      "option": "SM3 JGA10A ZZJG",
+      "price": 331,
+      "title": "SNMG 120408 SM3 JGA10A ZZJG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8421
+    },
+    {
+      "size": "120412",
+      "option": "KMS OP1225",
+      "price": 224,
+      "title": "SNMG 120412 KMS OP1225",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9350
+    },
+    {
+      "size": "120412",
+      "option": "KTM OC6221AK-1",
+      "price": 224,
+      "title": "SNMG 120412 KTM OC6221AK-1",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9355
+    },
+    {
+      "size": "120412",
+      "option": "MIT OC5152H",
+      "price": 224,
+      "title": "SNMG 120412 MIT OC5152H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9351
+    },
+    {
+      "size": "120412",
+      "option": "OPM STT60D",
+      "price": null,
+      "title": "SNMG 120412 OPM STT60D",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2506
+    },
+    {
+      "size": "120412",
+      "option": "TM RP9125B",
+      "price": 224,
+      "title": "SNMG 120412 TM RP9125B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9360
+    },
+    {
+      "size": "190612",
+      "option": "MRT2 MR2000P MR WIDIA",
+      "price": null,
+      "title": "SNMG 190612 MRT2 MR2000P MR WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5766
+    },
+    {
+      "size": "190616",
+      "option": "MRT1 MR2000P",
+      "price": null,
+      "title": "SNMG 190616 MRT1 MR2000P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6035
+    }
+  ]
+}

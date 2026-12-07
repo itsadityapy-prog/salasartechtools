@@ -1,0 +1,56 @@
+{
+  "name": "WCMT U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/wcmt-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1029,
+  "variants": [
+    {
+      "size": "050308",
+      "option": "MF LF6118 DESKAR",
+      "price": 110,
+      "title": "WCMT 050308 MF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1764
+    },
+    {
+      "size": "06T308",
+      "option": "MF LF6118 DESKAR",
+      "price": 140,
+      "title": "WCMT 06T308 MF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1765
+    },
+    {
+      "size": "06T308",
+      "option": "SF LF6018 DESKAR",
+      "price": 140,
+      "title": "WCMT 06T308 SF LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6885
+    },
+    {
+      "size": "080408",
+      "option": "PA235 WIDIA",
+      "price": null,
+      "title": "WCMT 080408 - PA235 WIDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8184
+    },
+    {
+      "size": "080412",
+      "option": "MF LF6118 DESKAR",
+      "price": 294,
+      "title": "WCMT 080412 MF LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1766
+    }
+  ]
+}

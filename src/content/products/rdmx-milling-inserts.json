@@ -1,0 +1,29 @@
+{
+  "name": "RDMX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rdmx-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1079,
+  "variants": [
+    {
+      "size": "10T300",
+      "option": "MR2500P",
+      "price": null,
+      "title": "RDMX 10T300 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5854
+    },
+    {
+      "size": "12T3",
+      "option": "MR2500P MR WEDIA",
+      "price": null,
+      "title": "RDMX 12T3 MR2500P MR WEDIA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5855
+    }
+  ]
+}

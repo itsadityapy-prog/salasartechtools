@@ -1,0 +1,20 @@
+{
+  "name": "VCMT Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/vcmt-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1118,
+  "variants": [
+    {
+      "size": "110308",
+      "option": "HAH TK9210 HongJiang",
+      "price": 182,
+      "title": "VCMT 110308 HAH TK9210 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9451
+    }
+  ]
+}

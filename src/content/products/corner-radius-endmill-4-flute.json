@@ -1,0 +1,317 @@
+{
+  "name": "Corner Radius Endmill – 4 Flute",
+  "category": "Milling",
+  "type": "Long Neck & Corner Radius",
+  "photo": "/img/products/corner-radius-endmill-4-flute/photo.jpg",
+  "description": "Solid carbide endmills for slotting, side milling and profiling on CNC machining centres.",
+  "alsoListedIn": [],
+  "productId": 1009,
+  "variants": [
+    {
+      "size": "D3×50L×d3",
+      "option": "R0.5",
+      "price": null,
+      "title": "Corner Radius Endmill 4 Flute D3*50L*d3 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D3*50L*d3*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 6009
+    },
+    {
+      "size": "D3×50L×d3",
+      "option": "R1",
+      "price": 359,
+      "title": "Corner Radius Endmill 4 Flute D3*50L*d3 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D3*50L*d3*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 266
+    },
+    {
+      "size": "D3×50L×d4",
+      "option": "R0.5",
+      "price": 359,
+      "title": "Corner Radius Endmill 4 Flute D3*50L*d4 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D3*50L*d4*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 251
+    },
+    {
+      "size": "D3×75L×d3",
+      "option": "R0.5",
+      "price": 479,
+      "title": "Corner Radius Endmill 4 Flute D3*75L*d3 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D3*75L*d3*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 252
+    },
+    {
+      "size": "D3×75L×d3",
+      "option": "R1",
+      "price": null,
+      "title": "Corner Radius Endmill 4 Flute D3*75L*d3 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D3*75L*d3*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 267
+    },
+    {
+      "size": "D4×50L×d3",
+      "option": "R0.5",
+      "price": null,
+      "title": "Corner Radius Endmill 4 Flute D4*50L*d3 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D4*50L*d3*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 9320
+    },
+    {
+      "size": "D4×50L×d4",
+      "option": "R1",
+      "price": 359,
+      "title": "Corner Radius Endmill 4 Flute D4*50L*d4 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D4*50L*d4*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 268
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "R0.5",
+      "price": 504,
+      "title": "Corner Radius Endmill 4 Flute D4*75L*d4 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D4*75L*d4*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 254
+    },
+    {
+      "size": "D4×75L×d4",
+      "option": "R1",
+      "price": 504,
+      "title": "Corner Radius Endmill 4 Flute D4*75L*d4 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D4*75L*d4*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 269
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "R0.5",
+      "price": 378,
+      "title": "Corner Radius Endmill 4 Flute D4*100L*d4 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D4*100L*12*d4*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 4126
+    },
+    {
+      "size": "D4×100L×d4",
+      "option": "R1",
+      "price": 706,
+      "title": "Corner Radius Endmill 4 Flute D4*100L*d4 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D4*100L*d4*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 9321
+    },
+    {
+      "size": "D5×50L×d5",
+      "option": "R0.5",
+      "price": null,
+      "title": "Corner Radius Endmill 4 Flute D5*50L*d5 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D5*50L*d5*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 255
+    },
+    {
+      "size": "D5×50L×d5",
+      "option": "R1",
+      "price": 630,
+      "title": "Corner Radius Endmill 4 Flute D5*50L*d5 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D5*50L*d5*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 270
+    },
+    {
+      "size": "D5×75L×d5",
+      "option": "R0.5",
+      "price": 884,
+      "title": "Corner Radius Endmill 4 Flute D5*75L*d5 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D5*75L*d5*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 256
+    },
+    {
+      "size": "D5×75L×d5",
+      "option": "R1",
+      "price": 884,
+      "title": "Corner Radius Endmill 4 Flute D5*75L*d5 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D5*75L*d5*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 271
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "R0.5",
+      "price": 693,
+      "title": "Corner Radius Endmill 4 Flute D6*50L*d6 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D6*50L*d6*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 257
+    },
+    {
+      "size": "D6×50L×d6",
+      "option": "R1",
+      "price": 693,
+      "title": "Corner Radius Endmill 4 Flute D6*50L*d6 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D6*50L*d6*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 272
+    },
+    {
+      "size": "D6×75L×d6",
+      "option": "R0.5",
+      "price": 995,
+      "title": "Corner Radius Endmill 4 Flute D6*75L*d6 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D6*75L*d6*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 258
+    },
+    {
+      "size": "D6×75L×d6",
+      "option": "R1",
+      "price": 995,
+      "title": "Corner Radius Endmill 4 Flute D6*75L*d6 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D6*75L*d6*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 273
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "R0.5",
+      "price": 1323,
+      "title": "Corner Radius Endmill 4 Flute D8*60L*d8 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D8*60L*d8*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 259
+    },
+    {
+      "size": "D8×60L×d8",
+      "option": "R1",
+      "price": 1323,
+      "title": "Corner Radius Endmill 4 Flute D8*60L*d8 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D8*60L*d8*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 274
+    },
+    {
+      "size": "D8×75L×d8",
+      "option": "R0.5",
+      "price": 1701,
+      "title": "Corner Radius Endmill 4 Flute D8*75L*d8 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D8*75L*d8*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 260
+    },
+    {
+      "size": "D8×75L×d8",
+      "option": "R1",
+      "price": 1701,
+      "title": "Corner Radius Endmill 4 Flute D8*75L*d8 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D8*75L*d8*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 275
+    },
+    {
+      "size": "D8×100L×d8",
+      "option": "R0.5",
+      "price": 2210,
+      "title": "Corner Radius Endmill 4 Flute D8*100L*d8 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D8*100L*d8*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 261
+    },
+    {
+      "size": "D8×100L×d8",
+      "option": "R1",
+      "price": null,
+      "title": "Corner Radius Endmill 4 Flute D8*100L*d8 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D8*100L*d8*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 276
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "R0.5",
+      "price": 2418,
+      "title": "Corner Radius Endmill 4 Flute D10*75L*d10 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D10*75L*d10*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 4130
+    },
+    {
+      "size": "D10×75L×d10",
+      "option": "R1",
+      "price": 2418,
+      "title": "Corner Radius Endmill 4 Flute D10*75L*d10 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D10*75L*25FL*d10*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 277
+    },
+    {
+      "size": "D10×100L×d10",
+      "option": "R0.5",
+      "price": 3380,
+      "title": "Corner Radius Endmill 4 Flute D10*100L*d10 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D10*100L*d10*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 263
+    },
+    {
+      "size": "D10×100L×d10",
+      "option": "R1",
+      "price": 3465,
+      "title": "Corner Radius Endmill 4 Flute D10*100L*d10 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D10*100L*d10*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 278
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "R0.5",
+      "price": 3428,
+      "title": "Corner Radius Endmill 4 Flute D12*75L*d12 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D12*75L*d12*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 264
+    },
+    {
+      "size": "D12×75L×d12",
+      "option": "R1",
+      "price": 3465,
+      "title": "Corner Radius Endmill 4 Flute D12*75L*d12 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D12*75L*d12*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 279
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "R0.5",
+      "price": null,
+      "title": "Corner Radius Endmill 4 Flute D12*100L*d12 R0.5 55 HRC",
+      "isNew": false,
+      "oldTitles": "R0.5*D12*100L*d12*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 265
+    },
+    {
+      "size": "D12×100L×d12",
+      "option": "R1",
+      "price": 4725,
+      "title": "Corner Radius Endmill 4 Flute D12*100L*d12 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D12*100L*d12*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 280
+    },
+    {
+      "size": "D16×100L×d16",
+      "option": "R1",
+      "price": 9240,
+      "title": "Corner Radius Endmill 4 Flute D16*100L*d16 R1 55 HRC",
+      "isNew": false,
+      "oldTitles": "R1*D16*100L*d16*4F STT55N COPPER CORNER RADIUS ENDMILL",
+      "variantId": 9322
+    }
+  ]
+}

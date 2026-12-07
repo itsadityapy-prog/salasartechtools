@@ -1,0 +1,29 @@
+{
+  "name": "RDEX Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/rdex-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1078,
+  "variants": [
+    {
+      "size": "1003",
+      "option": "MR2500P",
+      "price": null,
+      "title": "RDEX 1003 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5852
+    },
+    {
+      "size": "12T3",
+      "option": "MR2500P",
+      "price": null,
+      "title": "RDEX 12T3 MR2500P",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5853
+    }
+  ]
+}

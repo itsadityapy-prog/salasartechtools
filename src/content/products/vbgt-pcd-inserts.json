@@ -1,0 +1,38 @@
+{
+  "name": "VBGT PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/vbgt-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1051,
+  "variants": [
+    {
+      "size": "160402",
+      "option": "",
+      "price": 392,
+      "title": "PCD VBGT 160402",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2121
+    },
+    {
+      "size": "160404",
+      "option": "",
+      "price": 392,
+      "title": "PCD VBGT 160404",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2122
+    },
+    {
+      "size": "160408",
+      "option": "",
+      "price": 392,
+      "title": "PCD VBGT 160408",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2123
+    }
+  ]
+}

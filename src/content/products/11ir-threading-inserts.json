@@ -1,0 +1,340 @@
+{
+  "name": "11IR Threading Inserts",
+  "category": "Threading",
+  "type": "Threading Inserts",
+  "photo": "/img/products/11ir-threading-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [
+    {
+      "category": "Turning",
+      "type": "Threading Inserts"
+    }
+  ],
+  "productId": 1064,
+  "variants": [
+    {
+      "size": "1.0 ISO",
+      "option": "G CP2630TN CRM",
+      "price": 287,
+      "title": "11IRM 100 G CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9590
+    },
+    {
+      "size": "1.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 352,
+      "title": "11IR 1.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5662
+    },
+    {
+      "size": "1.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 100 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6603
+    },
+    {
+      "size": "1.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 100 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4290
+    },
+    {
+      "size": "1.25 ISO",
+      "option": "CP2630TN CRM",
+      "price": 287,
+      "title": "11IRM 125 CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9603
+    },
+    {
+      "size": "1.25 ISO",
+      "option": "GM3225 GESAC",
+      "price": 352,
+      "title": "11IR 1.25ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5663
+    },
+    {
+      "size": "1.25 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 125 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6824
+    },
+    {
+      "size": "1.25 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 125 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4291
+    },
+    {
+      "size": "1.5 ISO",
+      "option": "CP1125 CRM",
+      "price": 287,
+      "title": "11IRM 150 CP1125 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8008
+    },
+    {
+      "size": "1.5 ISO",
+      "option": "CP2630TN CRM",
+      "price": 287,
+      "title": "11IRM 150 CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6657
+    },
+    {
+      "size": "1.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": 352,
+      "title": "11IR 1.50ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5664
+    },
+    {
+      "size": "1.5 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 150 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6828
+    },
+    {
+      "size": "1.5 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 150 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4292
+    },
+    {
+      "size": "1.5 ISO",
+      "option": "LDA DESKAR",
+      "price": 182,
+      "title": "11IR 1.5 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2605
+    },
+    {
+      "size": "1.75 ISO",
+      "option": "GM3225 GESAC",
+      "price": 352,
+      "title": "11IR 1.750ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5665
+    },
+    {
+      "size": "1.75 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 175 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6829
+    },
+    {
+      "size": "1.75 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 175 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4293
+    },
+    {
+      "size": "2.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 352,
+      "title": "11IR 2.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5666
+    },
+    {
+      "size": "2.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 200 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6833
+    },
+    {
+      "size": "2.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 200 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4294
+    },
+    {
+      "size": "2.5 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 250 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6834
+    },
+    {
+      "size": "2.5 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 250 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4295
+    },
+    {
+      "size": "14 W",
+      "option": "GM3225 GESAC",
+      "price": 352,
+      "title": "11IR 14W GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5667
+    },
+    {
+      "size": "14 W",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 14W HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6827
+    },
+    {
+      "size": "14 W",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 14W HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4296
+    },
+    {
+      "size": "18 UN",
+      "option": "CP1125 CRM",
+      "price": 308,
+      "title": "11IRM 18UN CP1125 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9617
+    },
+    {
+      "size": "18 UN",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "11IR 18UN GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5670
+    },
+    {
+      "size": "18 UN",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 18UN HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6831
+    },
+    {
+      "size": "18 UN",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 18UN HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4299
+    },
+    {
+      "size": "19 W",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "11IR 19W GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5668
+    },
+    {
+      "size": "19 W",
+      "option": "HS5125 HADSTO",
+      "price": 294,
+      "title": "11IR 19W HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6832
+    },
+    {
+      "size": "19 W",
+      "option": "HS5225 HADSTO",
+      "price": 294,
+      "title": "11IR 19W HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4297
+    },
+    {
+      "size": "20 UN",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "11IR 20UN GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5661
+    },
+    {
+      "size": "A60",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "11IR A60 GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5669
+    },
+    {
+      "size": "AG55",
+      "option": "ISO LDA DESKAR",
+      "price": 182,
+      "title": "11IR AG55 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6668
+    },
+    {
+      "size": "AG60",
+      "option": "ISO LDA DESKAR",
+      "price": 182,
+      "title": "11IR AG60 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6667
+    }
+  ]
+}

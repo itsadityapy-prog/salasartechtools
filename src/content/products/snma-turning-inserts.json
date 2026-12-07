@@ -1,0 +1,65 @@
+{
+  "name": "SNMA Turning Inserts",
+  "category": "Turning",
+  "type": "Turning Inserts",
+  "photo": "/img/products/snma-turning-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1070,
+  "variants": [
+    {
+      "size": "120408",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "SNMA 120408 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7228
+    },
+    {
+      "size": "120408",
+      "option": "STT80GR",
+      "price": 292,
+      "title": "SNMA 120408 STT80GR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5812
+    },
+    {
+      "size": "120412",
+      "option": "HS6120 HADSTO",
+      "price": 339,
+      "title": "SNMA 120412 HS6120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7229
+    },
+    {
+      "size": "120412",
+      "option": "OC8315H",
+      "price": 224,
+      "title": "SNMA 120412 OC8315H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9354
+    },
+    {
+      "size": "120412",
+      "option": "STT80",
+      "price": 338,
+      "title": "SNMA 120412 STT80",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4373
+    },
+    {
+      "size": "120412",
+      "option": "TK9110 HongJiang",
+      "price": 314,
+      "title": "SNMA 120412 - TK9110 HongJiang",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7807
+    }
+  ]
+}

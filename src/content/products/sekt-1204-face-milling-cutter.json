@@ -1,0 +1,47 @@
+{
+  "name": "SEKT 1204 Face Milling Cutter",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/sekt-1204-face-milling-cutter/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1133,
+  "variants": [
+    {
+      "size": "D50-22-4T",
+      "option": "",
+      "price": 1061,
+      "title": "SEKT 1204 Face Milling Cutter D50-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8096
+    },
+    {
+      "size": "D63-22-4T",
+      "option": "",
+      "price": 1272,
+      "title": "SEKT 1204 Face Milling Cutter D63-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8097
+    },
+    {
+      "size": "D80-27-5T",
+      "option": "",
+      "price": 1691,
+      "title": "SEKT 1204 Face Milling Cutter D80-27-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8098
+    },
+    {
+      "size": "D100-32-5T",
+      "option": "",
+      "price": 2717,
+      "title": "SEKT 1204 Face Milling Cutter D100-32-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8099
+    }
+  ]
+}

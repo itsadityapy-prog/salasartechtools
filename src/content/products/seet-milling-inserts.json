@@ -1,0 +1,20 @@
+{
+  "name": "SEET Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/seet-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1097,
+  "variants": [
+    {
+      "size": "12T3",
+      "option": "DM YBG202 ZCC.CT",
+      "price": null,
+      "title": "SEET 12T3 DM YBG202 ZCC.CT",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6719
+    }
+  ]
+}

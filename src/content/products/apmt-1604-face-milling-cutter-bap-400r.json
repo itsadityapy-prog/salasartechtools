@@ -1,0 +1,245 @@
+{
+  "name": "APMT 1604 Face Milling Cutter BAP 400R",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/apmt-1604-face-milling-cutter-bap-400r/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1125,
+  "variants": [
+    {
+      "size": "C25-25-160-2T",
+      "option": "",
+      "price": 621,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R C25-25-160-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8114
+    },
+    {
+      "size": "C25-25-200-2T",
+      "option": "",
+      "price": 990,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R C25-25-200-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7800
+    },
+    {
+      "size": "C25-25-250-2T",
+      "option": "",
+      "price": 1320,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R C25-25-250-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9728
+    },
+    {
+      "size": "C25-26-150-2T",
+      "option": "",
+      "price": 621,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R C25-26-150-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7845
+    },
+    {
+      "size": "C32-32-200-3T(B)",
+      "option": "",
+      "price": 1171,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R C32-32-200-3T(B)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7846
+    },
+    {
+      "size": "C32-32-300-3T(B)",
+      "option": "",
+      "price": 1748,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R C32-32-300-3T(B)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 883
+    },
+    {
+      "size": "D40-22-3T",
+      "option": "",
+      "price": 910,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D40-22-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6688
+    },
+    {
+      "size": "D50-22-4T",
+      "option": "",
+      "price": 910,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D50-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7847
+    },
+    {
+      "size": "D63-22-4T",
+      "option": "",
+      "price": 1040,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D63-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7848
+    },
+    {
+      "size": "D63-22-5T",
+      "option": "",
+      "price": 1376,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D63-22-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9743
+    },
+    {
+      "size": "D80-27-6T",
+      "option": "",
+      "price": 1870,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D80-27-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7849
+    },
+    {
+      "size": "D100-32-6T",
+      "option": "",
+      "price": 2486,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D100-32-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7850
+    },
+    {
+      "size": "D100-32-7T",
+      "option": "",
+      "price": 2860,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D100-32-7T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9744
+    },
+    {
+      "size": "D125-40-7T",
+      "option": "",
+      "price": null,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D125-40-7T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7851
+    },
+    {
+      "size": "D125-40-8T",
+      "option": "",
+      "price": 5500,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D125-40-8T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9745
+    },
+    {
+      "size": "D160-40-8T",
+      "option": "",
+      "price": 4770,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D160-40-8T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7852
+    },
+    {
+      "size": "D160-40-10T",
+      "option": "",
+      "price": 8800,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D160-40-10T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9746
+    },
+    {
+      "size": "D200-60-10T",
+      "option": "",
+      "price": 11445,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D200-60-10T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7853
+    },
+    {
+      "size": "D200-60-12T",
+      "option": "",
+      "price": 15400,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D200-60-12T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9747
+    },
+    {
+      "size": "D250-60-12T",
+      "option": "",
+      "price": 17285,
+      "title": "APMT 1604 Face Milling Cutter BAP 400R D250-60-12T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7854
+    },
+    {
+      "size": "RAP 50-22-3T For Other Edge",
+      "option": "",
+      "price": 1155,
+      "title": "APMT 1604 Face Milling Cutter RAP 400R 50-22-3T For Other Edge",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7855
+    },
+    {
+      "size": "RAP 50-22-4T For Other Edge",
+      "option": "",
+      "price": 1155,
+      "title": "APMT 1604 Face Milling Cutter RAP 400R 50-22-4T For Other Edge",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8115
+    },
+    {
+      "size": "RAP 63-22-4T For Other Edge",
+      "option": "",
+      "price": 1301,
+      "title": "APMT 1604 Face Milling Cutter RAP 400R 63-22-4T For Other Edge",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7856
+    },
+    {
+      "size": "RAP 80-27-5T For Other Edge",
+      "option": "",
+      "price": 2601,
+      "title": "APMT 1604 Face Milling Cutter RAP 400R 80-27-5T For Other Edge",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7857
+    },
+    {
+      "size": "RAP 100-32-6T For Other Edge",
+      "option": "",
+      "price": 3034,
+      "title": "APMT 1604 Face Milling Cutter RAP 400R 100-32-6T For Other Edge",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7858
+    },
+    {
+      "size": "RAP 125-40-7T For Other Edge",
+      "option": "",
+      "price": 4045,
+      "title": "APMT 1604 Face Milling Cutter RAP 400R 125-40-7T For Other Edge",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7859
+    }
+  ]
+}

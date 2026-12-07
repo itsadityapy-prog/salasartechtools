@@ -1,0 +1,119 @@
+{
+  "name": "WNMU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/wnmu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1035,
+  "variants": [
+    {
+      "size": "080608",
+      "option": "GM LF6018 DESKAR (Black)",
+      "price": 347,
+      "title": "WNMU 080608 GM LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1799
+    },
+    {
+      "size": "080608",
+      "option": "GM LF6018 DESKAR (Copper)",
+      "price": 347,
+      "title": "WNMU 080608 GM LF6018 DESKAR (Copper)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8110
+    },
+    {
+      "size": "080608",
+      "option": "GM LF6018J DESKAR",
+      "price": 347,
+      "title": "WNMU 080608 GM LF6018J DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8217
+    },
+    {
+      "size": "080608",
+      "option": "GM PV8310 METCERA",
+      "price": null,
+      "title": "WNMU 080608 GM PV8310 METCERA",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6708
+    },
+    {
+      "size": "080608",
+      "option": "GM SH945 SANDHOG",
+      "price": 315,
+      "title": "WNMU 080608 GM SH945 SANDHOG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6018
+    },
+    {
+      "size": "080608",
+      "option": "GM STT10B",
+      "price": 308,
+      "title": "WNMU 080608 GM STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6080
+    },
+    {
+      "size": "080608",
+      "option": "GM STT10C",
+      "price": 315,
+      "title": "WNMU 080608 GM STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2495
+    },
+    {
+      "size": "080608",
+      "option": "GM STT10SG",
+      "price": 365,
+      "title": "WNMU 080608 GM STT10SG",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8111
+    },
+    {
+      "size": "080608",
+      "option": "GM STT90GB",
+      "price": 340,
+      "title": "WNMU 080608 GM STT90GB",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8196
+    },
+    {
+      "size": "080608",
+      "option": "GM STT90H",
+      "price": 350,
+      "title": "WNMU 080608 GM STT90H",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4187
+    },
+    {
+      "size": "080608",
+      "option": "M HS5120 HADSTO",
+      "price": 456,
+      "title": "WNMU 080608 M HS5120 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6083
+    },
+    {
+      "size": "080608",
+      "option": "M HS5130 HADSTO",
+      "price": 456,
+      "title": "WNMU 080608 M HS5130 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6084
+    }
+  ]
+}

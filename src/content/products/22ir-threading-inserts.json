@@ -1,0 +1,286 @@
+{
+  "name": "22IR Threading Inserts",
+  "category": "Threading",
+  "type": "Threading Inserts",
+  "photo": "/img/products/22ir-threading-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [
+    {
+      "category": "Turning",
+      "type": "Threading Inserts"
+    }
+  ],
+  "productId": 1072,
+  "variants": [
+    {
+      "size": "3.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": 560,
+      "title": "22IR 3.5ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5653
+    },
+    {
+      "size": "3.5 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22IR 350 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7207
+    },
+    {
+      "size": "3.5 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22IR 350 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8132
+    },
+    {
+      "size": "3.5 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 3.5 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9491
+    },
+    {
+      "size": "4 ACME",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 4 ACME LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9488
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 525,
+      "title": "22IR 4.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5654
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22IR 400 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8133
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22IR 400 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8134
+    },
+    {
+      "size": "4.0 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 4.0 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9489
+    },
+    {
+      "size": "4 TR",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 4TR LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9483
+    },
+    {
+      "size": "4.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "22IR 4.5ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5655
+    },
+    {
+      "size": "4.5 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22IR 450 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8135
+    },
+    {
+      "size": "4.5 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 4.5 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9500
+    },
+    {
+      "size": "5 ACME",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 5 ACME LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9484
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": 560,
+      "title": "22IR 5.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5656
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22IR 500 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7208
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22IR 500 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8136
+    },
+    {
+      "size": "5.0 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 5.0 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9485
+    },
+    {
+      "size": "5 TR",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 5TR LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9481
+    },
+    {
+      "size": "5.5 ISO",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "22IR 5.5ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5657
+    },
+    {
+      "size": "5.5 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 5.5 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9490
+    },
+    {
+      "size": "6 ACME",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 6 ACME LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9497
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "22IR 6.0ISO GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5658
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "HS5125 HADSTO",
+      "price": 539,
+      "title": "22IR 600 HS5125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7209
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "HS5225 HADSTO",
+      "price": 539,
+      "title": "22IR 600 HS5225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8139
+    },
+    {
+      "size": "6.0 ISO",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 6.0 ISO LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9486
+    },
+    {
+      "size": "6 TR",
+      "option": "LDA DESKAR",
+      "price": 385,
+      "title": "22IR 6TR LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9502
+    },
+    {
+      "size": "N",
+      "option": "55 LDA DESKAR",
+      "price": 385,
+      "title": "22IR N 55 LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9476
+    },
+    {
+      "size": "N",
+      "option": "60 LDA DESKAR",
+      "price": 385,
+      "title": "22IR N 60 LDA DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9477
+    },
+    {
+      "size": "N60",
+      "option": "GM3225 GESAC",
+      "price": null,
+      "title": "22IR N60 GM3225 GESAC",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5659
+    }
+  ]
+}

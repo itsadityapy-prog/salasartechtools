@@ -1,0 +1,326 @@
+{
+  "name": "Carbide Long (Jobber) Drill",
+  "category": "Drilling",
+  "type": "Carbide Drills",
+  "photo": "/img/products/carbide-long-jobber-drill/photo.jpg",
+  "description": "Solid carbide long (jobber) drills for deep, accurate holes on CNC machines. Size is shown as drill diameter × flute length × overall length, in mm.",
+  "alsoListedIn": [],
+  "productId": 1139,
+  "variants": [
+    {
+      "size": "1×16×46",
+      "option": "",
+      "price": 780,
+      "title": "Carbide Long (Jobber) Drill 1x16x46 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20001
+    },
+    {
+      "size": "2×24×49",
+      "option": "",
+      "price": 700,
+      "title": "Carbide Long (Jobber) Drill 2x24x49 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20002
+    },
+    {
+      "size": "2.2×27×53",
+      "option": "",
+      "price": 750,
+      "title": "Carbide Long (Jobber) Drill 2.2x27x53 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20003
+    },
+    {
+      "size": "2.5×30×57",
+      "option": "",
+      "price": 750,
+      "title": "Carbide Long (Jobber) Drill 2.5x30x57 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20004
+    },
+    {
+      "size": "3×33×61",
+      "option": "",
+      "price": 800,
+      "title": "Carbide Long (Jobber) Drill 3x33x61 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20005
+    },
+    {
+      "size": "3.2×36×65",
+      "option": "",
+      "price": 850,
+      "title": "Carbide Long (Jobber) Drill 3.2x36x65 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20006
+    },
+    {
+      "size": "3.3×36×65",
+      "option": "",
+      "price": 850,
+      "title": "Carbide Long (Jobber) Drill 3.3x36x65 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20007
+    },
+    {
+      "size": "3.5×39×70",
+      "option": "",
+      "price": 900,
+      "title": "Carbide Long (Jobber) Drill 3.5x39x70 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20008
+    },
+    {
+      "size": "3.8×43×75",
+      "option": "",
+      "price": 950,
+      "title": "Carbide Long (Jobber) Drill 3.8x43x75 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20009
+    },
+    {
+      "size": "4×43×75",
+      "option": "",
+      "price": 1150,
+      "title": "Carbide Long (Jobber) Drill 4x43x75 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20010
+    },
+    {
+      "size": "4.2×43×75",
+      "option": "",
+      "price": 1450,
+      "title": "Carbide Long (Jobber) Drill 4.2x43x75 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20011
+    },
+    {
+      "size": "4.5×47×80",
+      "option": "",
+      "price": 1550,
+      "title": "Carbide Long (Jobber) Drill 4.5x47x80 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20012
+    },
+    {
+      "size": "5×52×86",
+      "option": "",
+      "price": 1850,
+      "title": "Carbide Long (Jobber) Drill 5x52x86 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20013
+    },
+    {
+      "size": "5.1×52×86",
+      "option": "",
+      "price": 2150,
+      "title": "Carbide Long (Jobber) Drill 5.1x52x86 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20014
+    },
+    {
+      "size": "5.2×54×90",
+      "option": "",
+      "price": 2150,
+      "title": "Carbide Long (Jobber) Drill 5.2x54x90 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20015
+    },
+    {
+      "size": "5.5×57×93",
+      "option": "",
+      "price": 2250,
+      "title": "Carbide Long (Jobber) Drill 5.5x57x93 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20016
+    },
+    {
+      "size": "6×57×93",
+      "option": "",
+      "price": 2250,
+      "title": "Carbide Long (Jobber) Drill 6x57x93 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20017
+    },
+    {
+      "size": "6.2×63×101",
+      "option": "",
+      "price": 3100,
+      "title": "Carbide Long (Jobber) Drill 6.2x63x101 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20018
+    },
+    {
+      "size": "6.5×63×101",
+      "option": "",
+      "price": 3100,
+      "title": "Carbide Long (Jobber) Drill 6.5x63x101 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20019
+    },
+    {
+      "size": "6.8×69×109",
+      "option": "",
+      "price": 3150,
+      "title": "Carbide Long (Jobber) Drill 6.8x69x109 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20020
+    },
+    {
+      "size": "7×69×109",
+      "option": "",
+      "price": 3200,
+      "title": "Carbide Long (Jobber) Drill 7x69x109 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20021
+    },
+    {
+      "size": "7.5×69×109",
+      "option": "",
+      "price": 4100,
+      "title": "Carbide Long (Jobber) Drill 7.5x69x109 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20022
+    },
+    {
+      "size": "8×75×117",
+      "option": "",
+      "price": 4350,
+      "title": "Carbide Long (Jobber) Drill 8x75x117 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20023
+    },
+    {
+      "size": "8.5×75×117",
+      "option": "",
+      "price": 5350,
+      "title": "Carbide Long (Jobber) Drill 8.5x75x117 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20024
+    },
+    {
+      "size": "9×81×125",
+      "option": "",
+      "price": 5850,
+      "title": "Carbide Long (Jobber) Drill 9x81x125 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20025
+    },
+    {
+      "size": "9.5×81×125",
+      "option": "",
+      "price": 6850,
+      "title": "Carbide Long (Jobber) Drill 9.5x81x125 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20026
+    },
+    {
+      "size": "10×87×133",
+      "option": "",
+      "price": 7950,
+      "title": "Carbide Long (Jobber) Drill 10x87x133 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20027
+    },
+    {
+      "size": "10.2×87×133",
+      "option": "",
+      "price": 9250,
+      "title": "Carbide Long (Jobber) Drill 10.2x87x133 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20028
+    },
+    {
+      "size": "10.5×87×133",
+      "option": "",
+      "price": 9250,
+      "title": "Carbide Long (Jobber) Drill 10.5x87x133 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20029
+    },
+    {
+      "size": "11×94×142",
+      "option": "",
+      "price": 10250,
+      "title": "Carbide Long (Jobber) Drill 11x94x142 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20030
+    },
+    {
+      "size": "11.5×94×142",
+      "option": "",
+      "price": 11350,
+      "title": "Carbide Long (Jobber) Drill 11.5x94x142 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20031
+    },
+    {
+      "size": "12×101×151",
+      "option": "",
+      "price": 13450,
+      "title": "Carbide Long (Jobber) Drill 12x101x151 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20032
+    },
+    {
+      "size": "12.5×101×151",
+      "option": "",
+      "price": 18550,
+      "title": "Carbide Long (Jobber) Drill 12.5x101x151 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20033
+    },
+    {
+      "size": "13×110×160",
+      "option": "",
+      "price": 18850,
+      "title": "Carbide Long (Jobber) Drill 13x110x160 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20034
+    },
+    {
+      "size": "14×120×165",
+      "option": "",
+      "price": 19250,
+      "title": "Carbide Long (Jobber) Drill 14x120x165 mm",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 20035
+    }
+  ]
+}

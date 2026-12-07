@@ -1,0 +1,146 @@
+{
+  "name": "Carbide Reamers (H7)",
+  "category": "Drilling",
+  "type": "Reamers",
+  "photo": "/img/products/carbide-reamers-h7/photo.jpg",
+  "description": "Drills and reamers for accurate, high-feed holes on CNC machines.",
+  "alsoListedIn": [],
+  "productId": 1143,
+  "variants": [
+    {
+      "size": "3 mm H7",
+      "option": "Long",
+      "price": 630,
+      "title": "Carbide Reamer Long 3H7*D3*60L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9305
+    },
+    {
+      "size": "3 mm H7",
+      "option": "Short",
+      "price": 378,
+      "title": "Carbide Reamer Short 3H7*D3*50*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9312
+    },
+    {
+      "size": "4 mm H7",
+      "option": "Long",
+      "price": 700,
+      "title": "Carbide Reamer Long 4H7*D4*75L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9306
+    },
+    {
+      "size": "4 mm H7",
+      "option": "Short",
+      "price": 462,
+      "title": "Carbide Reamer Short 4H7*D4*50*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9313
+    },
+    {
+      "size": "5 mm H7",
+      "option": "Long",
+      "price": 980,
+      "title": "Carbide Reamer Long 5H7*D5*85L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9307
+    },
+    {
+      "size": "5 mm H7",
+      "option": "Short",
+      "price": 616,
+      "title": "Carbide Reamer Short 5H7*D5*50*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9314
+    },
+    {
+      "size": "6 mm H7",
+      "option": "Long",
+      "price": 1190,
+      "title": "Carbide Reamer Long 6H7*D6*90L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9308
+    },
+    {
+      "size": "6 mm H7",
+      "option": "Short",
+      "price": 812,
+      "title": "Carbide Reamer Short 6H7*D6*60*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9315
+    },
+    {
+      "size": "8 mm H7",
+      "option": "Long",
+      "price": 1680,
+      "title": "Carbide Reamer Long 8H7*D8*110L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9309
+    },
+    {
+      "size": "8 mm H7",
+      "option": "Short",
+      "price": 1400,
+      "title": "Carbide Reamer Short 8H7*D8*70*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9316
+    },
+    {
+      "size": "10 mm H7",
+      "option": "Long",
+      "price": 3150,
+      "title": "Carbide Reamer Long 10H7*D10*130L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9310
+    },
+    {
+      "size": "10 mm H7",
+      "option": "Short",
+      "price": 2240,
+      "title": "Carbide Reamer Short 10H7*D10*75*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9317
+    },
+    {
+      "size": "12 mm H7",
+      "option": "Long",
+      "price": 3920,
+      "title": "Carbide Reamer Long 12H7*D12*150L*6F Uncoated",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9311
+    },
+    {
+      "size": "12 mm H7",
+      "option": "Short",
+      "price": 2940,
+      "title": "Carbide Reamer Short 12H7*12*80*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9318
+    },
+    {
+      "size": "16 mm H7",
+      "option": "Short",
+      "price": 5880,
+      "title": "Carbide Reamer Short 16H7*D16*100*6F Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9319
+    }
+  ]
+}

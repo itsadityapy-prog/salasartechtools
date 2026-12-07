@@ -1,0 +1,128 @@
+{
+  "name": "MRMN Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/mrmn-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1021,
+  "variants": [
+    {
+      "size": "200",
+      "option": "M BPG20B CDBP",
+      "price": 115,
+      "title": "MRMN 200 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1614
+    },
+    {
+      "size": "200",
+      "option": "M HS7225 HADSTO",
+      "price": 213,
+      "title": "MRMN 200 M HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8210
+    },
+    {
+      "size": "200",
+      "option": "STT01",
+      "price": null,
+      "title": "MRMN 200 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2062
+    },
+    {
+      "size": "300",
+      "option": "M BPG20B CDBP",
+      "price": 179,
+      "title": "MRMN 300 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1615
+    },
+    {
+      "size": "300",
+      "option": "M HS7225 HADSTO",
+      "price": 213,
+      "title": "MRMN 300 M HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8211
+    },
+    {
+      "size": "300",
+      "option": "STT01",
+      "price": null,
+      "title": "MRMN 300 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2063
+    },
+    {
+      "size": "400",
+      "option": "M BPG20B CDBP",
+      "price": 252,
+      "title": "MRMN 400 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1616
+    },
+    {
+      "size": "400",
+      "option": "STT01",
+      "price": null,
+      "title": "MRMN 400 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2064
+    },
+    {
+      "size": "400",
+      "option": "STT70C",
+      "price": null,
+      "title": "MRMN 400 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7888
+    },
+    {
+      "size": "500",
+      "option": "M BPG20B CDBP",
+      "price": 364,
+      "title": "MRMN 500 M BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5698
+    },
+    {
+      "size": "500",
+      "option": "M STT70G",
+      "price": 220,
+      "title": "MRMN 500 M STT70G",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8202
+    },
+    {
+      "size": "500",
+      "option": "STT01",
+      "price": null,
+      "title": "MRMN 500 STT01",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2065
+    },
+    {
+      "size": "500",
+      "option": "STT70C",
+      "price": 260,
+      "title": "MRMN 500 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7889
+    }
+  ]
+}

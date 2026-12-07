@@ -1,0 +1,56 @@
+{
+  "name": "ONMU Milling Inserts",
+  "category": "Milling",
+  "type": "Milling Inserts",
+  "photo": "/img/products/onmu-milling-inserts/photo.jpg",
+  "description": "Indexable milling inserts for face, shoulder and high-feed milling.",
+  "alsoListedIn": [],
+  "productId": 1060,
+  "variants": [
+    {
+      "size": "050505",
+      "option": "LF6018 DESKAR",
+      "price": 225,
+      "title": "ONMU 050505 LF6018 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9616
+    },
+    {
+      "size": "050505",
+      "option": "LF6118 DESKAR",
+      "price": 225,
+      "title": "ONMU 050505 LF6118 DESKAR",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9615
+    },
+    {
+      "size": "080608",
+      "option": "STT10B",
+      "price": 700,
+      "title": "ONMU 080608 STT10B",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2498
+    },
+    {
+      "size": "080608",
+      "option": "STT10C",
+      "price": 700,
+      "title": "ONMU 080608 STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2497
+    },
+    {
+      "size": "080608",
+      "option": "YG602",
+      "price": 780,
+      "title": "ONMU 080608 YG602",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8275
+    }
+  ]
+}

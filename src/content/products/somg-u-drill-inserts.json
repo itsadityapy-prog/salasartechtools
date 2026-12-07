@@ -1,0 +1,20 @@
+{
+  "name": "SOMG U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/somg-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1114,
+  "variants": [
+    {
+      "size": "040202",
+      "option": "TG LF6018 DESKAR (Black)",
+      "price": 106,
+      "title": "SOMG 040202 TG LF6018 DESKAR (Black)",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8711
+    }
+  ]
+}

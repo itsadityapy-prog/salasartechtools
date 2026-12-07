@@ -1,0 +1,20 @@
+{
+  "name": "DCMW CBN Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/dcmw-cbn-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1085,
+  "variants": [
+    {
+      "size": "070204",
+      "option": "",
+      "price": 787,
+      "title": "CBN DCMW 070204",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5939
+    }
+  ]
+}

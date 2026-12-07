@@ -1,0 +1,47 @@
+{
+  "name": "TPGH PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tpgh-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1049,
+  "variants": [
+    {
+      "size": "080204",
+      "option": "",
+      "price": 392,
+      "title": "PCD TPGH 080204",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6442
+    },
+    {
+      "size": "090204",
+      "option": "",
+      "price": 392,
+      "title": "PCD TPGH 090204",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6443
+    },
+    {
+      "size": "110304",
+      "option": "",
+      "price": 392,
+      "title": "PCD TPGH 110304",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6441
+    },
+    {
+      "size": "16T308",
+      "option": "",
+      "price": 392,
+      "title": "PCD TPGH 16T308",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2116
+    }
+  ]
+}

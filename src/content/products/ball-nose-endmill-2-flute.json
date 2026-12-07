@@ -1,0 +1,443 @@
+{
+  "name": "Ball Nose Endmill – 2 Flute",
+  "category": "Milling",
+  "type": "Ball Nose Endmills",
+  "photo": "/img/products/ball-nose-endmill-2-flute/photo.jpg",
+  "description": "Solid carbide cutters for 3D profiling, mould & die finishing and heavy stock removal.",
+  "alsoListedIn": [],
+  "productId": 1006,
+  "variants": [
+    {
+      "size": "R0.15×50L×d4",
+      "option": "55 HRC",
+      "price": 370.5,
+      "title": "Carbide Ball Nose Endmill 2 Flute R0.15*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R0.15*50L*FL1*d4*2F 55HRC Copper Standard",
+      "variantId": 4461
+    },
+    {
+      "size": "R0.25×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R0.25*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R0.25*50L*d4*2F 55HRC Copper Standard",
+      "variantId": 4381
+    },
+    {
+      "size": "R0.5×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R0.5*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R0.5*50L*FL7*d4*2F 55HRC Copper Standard",
+      "variantId": 1070
+    },
+    {
+      "size": "R0.75×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R0.75*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R0.75*50L*FL9*d4*2F 55HRC Copper Standard",
+      "variantId": 1071
+    },
+    {
+      "size": "R1×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R1*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R1*50L*FL9*d4*2F 55HRC Copper Standard",
+      "variantId": 1072
+    },
+    {
+      "size": "R1.25×50L×d4",
+      "option": "55 HRC · Premium black",
+      "price": 198,
+      "title": "Carbide Ball Nose Endmill 2 Flute R1.25*50L*d4 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R1.25*50L*FL5*d4*2F 55HRC Black Premium",
+      "variantId": 4063
+    },
+    {
+      "size": "R1.25×50L×d4",
+      "option": "55 HRC · Standard",
+      "price": 370.5,
+      "title": "Carbide Ball Nose Endmill 2 Flute R1.25*50L*d4 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R1.25*50L*FL12*d4*2F 55HRC Copper Standard",
+      "variantId": 1073
+    },
+    {
+      "size": "R1.5×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R1.5*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R1.5*50L*FL9*d4*2F 55HRC Copper Standard\nCarbide Ball Nose Endmill 2 Flute R1.5*50L*d4 55 HRC\nCarbide Ballnose R1.5*50L*FL23*d4*2F 55HRC Copper Standard",
+      "variantId": 1074
+    },
+    {
+      "size": "R1.5×75L×d4",
+      "option": "55 HRC",
+      "price": 494,
+      "title": "Carbide Ball Nose Endmill 2 Flute R1.5*75L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R1.5*75L*FL16*d4*2F 55HRC Copper Standard",
+      "variantId": 1075
+    },
+    {
+      "size": "R1.5×100L×d4",
+      "option": "55 HRC",
+      "price": 676,
+      "title": "Carbide Ball Nose Endmill 2 Flute R1.5*100L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R1.5*100L*FL15*d4*2F 55HRC Copper Standard",
+      "variantId": 1076
+    },
+    {
+      "size": "R2×50L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2*50L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2*50L*FL12*d4*2F 55HRC Copper Standard",
+      "variantId": 1077
+    },
+    {
+      "size": "R2×50L×d6",
+      "option": "55 HRC",
+      "price": 523,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2*50L*16*d6*2F 55HRC UNCOATED (6mm shank)",
+      "variantId": 5761
+    },
+    {
+      "size": "R2×75L×d4",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2*75L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2*75L*FL18*d4*2F 55HRC Copper Standard",
+      "variantId": 1078
+    },
+    {
+      "size": "R2×100L×d4",
+      "option": "55 HRC",
+      "price": 728,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2*100L*d4 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2*100L*FL24*d4*2F 55HRC Copper Standard",
+      "variantId": 1079
+    },
+    {
+      "size": "R2.5×50L×d5",
+      "option": "55 HRC",
+      "price": 650,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2.5*50L*d5 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2.5*50L*FL15*d5*2F 55HRC Copper Standard",
+      "variantId": 1080
+    },
+    {
+      "size": "R2.5×50L×d6",
+      "option": "55 HRC · 6 mm shank",
+      "price": 523,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2.5*50L*d6 55 HRC (6 mm shank)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2.5*50L*d6*2F 55HRC BLACK (6mm shank)",
+      "variantId": 4163
+    },
+    {
+      "size": "R2.5×50L×d6",
+      "option": "55 HRC · Premium black",
+      "price": 270,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2.5*50L*d6 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2.5*50L*FL10*d6*2F 55HRC Black Premium",
+      "variantId": 7054
+    },
+    {
+      "size": "R2.5×75L×d5",
+      "option": "55 HRC",
+      "price": 923,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2.5*75L*d5 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2.5*75L*FL24*d5*2F 55HRC Copper Standard",
+      "variantId": 1081
+    },
+    {
+      "size": "R2.5×100L×d5",
+      "option": "55 HRC",
+      "price": 1300,
+      "title": "Carbide Ball Nose Endmill 2 Flute R2.5*100L*d5 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R2.5*100L*FL19*d5*2F 55HRC Copper Standard",
+      "variantId": 1082
+    },
+    {
+      "size": "R3×50L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R3*50L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R3*50L*FL20*d6*2F 55HRC Copper Standard",
+      "variantId": 1083
+    },
+    {
+      "size": "R3×75L×d6",
+      "option": "55 HRC",
+      "price": 1027,
+      "title": "Carbide Ball Nose Endmill 2 Flute R3*75L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R3*75L*FL29*d6*2F 55HRC Copper Standard",
+      "variantId": 1084
+    },
+    {
+      "size": "R3×100L×d6",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R3*100L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R3*100L*d6*2F 55HRC Copper Standard",
+      "variantId": 1085
+    },
+    {
+      "size": "R3×150L×d6",
+      "option": "55 HRC",
+      "price": 1950,
+      "title": "Carbide Ball Nose Endmill 2 Flute R3*150L*d6 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R3*150L*FL50*d6*2F 55HRC Copper Standard",
+      "variantId": 1086
+    },
+    {
+      "size": "R4×60L×d8",
+      "option": "55 HRC",
+      "price": 720,
+      "title": "Carbide Ball Nose Endmill 2 Flute R4*60L*d8 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R4*60L*FL16*d8*2F 55HRC Black Premium\nCarbide Ball Nose Endmill 2 Flute R4*60L*d8 55 HRC\nCarbide Ballnose R4*60L*FL29*d8*2F 55HRC Copper Standard",
+      "variantId": 4077
+    },
+    {
+      "size": "R4×60L×d8",
+      "option": "65 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R4*60L*d8 65 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R4*60L*FL22*d8*2F 65HRC Blue Standard",
+      "variantId": 7071
+    },
+    {
+      "size": "R4×75L×d8",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R4*75L*d8 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R4*75L*FL39*d8*2F 55HRC Copper Standard",
+      "variantId": 1088
+    },
+    {
+      "size": "R4×100L×d8",
+      "option": "55 HRC",
+      "price": 2275,
+      "title": "Carbide Ball Nose Endmill 2 Flute R4*100L*d8 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R4*100L*FL43*d8*2F 55HRC Copper Standard",
+      "variantId": 1089
+    },
+    {
+      "size": "R4×150L×d8",
+      "option": "55 HRC",
+      "price": 3445,
+      "title": "Carbide Ball Nose Endmill 2 Flute R4*150L*d8 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R4*150L*FL58*d8*2F 55HRC Copper Standard",
+      "variantId": 1090
+    },
+    {
+      "size": "R5×75L×d10",
+      "option": "55 HRC · Premium black",
+      "price": 1440,
+      "title": "Carbide Ball Nose Endmill 2 Flute R5*75L*d10 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R5*75L*FL20*d10*2F 55HRC Black Premium",
+      "variantId": 4081
+    },
+    {
+      "size": "R5×75L×d10",
+      "option": "55 HRC · Standard",
+      "price": 2600,
+      "title": "Carbide Ball Nose Endmill 2 Flute R5*75L*d10 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R5*75L*FL33*d10*2F 55HRC Copper Standard",
+      "variantId": 1091
+    },
+    {
+      "size": "R5×100L×d10",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R5*100L*d10 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R5*100L*FL48*d10*2F 55HRC Copper Standard",
+      "variantId": 1092
+    },
+    {
+      "size": "R5×150L×d10",
+      "option": "55 HRC",
+      "price": 5330,
+      "title": "Carbide Ball Nose Endmill 2 Flute R5*150L*d10 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R5*150L*FL69*d10*2F 55HRC Copper Standard",
+      "variantId": 1093
+    },
+    {
+      "size": "R6×75L×d12",
+      "option": "55 HRC · Premium black",
+      "price": 1980,
+      "title": "Carbide Ball Nose Endmill 2 Flute R6*75L*d12 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R6*75L*FL24*d12*2F 55HRC Black Premium",
+      "variantId": 4084
+    },
+    {
+      "size": "R6×75L×d12",
+      "option": "55 HRC · Standard",
+      "price": 3575,
+      "title": "Carbide Ball Nose Endmill 2 Flute R6*75L*d12 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R6*75L*FL41*d12*2F 55HRC Copper Standard",
+      "variantId": 1094
+    },
+    {
+      "size": "R6×100L×d12",
+      "option": "55 HRC · Premium black",
+      "price": 2700,
+      "title": "Carbide Ball Nose Endmill 2 Flute R6*100L*d12 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R6*100L*FL22*d12*2F 55HRC Black Premium",
+      "variantId": 4085
+    },
+    {
+      "size": "R6×100L×d12",
+      "option": "55 HRC · Standard",
+      "price": 4875,
+      "title": "Carbide Ball Nose Endmill 2 Flute R6*100L*d12 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R6*100L*FL60*d12*2F 55HRC Copper Standard",
+      "variantId": 1095
+    },
+    {
+      "size": "R6×150L×d12",
+      "option": "55 HRC · Premium black",
+      "price": 4320,
+      "title": "Carbide Ball Nose Endmill 2 Flute R6*150L*d12 55 HRC (Premium black)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R6*150L*FL24*d12*2F 55HRC Black Premium",
+      "variantId": 7053
+    },
+    {
+      "size": "R6×150L×d12",
+      "option": "55 HRC · Standard",
+      "price": 7410,
+      "title": "Carbide Ball Nose Endmill 2 Flute R6*150L*d12 55 HRC (Standard)",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R6*150L*FL69*d12*2F 55HRC Copper Standard",
+      "variantId": 1096
+    },
+    {
+      "size": "R7×80L×d14",
+      "option": "55 HRC",
+      "price": 3239,
+      "title": "Carbide Ball Nose Endmill 2 Flute R7*80L*d14 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R7*80L*FL47*d14*2F 55HRC Copper Standard",
+      "variantId": 1097
+    },
+    {
+      "size": "R7×100L×d14",
+      "option": "55 HRC",
+      "price": 4296,
+      "title": "Carbide Ball Nose Endmill 2 Flute R7*100L*d14 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R7*100L*FL56*d14*2F 55HRC Copper Standard",
+      "variantId": 1098
+    },
+    {
+      "size": "R7×150L×d14",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R7*150L*d14 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R7*150L*d14*2F 55HRC Copper Standard",
+      "variantId": 1099
+    },
+    {
+      "size": "R8×100L×d16",
+      "option": "55 HRC",
+      "price": 8580,
+      "title": "Carbide Ball Nose Endmill 2 Flute R8*100L*d16 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R8*100L*FL59*d16*2F 55HRC Copper Standard",
+      "variantId": 1100
+    },
+    {
+      "size": "R8×150L×d16",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R8*150L*d16 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R8*150L*d16*2F 55HRC Copper Standard",
+      "variantId": 1101
+    },
+    {
+      "size": "R9×100L×d18",
+      "option": "55 HRC",
+      "price": 6106,
+      "title": "Carbide Ball Nose Endmill 2 Flute R9*100L*d18 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R9*100L*FL49*d18*2F 55HRC Copper Standard",
+      "variantId": 1102
+    },
+    {
+      "size": "R9×150L×d18",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R9*150L*d18 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R9*150L*d18*2F 55HRC Copper Standard",
+      "variantId": 1103
+    },
+    {
+      "size": "R10×100L×d20",
+      "option": "55 HRC",
+      "price": 11960,
+      "title": "Carbide Ball Nose Endmill 2 Flute R10*100L*d20 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R10*100L*FL58*d20*2F 55HRC Copper Standard",
+      "variantId": 1104
+    },
+    {
+      "size": "R10×150L×d20",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R10*150L*d20 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R10*150L*d20*2F 55HRC Copper Standard",
+      "variantId": 1105
+    },
+    {
+      "size": "R12.5×100L×d25",
+      "option": "55 HRC",
+      "price": null,
+      "title": "Carbide Ball Nose Endmill 2 Flute R12.5*100L*d25 55 HRC",
+      "isNew": false,
+      "oldTitles": "Carbide Ballnose R12.5*100L*d25*2F 55HRC Copper Standard",
+      "variantId": 2809
+    }
+  ]
+}

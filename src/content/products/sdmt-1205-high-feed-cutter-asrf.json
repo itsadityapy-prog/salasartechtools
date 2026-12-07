@@ -1,0 +1,47 @@
+{
+  "name": "SDMT 1205 High Feed Cutter ASRF",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/sdmt-1205-high-feed-cutter-asrf/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1127,
+  "variants": [
+    {
+      "size": "D50-22-4T",
+      "option": "",
+      "price": 1221,
+      "title": "SDMT 1205 High Feed Cutter ASRF D50-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 6693
+    },
+    {
+      "size": "D63-22-4T",
+      "option": "",
+      "price": 1414,
+      "title": "SDMT 1205 High Feed Cutter ASRF D63-22-4T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 5840
+    },
+    {
+      "size": "D80-27-5T",
+      "option": "",
+      "price": 2919,
+      "title": "SDMT 1205 High Feed Cutter ASRF D80-27-5T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 913
+    },
+    {
+      "size": "D80-27-6T",
+      "option": "",
+      "price": null,
+      "title": "SDMT 1205 High Feed Cutter ASRF D80-27-6T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8055
+    }
+  ]
+}

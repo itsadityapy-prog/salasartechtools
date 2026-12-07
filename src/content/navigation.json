@@ -1,0 +1,72 @@
+{
+  "categories": [
+    {
+      "name": "Milling",
+      "description": "Endmills, ball nose, milling inserts, cutters",
+      "image": "/img/categories/milling.jpg",
+      "types": [
+        "Endmills",
+        "Ball Nose Endmills",
+        "Long Neck & Corner Radius",
+        "Milling Inserts",
+        "Face Mill Cutters",
+        "Boring Tools"
+      ]
+    },
+    {
+      "name": "Drilling",
+      "description": "Carbide drills, U-drills, reamers",
+      "image": "/img/categories/drilling.jpg",
+      "types": [
+        "Carbide Drills",
+        "U-Drills",
+        "U-Drill Inserts",
+        "Reamers"
+      ]
+    },
+    {
+      "name": "Tool Holding",
+      "description": "ER collets, pull studs",
+      "image": "/img/categories/tool-holding.jpg",
+      "types": [
+        "ER Collets",
+        "Pull Studs"
+      ]
+    },
+    {
+      "name": "Turning",
+      "description": "Lathe inserts, grooving, boring",
+      "image": "/img/categories/turning.jpg",
+      "types": [
+        "Turning Inserts",
+        "Grooving & Parting Inserts",
+        "Threading Inserts",
+        "CBN, PCD & Cermet Inserts",
+        "Boring Tools",
+        "Lathe Accessories"
+      ]
+    },
+    {
+      "name": "Threading",
+      "description": "Threading inserts, taps, thread mills",
+      "image": "/img/categories/threading.jpg",
+      "types": [
+        "Threading Inserts",
+        "Taps",
+        "Thread Mills"
+      ]
+    },
+    {
+      "name": "Spares & Accessories",
+      "description": "Torx screws & keys, shims, edge finders",
+      "image": "/img/categories/spares-and-accessories.jpg",
+      "types": [
+        "Torx Screws",
+        "Torx Keys",
+        "Shims, Pins & Clamps",
+        "Edge Finders",
+        "Saw Blades"
+      ]
+    }
+  ]
+}

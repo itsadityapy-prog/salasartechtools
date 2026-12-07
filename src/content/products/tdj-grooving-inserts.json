@@ -1,0 +1,74 @@
+{
+  "name": "TDJ Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/tdj-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1018,
+  "variants": [
+    {
+      "size": "TDJ2",
+      "option": "BPG20B CDBP",
+      "price": 154,
+      "title": "TDJ2 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1601
+    },
+    {
+      "size": "TDJ2",
+      "option": "CP9030 CRM",
+      "price": 182,
+      "title": "TDJ2 CP9030 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9125
+    },
+    {
+      "size": "TDJ3",
+      "option": "BPG20B CDBP",
+      "price": 175,
+      "title": "TDJ3 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1602
+    },
+    {
+      "size": "TDJ3",
+      "option": "CP9030 CRM",
+      "price": 203,
+      "title": "TDJ3 CP9030 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9126
+    },
+    {
+      "size": "TDJ4",
+      "option": "BPG20B CDBP",
+      "price": 221,
+      "title": "TDJ4 BPG20B CDBP",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 1603
+    },
+    {
+      "size": "TDJ4",
+      "option": "CP2630TN CRM",
+      "price": 217,
+      "title": "TDJ4 CP2630TN CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7276
+    },
+    {
+      "size": "TDJ4",
+      "option": "CP9030 CRM",
+      "price": 217,
+      "title": "TDJ4 CP9030 CRM",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9127
+    }
+  ]
+}

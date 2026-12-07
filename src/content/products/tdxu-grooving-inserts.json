@@ -1,0 +1,47 @@
+{
+  "name": "TDXU Grooving Inserts",
+  "category": "Turning",
+  "type": "Grooving & Parting Inserts",
+  "photo": "/img/products/tdxu-grooving-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1100,
+  "variants": [
+    {
+      "size": "3E",
+      "option": "0.3 HS7125 HADSTO",
+      "price": 262,
+      "title": "TDXU 3E 0.3 HS7125 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7249
+    },
+    {
+      "size": "3E",
+      "option": "0.3 HS7225 HADSTO",
+      "price": 262,
+      "title": "TDXU 3E 0.3 HS7225 HADSTO",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7250
+    },
+    {
+      "size": "4",
+      "option": "STT70C",
+      "price": null,
+      "title": "TDXU 4 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7894
+    },
+    {
+      "size": "5",
+      "option": "STT70C",
+      "price": null,
+      "title": "TDXU 5 STT70C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7895
+    }
+  ]
+}

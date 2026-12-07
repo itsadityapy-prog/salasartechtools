@@ -1,0 +1,128 @@
+{
+  "name": "APMT 1135 Face Milling Cutter BAP 300R",
+  "category": "Milling",
+  "type": "Face Mill Cutters",
+  "photo": "/img/products/apmt-1135-face-milling-cutter-bap-300r/photo.jpg",
+  "description": "Indexable milling cutters and holders. Pair them with the matching inserts from our insert range.",
+  "alsoListedIn": [],
+  "productId": 1130,
+  "variants": [
+    {
+      "size": "C10-10-100-1T",
+      "option": "",
+      "price": 405,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C10-10-100-1T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7835
+    },
+    {
+      "size": "C12-12-130-1T",
+      "option": "",
+      "price": null,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C12-12-130-1T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7836
+    },
+    {
+      "size": "C14-14-150-2T",
+      "option": "",
+      "price": 826,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C14-14-150-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7837
+    },
+    {
+      "size": "C16-16-150-2T",
+      "option": "",
+      "price": 496,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C16-16-150-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7838
+    },
+    {
+      "size": "C16-16-200-2T",
+      "option": "",
+      "price": 546,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C16-16-200-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7839
+    },
+    {
+      "size": "C20-20-150-2T",
+      "option": "",
+      "price": 716,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C20-20-150-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7840
+    },
+    {
+      "size": "C20-20-160-2T",
+      "option": "",
+      "price": 534,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C20-20-160-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8113
+    },
+    {
+      "size": "C20-20-200-2T",
+      "option": "",
+      "price": 770,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C20-20-200-2T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7841
+    },
+    {
+      "size": "C25-25-150-3T",
+      "option": "",
+      "price": 1011,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C25-25-150-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7842
+    },
+    {
+      "size": "C25-25-160-3T",
+      "option": "",
+      "price": 1011,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C25-25-160-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8112
+    },
+    {
+      "size": "C25-25-160-3T Black",
+      "option": "",
+      "price": 1011,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C25-25-160-3T Black",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8122
+    },
+    {
+      "size": "C25-25-200-3T",
+      "option": "",
+      "price": 1155,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C25-25-200-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7843
+    },
+    {
+      "size": "C25-25-250-3T",
+      "option": "",
+      "price": 1879,
+      "title": "APMT 1135 Face Milling Cutter BAP 300R C25-25-250-3T",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7844
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "name": "Boring Heads",
+  "category": "Turning",
+  "type": "Boring Tools",
+  "photo": "/img/products/boring-heads/photo.jpg",
+  "description": "Boring heads, boring bars and setting accessories for precise bores.",
+  "alsoListedIn": [
+    {
+      "category": "Milling",
+      "type": "Boring Tools"
+    }
+  ],
+  "productId": 1121,
+  "variants": [
+    {
+      "size": "BORING HEAD CKB1 EWN2036-32.5",
+      "option": "",
+      "price": null,
+      "title": "BORING HEAD CKB1 EWN2036-32.5 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4083
+    },
+    {
+      "size": "BORING HEAD CKB1 TWN2026-35",
+      "option": "",
+      "price": 2232,
+      "title": "BORING HEAD CKB1 TWN2026-35 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4060
+    },
+    {
+      "size": "BORING HEAD CKB2 EWN2547-35.5",
+      "option": "",
+      "price": null,
+      "title": "BORING HEAD CKB2 EWN2547-35.5 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2965
+    },
+    {
+      "size": "BORING HEAD CKB2 TWN2533-38",
+      "option": "",
+      "price": 2316,
+      "title": "BORING HEAD CKB2 TWN2533-38 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4159
+    },
+    {
+      "size": "BORING HEAD CKB3 EWN3260-40",
+      "option": "",
+      "price": 4700,
+      "title": "BORING HEAD CKB3 EWN3260-40 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2691
+    },
+    {
+      "size": "BORING HEAD CKB3 TWN3242-43",
+      "option": "",
+      "price": 2620,
+      "title": "BORING HEAD CKB3 TWN3242-43 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4429
+    },
+    {
+      "size": "BORING HEAD CKB4 EWN4174-47",
+      "option": "",
+      "price": 5004,
+      "title": "BORING HEAD CKB4 EWN4174-47 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2832
+    },
+    {
+      "size": "BORING HEAD CKB4 TWN4154-50",
+      "option": "",
+      "price": 3008,
+      "title": "BORING HEAD CKB4 TWN4154-50 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4061
+    },
+    {
+      "size": "BORING HEAD CKB5 EWN5395-57",
+      "option": "",
+      "price": 5808,
+      "title": "BORING HEAD CKB5 EWN5395-57 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4086
+    },
+    {
+      "size": "BORING HEAD CKB5 TWN5372-60",
+      "option": "",
+      "price": 3896,
+      "title": "BORING HEAD CKB5 TWN5372-60 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7193
+    },
+    {
+      "size": "BORING HEAD CKB6 EWN68150-71",
+      "option": "",
+      "price": null,
+      "title": "BORING HEAD CKB6 EWN68150-71 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2968
+    },
+    {
+      "size": "BORING HEAD CKB6 EWN100203-71",
+      "option": "",
+      "price": 8608,
+      "title": "BORING HEAD CKB6 EWN100203-71 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4088
+    },
+    {
+      "size": "BORING HEAD CKB6 TWN5372-60",
+      "option": "",
+      "price": null,
+      "title": "BORING HEAD CKB6 TWN5372-60 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4082
+    },
+    {
+      "size": "BORING HEAD CKB6 TWN6890-75",
+      "option": "",
+      "price": 5366,
+      "title": "BORING HEAD CKB6 TWN6890-75 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2943
+    },
+    {
+      "size": "BORING HEAD CKB6 TWN9120-75",
+      "option": "",
+      "price": null,
+      "title": "BORING HEAD CKB6 TWN9120-75 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2964
+    },
+    {
+      "size": "BORING HEAD CKB6 TWN89120-75",
+      "option": "",
+      "price": 5366,
+      "title": "BORING HEAD CKB6 TWN89120-75 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7831
+    },
+    {
+      "size": "BORING HEAD CKB6 TWN115150-75",
+      "option": "",
+      "price": 7694,
+      "title": "BORING HEAD CKB6 TWN115150-75 ACCkee",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 4089
+    },
+    {
+      "size": "Boring Cutter ENH1-1 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH1-1 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7985
+    },
+    {
+      "size": "Boring Cutter ENH1-2 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH1-2 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7975
+    },
+    {
+      "size": "Boring Cutter ENH1-3 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH1-3 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7976
+    },
+    {
+      "size": "Boring Cutter ENH2-1 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH2-1 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7977
+    },
+    {
+      "size": "Boring Cutter ENH2-2 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH2-2 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7990
+    },
+    {
+      "size": "Boring Cutter ENH2-3 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH2-3 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7978
+    },
+    {
+      "size": "Boring Cutter ENH3-1 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH3-1 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7979
+    },
+    {
+      "size": "Boring Cutter ENH3-2 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH3-2 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7993
+    },
+    {
+      "size": "Boring Cutter ENH3-3 TP08 VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Cutter ENH3-3 TP08 ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7994
+    },
+    {
+      "size": "Boring Head CDH-D151-211-84L VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Head CDH-D151-211-84L ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7980
+    },
+    {
+      "size": "Boring Head CDH-D210-290-84L VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Head CDH-D210-290-84L ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7981
+    },
+    {
+      "size": "Boring Head CDH-D290-370-84L VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Head CDH-D290-370-84L ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7982
+    },
+    {
+      "size": "Boring Head CDH-D370-450-84L VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Head CDH-D370-450-84L ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7983
+    },
+    {
+      "size": "Boring Head CDH-D450-550-84L-AL VPNNBD",
+      "option": "",
+      "price": null,
+      "title": "Boring Head CDH-D450-550-84L-AL ACCkee VPNNBD",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 7984
+    }
+  ]
+}

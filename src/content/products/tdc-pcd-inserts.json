@@ -1,0 +1,20 @@
+{
+  "name": "TDC PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/tdc-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1055,
+  "variants": [
+    {
+      "size": "—",
+      "option": "",
+      "price": 392,
+      "title": "PCD TDC3",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2133
+    }
+  ]
+}

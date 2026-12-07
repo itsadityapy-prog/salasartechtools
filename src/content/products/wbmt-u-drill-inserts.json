@@ -1,0 +1,20 @@
+{
+  "name": "WBMT U-Drill Inserts",
+  "category": "Drilling",
+  "type": "U-Drill Inserts",
+  "photo": "/img/products/wbmt-u-drill-inserts/photo.jpg",
+  "description": "Indexable inserts and tooling for drilling, grooving and threading.",
+  "alsoListedIn": [],
+  "productId": 1103,
+  "variants": [
+    {
+      "size": "060104",
+      "option": "L STT10C",
+      "price": 92,
+      "title": "WBMT 060104L STT10C",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 8033
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "16ER PCD Inserts",
+  "category": "Turning",
+  "type": "CBN, PCD & Cermet Inserts",
+  "photo": "/img/products/16er-pcd-inserts/photo.jpg",
+  "description": "Indexable inserts for turning, facing and profiling on CNC lathes, in grades for steel, stainless and cast iron.",
+  "alsoListedIn": [],
+  "productId": 1053,
+  "variants": [
+    {
+      "size": "AG60",
+      "option": "",
+      "price": 392,
+      "title": "PCD 16ER AG60",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 2127
+    }
+  ]
+}

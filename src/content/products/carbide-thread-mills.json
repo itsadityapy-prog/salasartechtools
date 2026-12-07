@@ -1,0 +1,56 @@
+{
+  "name": "Carbide Thread Mills",
+  "category": "Threading",
+  "type": "Thread Mills",
+  "photo": "/img/products/carbide-thread-mills/photo.jpg",
+  "description": "Solid carbide endmills for slotting, side milling and profiling on CNC machining centres.",
+  "alsoListedIn": [],
+  "productId": 1145,
+  "variants": [
+    {
+      "size": "M5×0.8",
+      "option": "",
+      "price": 1680,
+      "title": "Carbide Thread Mill M5*0.8",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9225
+    },
+    {
+      "size": "M6×1.0",
+      "option": "",
+      "price": 1820,
+      "title": "Carbide Thread Mill M6*1.0",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9226
+    },
+    {
+      "size": "M8×1.25",
+      "option": "",
+      "price": 2380,
+      "title": "Carbide Thread Mill M8*1.25",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9227
+    },
+    {
+      "size": "M10×1.5",
+      "option": "",
+      "price": 3780,
+      "title": "Carbide Thread Mill M10*1.5",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9228
+    },
+    {
+      "size": "M12×1.75",
+      "option": "",
+      "price": 4200,
+      "title": "Carbide Thread Mill M12*1.75",
+      "isNew": false,
+      "oldTitles": "",
+      "variantId": 9229
+    }
+  ]
+}

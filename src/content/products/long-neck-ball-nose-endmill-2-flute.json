@@ -1,0 +1,479 @@
+{
+  "name": "Long Neck Ball Nose Endmill – 2 Flute",
+  "category": "Milling",
+  "type": "Long Neck & Corner Radius",
+  "photo": "/img/products/long-neck-ball-nose-endmill-2-flute/photo.jpg",
+  "description": "Solid carbide cutters for 3D profiling, mould & die finishing and heavy stock removal.",
+  "alsoListedIn": [],
+  "productId": 1008,
+  "variants": [
+    {
+      "size": "D1·neck 6·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*6*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1274
+    },
+    {
+      "size": "D1·neck 6·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D1*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*6*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9542
+    },
+    {
+      "size": "D1·neck 8·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*8*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1275
+    },
+    {
+      "size": "D1·neck 8·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*8*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9543
+    },
+    {
+      "size": "D1·neck 10·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*10*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1276
+    },
+    {
+      "size": "D1·neck 10·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*10*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9538
+    },
+    {
+      "size": "D1·neck 12·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*12*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1277
+    },
+    {
+      "size": "D1·neck 12·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*12*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9539
+    },
+    {
+      "size": "D1·neck 14·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*14*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9562
+    },
+    {
+      "size": "D1·neck 16·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*16*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1278
+    },
+    {
+      "size": "D1·neck 16·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*16*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9540
+    },
+    {
+      "size": "D1·neck 20·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1*20*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1279
+    },
+    {
+      "size": "D1·neck 20·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D1*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1*20*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9541
+    },
+    {
+      "size": "D1.5·neck 6·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*6*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1280
+    },
+    {
+      "size": "D1.5·neck 6·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*6*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9548
+    },
+    {
+      "size": "D1.5·neck 8·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*8*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1281
+    },
+    {
+      "size": "D1.5·neck 8·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*8*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9549
+    },
+    {
+      "size": "D1.5·neck 10·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*10*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1282
+    },
+    {
+      "size": "D1.5·neck 10·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*10*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9544
+    },
+    {
+      "size": "D1.5·neck 12·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*12*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1283
+    },
+    {
+      "size": "D1.5·neck 12·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*12*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9545
+    },
+    {
+      "size": "D1.5·neck 14·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*14*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9563
+    },
+    {
+      "size": "D1.5·neck 16·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*16*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1284
+    },
+    {
+      "size": "D1.5·neck 16·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*16*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9546
+    },
+    {
+      "size": "D1.5·neck 20·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*20*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1285
+    },
+    {
+      "size": "D1.5·neck 20·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D1.5*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "1.5*20*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9547
+    },
+    {
+      "size": "D2·neck 6·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*6*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1286
+    },
+    {
+      "size": "D2·neck 6·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D2*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*6*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9554
+    },
+    {
+      "size": "D2·neck 8·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*8*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1287
+    },
+    {
+      "size": "D2·neck 8·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*8*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9555
+    },
+    {
+      "size": "D2·neck 10·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*10*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1288
+    },
+    {
+      "size": "D2·neck 10·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D2*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*10*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9550
+    },
+    {
+      "size": "D2·neck 12·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*12*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1289
+    },
+    {
+      "size": "D2·neck 12·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*12*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9551
+    },
+    {
+      "size": "D2·neck 14·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*14*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9564
+    },
+    {
+      "size": "D2·neck 16·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*16*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1290
+    },
+    {
+      "size": "D2·neck 16·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*16*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9552
+    },
+    {
+      "size": "D2·neck 20·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2*20*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1291
+    },
+    {
+      "size": "D2·neck 20·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2*20*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9553
+    },
+    {
+      "size": "D2.5·neck 6·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*6*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*6*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1292
+    },
+    {
+      "size": "D2.5·neck 6·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*6*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*6*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9560
+    },
+    {
+      "size": "D2.5·neck 8·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*8*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*8*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1293
+    },
+    {
+      "size": "D2.5·neck 8·50L",
+      "option": "60 HRC",
+      "price": null,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*8*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*8*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9561
+    },
+    {
+      "size": "D2.5·neck 10·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*10*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*10*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1294
+    },
+    {
+      "size": "D2.5·neck 10·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*10*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*10*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9556
+    },
+    {
+      "size": "D2.5·neck 12·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*12*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*12*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1295
+    },
+    {
+      "size": "D2.5·neck 12·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*12*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*12*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9557
+    },
+    {
+      "size": "D2.5·neck 14·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*14*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*14*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9565
+    },
+    {
+      "size": "D2.5·neck 16·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*16*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*16*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1296
+    },
+    {
+      "size": "D2.5·neck 16·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*16*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*16*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9558
+    },
+    {
+      "size": "D2.5·neck 20·50L",
+      "option": "55 HRC",
+      "price": 357,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*20*50L 55 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*20*50 2FLUTE LONG NECK BALLNOSE 55HRC",
+      "variantId": 1297
+    },
+    {
+      "size": "D2.5·neck 20·50L",
+      "option": "60 HRC",
+      "price": 441,
+      "title": "Long Neck Ball Nose 2 Flute D2.5*20*50L 60 HRC",
+      "isNew": false,
+      "oldTitles": "2.5*20*50 2FLUTE LONG NECK BALLNOSE 60HRC",
+      "variantId": 9559
+    }
+  ]
+}
