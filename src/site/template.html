@@ -422,8 +422,12 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
+fbq.disablePushState = true; /* no automatic PageView on in-site page changes */
 fbq('init', '4794589780866253');
-fbq('track', 'PageView');
+/* One PageView per visit: a new visit starts after 30 minutes without activity, or when someone arrives from an ad link */
+(function(){var n=Date.now(),l=0;try{l=+localStorage.getItem('stt_seen')||0;localStorage.setItem('stt_seen',n)}catch(e){}
+if(n-l>18e5||/[?&](fbclid|gclid|utm_[a-z]+)=/.test(location.search))fbq('track', 'PageView');
+addEventListener('hashchange',function(){try{localStorage.setItem('stt_seen',Date.now())}catch(e){}})})();
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=4794589780866253&ev=PageView&noscript=1"
@@ -853,6 +857,14 @@ function wire(){document.querySelectorAll('a[data-wa]').forEach(a=>{a.href=waLin
 
 /* ---------- cart (enquiry list), enquiry sheet ---------- */
 function counts(){const n=Object.values(cart).reduce((a,b)=>a+b,0);counts.n=n;$('#cc').textContent=n;$('#wc').textContent=wish.length;store.set('cart3',cart);store.set('wish3',wish)}
+/* Meta Pixel events, each sent at most once per browser:
+   AddToCart: the first time anything goes into the enquiry list.
+   Lead (WhatsApp enquiry): the first tap on "Confirm & send on WhatsApp".
+   Lead (WhatsApp chat): the first tap on any other WhatsApp button (chat, footer, forms). */
+const px=(ev,data)=>{try{if(window.fbq)fbq('track',ev,data)}catch(e){}};
+const pxOnce=(flag,ev,data)=>{if(store.get(flag,0))return;store.set(flag,1);px(ev,data)};
+const pxData=items=>({content_ids:items.map(([v])=>String(v.id)),content_type:'product',contents:items.map(([v,q])=>({id:String(v.id),quantity:q})),num_items:items.reduce((a,[,q])=>a+q,0),value:items.reduce((a,[v,q])=>a+(v.price||0)*q,0),currency:'INR'});
+function addToList(v,q){cart[v.id]=(cart[v.id]||0)+q;counts();if(!store.get('atc',0)){store.set('atc',1);px('AddToCart',pxData([[v,q]]))}}
 function toast(t,kind){const e=$('#toast');e.innerHTML=(kind==='warn'?'<svg class="ic" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/></svg>':'')+esc(t);e.classList.toggle('warn',kind==='warn');e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2400)}
 let enq={items:[],mode:''};
 const enqText=items=>items.length===1?`Hi STT, I want quotation for ${items[0][0].t} – Quantity: ${items[0][1]}`:'Hi STT, I want quotation for:\n'+items.map(([v,q],i)=>`${i+1}. ${v.t} – Quantity: ${q}`).join('\n');
@@ -909,17 +921,18 @@ function pkSet(ctx,patch){
 }
 document.addEventListener('click',e=>{
  const t=e.target.closest('a,button,input,label');if(!t)return;const d=t.dataset;
- if(t.id==='enqGo'){if(t.classList.contains('dis')){e.preventDefault();needSize('m');return}setTimeout(()=>{hideModal();toast('Enquiry opened in WhatsApp')},300);return}
+ if(t.id==='enqGo'){if(t.classList.contains('dis')){e.preventDefault();needSize('m');return}if(enq.items.length)pxOnce('lead_enq','Lead',{content_name:'WhatsApp enquiry',...pxData(enq.items)});setTimeout(()=>{hideModal();toast('Enquiry opened in WhatsApp')},300);return}
+ if(t.tagName==='A'&&/^https:\/\/wa\.me\//.test(t.href)||d.wa!==undefined)pxOnce('lead_chat','Lead',{content_name:'WhatsApp chat'});
  if(d.wa!==undefined){t.href=waLink(d.wa);return}
  if(d.acc!==undefined){const a=t.parentElement,op=!a.classList.contains('open');a.parentElement.querySelectorAll(':scope>.acc.open').forEach(x=>{x.classList.remove('open');x.firstElementChild.setAttribute('aria-expanded','false')});a.classList.toggle('open',op);t.setAttribute('aria-expanded',op);if(op&&t.closest('.mnav'))setTimeout(()=>a.scrollIntoView({block:'nearest',behavior:'smooth'}),320);return}
  if(t.tagName==='A'&&d.cat===undefined&&d.q===undefined){const h=t.getAttribute('href');if(h&&h.length>1&&h===location.hash){e.preventDefault();route();return}}
  if(d.pk){const ctx=d.pk,g=PK[ctx].g;if(d.size!==undefined){const vs=g.v.filter(v=>v.size===d.size);pkSet(ctx,{size:d.size,vid:vs.length===1?vs[0].id:0,gf:''})}else if(d.vid)pkSet(ctx,{vid:+d.vid,size:V[d.vid].size});return}
  if(d.cat!==undefined||(d.q&&t.tagName==='A')){F={...F,cat:d.cat??'',sub:d.sub||'',q:d.q||'',brands:[],attr:{},page:1};if(location.hash==='#shop'){e.preventDefault();closeAll();shop();window.scrollTo(0,0)}return}
  if(d.enqg){const g=G.find(x=>x.id===+d.enqg);openEnqG(g,d.v?+d.v:0);return}
- if(d.addg){const g=G.find(x=>x.id===+d.addg),v=d.v?V[d.v]:g.v.length===1?g.v[0]:null;if(v){cart[v.id]=(cart[v.id]||0)+1;counts();toast('Added to enquiry list')}else openEnqG(g,0,1,true);return}
- if(t.id==='enqAdd'){if(!enq.items.length){needSize('m');return}const [v,q]=enq.items[0];cart[v.id]=(cart[v.id]||0)+q;counts();hideModal();toast(`Added to enquiry list · ${counts.n} item${counts.n>1?'s':''}`);return}
+ if(d.addg){const g=G.find(x=>x.id===+d.addg),v=d.v?V[d.v]:g.v.length===1?g.v[0]:null;if(v){addToList(v,1);toast('Added to enquiry list')}else openEnqG(g,0,1,true);return}
+ if(t.id==='enqAdd'){if(!enq.items.length){needSize('m');return}const [v,q]=enq.items[0];addToList(v,q);hideModal();toast(`Added to enquiry list · ${counts.n} item${counts.n>1?'s':''}`);return}
  if(d.enqpd!==undefined){const s=PK.pd,v=V[s.vid],q=Math.max(1,+$('#qty').value||1);if(v)openEnqV(v,q);else{openEnqG(s.g,0,q)}return}
- if(d.addpd!==undefined){const v=V[PK.pd.vid];if(!v){needSize('pd');return}const q=Math.max(1,+$('#qty').value||1);cart[v.id]=(cart[v.id]||0)+q;counts();toast('Added to enquiry list');openCart();return}
+ if(d.addpd!==undefined){const v=V[PK.pd.vid];if(!v){needSize('pd');return}const q=Math.max(1,+$('#qty').value||1);addToList(v,q);toast('Added to enquiry list');openCart();return}
  if(d.enqcart!==undefined){const items=cartItems();if(items.length){closeAll();openEnqCart(items)}return}
  if(d.mclose!==undefined){hideModal();return}
  if(d.eq){const i=$('#enqQty');i.value=Math.max(1,(parseInt(i.value)||1)+(+d.eq));enqUpdate();return}

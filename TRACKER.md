@@ -23,6 +23,17 @@ _Last updated: 2026-12-08_
 - [x] 2026-12-08: Wrote a simple Privacy Policy (`#privacy`) and Terms & Conditions (`#terms`). Business details in them come from `settings.json`.
 - [x] 2026-12-08: Socials: added an Instagram field (`instagram`) to Business details in Keystatic, set to https://www.instagram.com/salasartechtools/. Removed the placeholder Facebook, LinkedIn and YouTube icons, which only linked to `#contact`. The footer now shows WhatsApp and Instagram.
 - [x] 2026-12-08: Git on this Mac now pushes as `itsadityapy-prog`, using the GitHub CLI (`gh auth login` + `gh auth setup-git`). It was signed in as `QuickReachAI`, which has no write access.
+- [x] 2026-12-08: Meta Pixel counting rules (these replace the earlier "every page" and "Lead on every enquiry" behaviour):
+  - **PageView: one per visit**, on whatever page the visitor lands. A new visit starts after 30 minutes without activity (`stt_seen` timestamp in localStorage), or when the address has `fbclid`, `gclid` or `utm_*` (an ad click). `fbq.disablePushState = true` stops Meta's automatic in-site page views. Meta's snippet is otherwise unchanged; only its `fbq('track','PageView')` line is now wrapped in this check.
+  - **Lead: at most two per browser.** One `content_name: 'WhatsApp chat'` for the first tap on any general WhatsApp link (any `wa.me` link, such as the floating chat button, footer, "WhatsApp your list" or form results), flag `stt_lead_chat`. One `content_name: 'WhatsApp enquiry'` with value and items for the first "Confirm & send on WhatsApp", flag `stt_lead_enq`. The WhatsApp Channel link is not a Lead.
+  - **AddToCart:** once per browser, as before (`stt_atc`).
+  - Tested: visit 1 (4 pages, 2 adds, 3 chat taps, 2 enquiries) → 1 PageView, 1 AddToCart, 1 chat Lead, 1 enquiry Lead. Immediate reload → 0 events. Arrival with `?fbclid=` → 1 PageView. The 30-minute expiry was not waited out in testing.
+- [x] 2026-12-08: Meta Pixel conversion events (`px()`, `pxData()` and `addToList()` in `src/site/template.html`):
+  - **Lead:** sent each time someone taps "Confirm & send on WhatsApp" (`#enqGo`), the last step for single, product-page and full-list enquiries. It carries `value` (price × qty, without GST; "price on request" sizes count as 0), `currency: INR`, `content_ids` (size IDs), `contents` and `num_items`. Generic WhatsApp links (floating chat button, "WhatsApp your list", footer) send no Lead.
+  - **AddToCart:** sent only once per browser, the first time anything goes into the enquiry list (flag `stt_atc` in localStorage). All three add paths (card +, pop-up "Add to enquiry list", product page) now go through `addToList()`.
+  - **Size changes no longer count as page views:** a product page writes the chosen size into the address; that now uses `History.prototype.replaceState` so Meta's automatic page tracking does not see it. Category and sub-category changes in Shop still count.
+  - Tested: 4 pages → 4 PageViews; 4 adds → 1 AddToCart; send → 1 Lead with the correct value and items.
+  - `SubscribedButtonClick` events also appear. They come from Meta's own "automatic events" button-click tracking (Events Manager setting), not our code.
 - [x] 2026-12-08: Meta Pixel now tracks every visitor and every page:
   - Removed the "Only essentials" opt-out. The cookie banner is now a notice with one "OK" button, and it links to the Privacy Policy instead of the placeholder Cookie Policy.
   - The Privacy Policy now says visitors can limit ad tracking in their browser or Facebook/Instagram ad settings.
@@ -47,7 +58,8 @@ _Last updated: 2026-12-08_
 - [ ] Still placeholder pages ("This page is being prepared"): Our Team, Sell on STT, Blog, Cancellation Policy, Payment Terms, Cookie Policy, Warranty & Liability.
 - [ ] The "2,900+" in the home text is typed by hand. Update it if the catalogue grows or shrinks a lot (now 2,981 sizes).
 - [ ] At go-live: turn on Cloudflare Web Analytics for exact visit counts, then check the pixel on the live domain with Meta Pixel Helper or Events Manager → Test events.
-- [ ] Meta Pixel: consider adding a `Lead` or `Contact` event when someone taps "Send on WhatsApp", which is the real conversion for ads, and `ViewContent` on product pages.
+- [ ] Optional: `ViewContent` event on product pages.
+- [ ] Decide whether to track **real** WhatsApp messages, not just taps on "send". The browser cannot see whether the message was actually sent. Options: (a) Click-to-WhatsApp ads, where Meta counts conversations started, with no code; (b) WhatsApp Cloud API webhook plus a Cloudflare Worker sending `Lead` via the Conversions API. Option (b) needs a reference code in the message, which would change the owner's fixed WhatsApp message format (rule 2).
 - [ ] Cookie Policy page (`#cookies`) is still a placeholder. It should mention the cart (localStorage) and the Meta Pixel.
 - [ ] Run the full browser check from `AGENTS.md` at 390px: category page, product page and Enquire, the ☰ menu, a search for `d4x2f`, and `/keystatic`.
 
@@ -56,7 +68,7 @@ _Last updated: 2026-12-08_
 - Workflow: changes stay on this computer, uncommitted, until the owner says to push. Then everything, including this file, is committed and pushed to GitHub `main` together.
 - Local machine runs Node v24.14.0. The repo's `.nvmrc` asks for Node 22, but the build works on 24.
 - The cart and wishlist are kept in the browser's `localStorage` (`stt_cart3`, `stt_wish3`) with no expiry. They stay until the buyer clears their browser data. The only thing that removes items automatically is a product or size being deleted from the catalogue.
-- **Decision 2026-12-08:** keep the Meta Pixel tracking every visitor, with no consent opt-out; the cookie banner is a notice with one OK button. The owner chose this over an Accept/Reject consent banner. Each page change, including going back and Shop sub-category changes, sends one PageView. Opening the enquiry pop-up or adding to the cart does not. Ad blockers and Safari/iOS will hide some visits. For exact traffic counts, turn on Cloudflare Web Analytics (free, cookieless) at go-live.
+- **Decision 2026-12-08:** the Meta Pixel tracks every visitor, with no opt-out. The cookie banner is a notice with one OK button. Counting: one PageView per visit, one AddToCart per browser, and at most one chat Lead plus one enquiry Lead per browser (see Done). Ad blockers and Safari/iOS hide some visits. For exact traffic counts, turn on Cloudflare Web Analytics (free, cookieless) at go-live.
 - No accounts, logins or orders on the site. Everything goes through WhatsApp.
 - In Astro 7, `npm run dev` runs in the background. Stop it with `npx astro dev stop` and check it with `npx astro dev status`.
 
@@ -64,6 +76,8 @@ _Last updated: 2026-12-08_
 
 | Date | Change | Files |
 |---|---|---|
+| 2026-12-08 | Pixel: PageView once per visit (30 min or ad click); Lead once for chat and once for enquiry per browser | `src/site/template.html` |
+| 2026-12-08 | Pixel: Lead on WhatsApp send, AddToCart once per browser, size changes no longer counted as page views | `src/site/template.html` |
 | 2026-12-08 | Pixel: removed the opt-out (cookie banner now has just OK); a PageView on every page change through Meta's own SPA tracking; Privacy Policy updated | `src/site/template.html` |
 | 2026-12-08 | Meta Pixel moved to just above `</head>` | `src/site/template.html` |
 | 2026-12-08 | Tracker: go-live is planned for 2026-12-09; noted the commit-and-push workflow | `TRACKER.md` |
