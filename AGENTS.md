@@ -28,6 +28,7 @@ Read `README.md` first. It covers the layout, how Keystatic works here, and how 
 9. **Photos** only from free or licensed sources, with credit where needed. Never copy competitor photos.
 10. **No made-up reviews.**
 11. **Mobile first.** Test at 390 px wide; the page must not scroll sideways.
+12. **No em dashes (—)** in any text buyers see, including product content. Use a full stop, colon, comma, brackets or `|` instead. The en dash `–` in the WhatsApp message format stays. The `—` inside the search `norm()` function is code and stays.
 
 ## Before you finish a change
 
@@ -38,3 +39,7 @@ Read `README.md` first. It covers the layout, how Keystatic works here, and how 
   - the ☰ menu at phone width
   - a search for `d4x2f`
   - that `/keystatic` loads
+
+## Tracker
+
+`TRACKER.md` records what is done and what is left on the site. Read it at the start of a session. After every change, update it: tick or add items, and add a row to the Log.

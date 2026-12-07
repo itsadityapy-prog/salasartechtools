@@ -27,6 +27,7 @@ export async function siteData() {
     email: settings.email,
     gstin: settings.gstin,
     channel: settings.whatsappChannel,
+    instagram: settings.instagram,
     channelText: settings.channelText,
     cutoff: settings.dispatchCutoff,
     tiers: settings.discountTiers.map((t) => [t.label, t.percent ?? 0]),

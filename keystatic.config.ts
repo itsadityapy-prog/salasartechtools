@@ -39,6 +39,7 @@ export default config({
         email: fields.text({ label: 'Email' }),
         gstin: fields.text({ label: 'GSTIN' }),
         whatsappChannel: fields.url({ label: 'WhatsApp channel link' }),
+        instagram: fields.url({ label: 'Instagram link' }),
         channelText: fields.text({ label: 'WhatsApp channel text', multiline: true }),
         dispatchCutoff: fields.text({ label: 'Same-day dispatch cut-off', description: 'e.g. 5 PM' }),
         discountTiers: fields.array(
@@ -46,7 +47,7 @@ export default config({
             label: fields.text({ label: 'Who / when' }),
             percent: fields.number({ label: 'Discount %' }),
           }),
-          { label: 'Discount tiers (top to bottom)', itemLabel: (p) => `${p.fields.label.value} — ${p.fields.percent.value ?? ''}%` }
+          { label: 'Discount tiers (top to bottom)', itemLabel: (p) => `${p.fields.label.value}: ${p.fields.percent.value ?? ''}%` }
         ),
         bigOrderAmount: fields.integer({ label: 'Big-order amount (₹)', description: 'Orders above this get the 4th tier discount' }),
       },
@@ -124,7 +125,7 @@ export default config({
           {
             label: 'Sizes',
             itemLabel: (p) =>
-              `${p.fields.size.value}${p.fields.option.value ? ' · ' + p.fields.option.value : ''} — ${p.fields.price.value ? '₹' + p.fields.price.value : 'on request'}`,
+              `${p.fields.size.value}${p.fields.option.value ? ' · ' + p.fields.option.value : ''} · ${p.fields.price.value ? '₹' + p.fields.price.value : 'on request'}`,
           }
         ),
       },
