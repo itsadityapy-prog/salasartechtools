@@ -10,22 +10,6 @@
 <meta property="og:title" content="Salasar Tech Tools | Carbide inserts, endmills &amp; drills at wholesale prices">
 <meta property="og:description" content="2,900+ tool sizes in stock in Delhi. Same-day dispatch, GST invoice, pan-India delivery. Enquire on WhatsApp.">
 <meta property="og:image" content="logo.png">
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-/* visitors who chose "Only essentials" in the cookie banner are not tracked */
-try{if(JSON.parse(localStorage.getItem('stt_ck'))==='ess')fbq('consent','revoke')}catch(e){}
-fbq('init', '4794589780866253');
-fbq('track', 'PageView');
-</script>
-<!-- End Meta Pixel Code -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -428,9 +412,25 @@ body.noscroll{overflow:hidden}
 }
 @keyframes up{from{transform:translateY(40px);opacity:.6}to{transform:none;opacity:1}}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4794589780866253');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4794589780866253&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
-<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4794589780866253&ev=PageView&noscript=1" alt=""></noscript>
 <header class="top"><div class="wrap">
   <button class="mburger" id="mburger" aria-label="Open menu" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
   <a class="logo" href="#home" aria-label="Salasar Tech Tools home"><img src="logo.png" alt="Salasar Tech Tools"></a>
@@ -492,7 +492,7 @@ body.noscroll{overflow:hidden}
   <div class="dl" id="cartL"></div>
   <div class="df" id="cartF"></div>
 </aside>
-<div class="cookie" id="cookie" hidden><div class="wrap"><span>We use cookies to keep your cart and to measure our ads. <a href="#cookies">Cookie Policy</a></span><span style="display:flex;gap:8px"><button class="btn" data-ck="ess">Only essentials</button><button class="btn" data-ck="all">I agree</button></span></div></div>
+<div class="cookie" id="cookie" hidden><div class="wrap"><span>We use cookies to keep your cart and to measure our ads. <a href="#privacy">Privacy Policy</a></span><span style="display:flex;gap:8px"><button class="btn" data-ck="ok">OK</button></span></div></div>
 <a class="fab" href="#" data-wa="Hello STT, I need help with a product." aria-label="Chat on WhatsApp"><svg class="ic" viewBox="0 0 24 24"><path d="M4 19V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H8z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01" stroke-width="3"/></svg></a>
 <div class="toast" id="toast"></div>
 <div class="modal" id="enqM" hidden role="dialog" aria-modal="true" aria-labelledby="enqT"><div class="mbox">
@@ -799,7 +799,7 @@ const PAGES={
 <h3>What we collect</h3>
 <ul><li><b>No accounts.</b> You do not sign up or log in, and we do not take payments on this website.</li>
 <li><b>Your cart and wishlist</b> are saved only in your own browser so they are still there when you come back. They are not sent to us. Clearing your browser data removes them.</li>
-<li><b>Ads measurement.</b> We use the Meta Pixel (from Facebook and Instagram's owner, Meta) to see which of our ads bring visitors to this website. It records things like the pages you view, your browser and your IP address. Choose "Only essentials" in the cookie banner to turn it off.</li>
+<li><b>Ads measurement.</b> We use the Meta Pixel (from Facebook and Instagram's owner, Meta) to see which of our ads bring visitors to this website. It records things like the pages you view, your browser and your IP address. You can limit ad tracking in your browser settings or in your Facebook and Instagram ad settings.</li>
 <li><b>Enquiries.</b> When you send an enquiry or fill in a form, it opens WhatsApp with your message. We receive only what you choose to send us there, such as your name, phone number, company and the tools you need.</li></ul>
 <h3>How we use it</h3>
 <p>Only to reply to your enquiry, send quotations, process and deliver your order, issue GST invoices, and meet legal and tax requirements. We do not sell or rent your information to anyone.</p>
@@ -931,7 +931,7 @@ document.addEventListener('click',e=>{
  if(d.close!==undefined){closeAll();return}
  if(d.pg){F.page=+d.pg;shop();window.scrollTo(0,0);return}
  if(d.rm){const k=d.rm;if(k==='cat'){F.cat='';F.sub='';try{history.replaceState(null,'','#shop')}catch(e){}}else if(k==='sub')F.sub='';else if(k==='q')F.q='';else if(k==='brand')F.brands=F.brands.filter(b=>b!==d.v.replace(/ ×$/,''));else if(k.startsWith('attr:'))F.attr[k.slice(5)]='';F.page=1;shop();return}
- if(d.ck!==undefined){store.set('ck',d.ck);if(window.fbq)fbq('consent',d.ck==='ess'?'revoke':'grant');$('#cookie').hidden=true;return}
+ if(d.ck!==undefined){store.set('ck',1);$('#cookie').hidden=true;return}
  if(d.scroll){$('#track').scrollBy({left:+d.scroll*$('#track').clientWidth*.75,behavior:'smooth'});return}
  if(t.id==='clr'){F={cat:F.cat,sub:F.sub,q:'',brands:[],attr:{},max:0,sort:'feat',page:1};shop();$('#side').classList.add('open');$('#scrim').classList.add('open');return}
  if(t.id==='sideOpen'){$('#side').classList.add('open');$('#scrim').classList.add('open');document.body.classList.add('noscroll');return}
