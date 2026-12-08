@@ -27,18 +27,34 @@ Note: in GitHub mode, saves go to GitHub, not to the files on your computer. Run
 | **Products** | Each product: name, category, type, photo, "about" text, "also show under", and its sizes (size, option such as hardness or grade, price, WhatsApp title, New badge, old part codes for search) |
 | **Categories & menu** | The categories, their order (drag), photo, one-line description, and the types inside each |
 | **Home page** | Headline, text under it, popular-search chips |
-| **Business details** | Name, address, phone, WhatsApp number, email, GSTIN, WhatsApp channel, dispatch cut-off, discount tiers |
+| **Business details** | Name, address, phone, WhatsApp number, email, GSTIN, Instagram link, WhatsApp channel, dispatch cut-off, discount tiers |
 
 A product's **Category** and **Type** must match names in "Categories & menu" exactly, or the product won't appear in the menu. It will still show in search.
 
-## Publishing (Cloudflare Pages)
+## Publishing (Vercel)
 
-Connect this repo in Cloudflare → Workers & Pages → Create → Pages → Connect to Git:
+In Vercel, choose Add New → Project, then import this GitHub repo:
+- Framework preset: **Astro**
 - Build command: `npm run build`
-- Build output directory: `dist`
-- Environment variable: `NODE_VERSION` = `22`
+- Output directory: `dist`
+- Node.js version: **22.x** (Project Settings → Build and Deployment)
+- Environment variables: **none**. The live site is plain static files. Never add your local `.env` or Keystatic keys to Vercel.
 
-Every commit, including every Keystatic save, rebuilds the live site within a couple of minutes. The admin is not part of the live site; it only runs on your computer.
+Every commit to `main`, including every Keystatic save, redeploys the live site within a couple of minutes. The admin is not part of the live site; it only runs on your computer.
+
+## Tracking (Meta Pixel)
+
+The Meta Pixel sits just above `</head>` in `src/site/template.html`. The event code is in the same file: search for `pxOnce`. Every visitor is tracked, and the cookie banner is only a notice.
+
+| Event | When it is sent |
+|---|---|
+| PageView | Once per visit. A new visit starts after 30 minutes without activity, or when someone arrives from an ad link (`fbclid`, `gclid` or `utm_*`). |
+| AddToCart | Once per browser: the first time anything is added to the enquiry list |
+| InitiateCheckout | Once per browser: the first tap on any Enquire button (product card, product page, "Send enquiry for all items") or "WhatsApp your list" |
+| Lead (`content_name: WhatsApp chat`) | Once per browser: the first tap on any general WhatsApp button |
+| Lead (`content_name: WhatsApp enquiry`) | Once per browser: the first "Confirm & send on WhatsApp", with list value (₹, without GST) and items |
+
+Meta's script ignores headless or automated browsers. To check the events, use the Meta Pixel Helper extension in normal Chrome, or Events Manager → Test events.
 
 ## Project layout
 

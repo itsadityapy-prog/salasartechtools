@@ -70,13 +70,14 @@ button{font:inherit;cursor:pointer}
 /* hero */
 .hero{position:relative;background:var(--slate2);color:#fff;overflow:hidden}
 .hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center;padding-block:clamp(40px,6vw,84px)}
+.hero .wrap{position:relative;padding-block:clamp(40px,6vw,84px)}.hero .wrap>div{max-width:760px}
 .hero h1{font-size:clamp(32px,3.9vw,50px);line-height:1.08;font-weight:800}
 .hero p{font-size:18px;color:#d8dde2;margin:22px 0 26px;max-width:560px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .chips a{padding:8px 14px;border:1px solid #ffffff40;border-radius:999px;font-size:14px;background:#ffffff0d}
 .chips a:hover{border-color:var(--or);color:#ffd2b8}
-.tier{background:#fff;color:#1f262d;border-radius:18px;padding:30px 32px;box-shadow:0 30px 60px #0006}
+.tierband{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(24px,5vw,64px);align-items:center}.tierband h2{font-size:clamp(24px,3vw,34px)}
+.tier{background:#fff;color:#1f262d;border:1px solid #e4e7eb;border-radius:18px;padding:30px 32px;box-shadow:0 12px 32px #1f262d14}
 .tier h3{font-size:26px;margin-bottom:12px}
 .tier .row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e4e7eb;font-size:16px}
 .tier .row b{color:var(--or2);white-space:nowrap;font-size:17px}
@@ -240,7 +241,7 @@ table.spec{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:18px}
 .cmp{overflow-x:auto}.cmp table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}.cmp td,.cmp th{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
 @media(max-width:1100px){.pgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.fcols{grid-template-columns:repeat(3,minmax(0,1fr))}.fcols>div:first-child{grid-column:1/-1}}
 @media(max-width:900px){
- .hero .wrap{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
  .trust .wrap{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
  .mats{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.mats a{flex:0 0 160px;scroll-snap-align:start}
  .track{grid-auto-columns:calc((100% - 18px)/2)}.arr{display:none}
@@ -259,7 +260,7 @@ table.spec{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:18px}
  .search{order:3;max-width:none;flex-basis:100%}
  .grid4,.pgrid,.offers,.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.offers,.fgrid{grid-template-columns:minmax(0,1fr)}
  .trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
- .tier{padding:22px}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tier{padding:22px}.tierband{grid-template-columns:minmax(0,1fr);gap:0}.tier .acts .btn{flex:1}.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}
  .hero p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -678,12 +679,9 @@ function home(){
   <div class="wrap">
    <div><h1>${esc(HOME.headline)}</h1>
     <p>${esc(HOME.sub.replace(/\{cutoff\}/g,C.cutoff))}</p>
-    <div class="hcta"><a class="btn b-or" href="#shop" data-cat="">Browse ${szTxt(G.reduce((a,g)=>a+g.v.length,0))}</a><a class="btn b-wa" href="#" data-wa="Hello STT, I want a quotation for my requirement:">${ICON.wa}WhatsApp your list</a></div>
+    <div class="hcta"><a class="btn b-or" href="#shop" data-cat="">Browse ${szTxt(G.reduce((a,g)=>a+g.v.length,0))}</a><a class="btn b-wa" href="#" data-ic data-wa="Hello STT, I want a quotation for my requirement:">${ICON.wa}WhatsApp your list</a></div>
     <div style="color:#c4cbd2;font-size:14px;margin-top:18px">Popular searches:</div>
     <div class="chips">${HOME.popular.map(([s,qq])=>`<a href="#shop" data-q="${esc(qq)}">${esc(s)}</a>`).join('')}</div></div>
-   <div class="tier"><h3>Buy more, save more</h3>
-    ${C.tiers.map(([a,b],i)=>`<div class="row ${i===4?'pre':''}"><span>${a}</span><b>${b}% off</b></div>`).join('')}
-    <div class="acts"><a class="btn b-or" href="#membership">Become a member</a><a class="btn b-out" href="#" data-wa="Hello STT, I want a quote for my list:">Send your list</a></div></div>
   </div></section>
  <section class="trust"><div class="wrap">${TRUST.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div></section>
  <section class="band"><div class="wrap"><h2>Shop by category</h2><p class="sub">Tooling for turning, milling, drilling and threading, all in one place.</p>
@@ -693,7 +691,10 @@ function home(){
  <section class="band" style="padding-top:0"><div class="wrap"><h2>Pick inserts by the metal you machine</h2><p class="sub">Tap a material to see the grades made for it.</p>
   <div class="mats">${mats.map(([a,b,c,sb])=>sb?`<a href="#shop" data-q="${sb}" style="background:${c}">${a}<span>${b}</span></a>`:`<a href="#" data-wa="Hi STT, I need inserts for machining ${a} (${b}). Please suggest grades and prices." style="background:${c}">${a}<span>${b}</span></a>`).join('')}</div></div></section>
  <section class="band" style="padding-top:0"><div class="wrap"><div class="waband"><div><h2>Buying 20 or more items? Send us the list.</h2><p>WhatsApp a photo or Excel sheet of your requirement. We reply with one quotation covering price and dispatch date.</p></div>
-  <div class="acts"><a class="btn b-wa" href="#" data-wa="Hello STT, here is my requirement list:">WhatsApp your list</a><a class="btn b-ghost" href="#pricelists">Download price lists</a></div></div></div></section>
+  <div class="acts"><a class="btn b-wa" href="#" data-ic data-wa="Hello STT, here is my requirement list:">WhatsApp your list</a><a class="btn b-ghost" href="#pricelists">Download price lists</a></div></div></div></section>
+ <section class="band" style="padding-top:0"><div class="wrap tierband"><div><h2>Buy more, save more</h2><p class="sub">The more you buy, the bigger your discount on list prices. Premium members get the top rate on every order.</p></div>
+  <div class="tier">${C.tiers.map(([a,b],i)=>`<div class="row ${i===4?'pre':''}"><span>${a}</span><b>${b}% off</b></div>`).join('')}
+   <div class="acts"><a class="btn b-or" href="#membership">Become a member</a><a class="btn b-out" href="#" data-wa="Hello STT, I want a quote for my list:">Send your list</a></div></div></div></section>
  <section class="band src"><div class="wrap"><h2>Can't find a tool?</h2><p>We source special inserts and tooling from trusted makers in India and China and take care of the import for you.</p><a class="btn b-or" href="#source">Submit your requirement</a></div></section>
  <section class="band faq"><div class="wrap"><div style="text-align:center"><h2>Frequently asked questions</h2><p class="sub">Quick answers on buying, prices, delivery and support.</p></div>
   <div class="fgrid">${FAQ.map(([h,ic,qs])=>`<div><h3>${ic}${h}</h3>${qs.map(([q,a])=>`<details><summary>${q}</summary><p>${esc(a)}</p></details>`).join('')}</div>`).join('')}</div>
@@ -921,6 +922,7 @@ function pkSet(ctx,patch){
 }
 document.addEventListener('click',e=>{
  const t=e.target.closest('a,button,input,label');if(!t)return;const d=t.dataset;
+ if(d.enqg||d.enqpd!==undefined||d.enqcart!==undefined||d.ic!==undefined)pxOnce('ic','InitiateCheckout',d.enqcart!==undefined?{content_name:'Enquire all items',...pxData(cartItems())}:{content_name:d.ic!==undefined?'WhatsApp your list':'Enquire'});
  if(t.id==='enqGo'){if(t.classList.contains('dis')){e.preventDefault();needSize('m');return}if(enq.items.length)pxOnce('lead_enq','Lead',{content_name:'WhatsApp enquiry',...pxData(enq.items)});setTimeout(()=>{hideModal();toast('Enquiry opened in WhatsApp')},300);return}
  if(t.tagName==='A'&&/^https:\/\/wa\.me\//.test(t.href)||d.wa!==undefined)pxOnce('lead_chat','Lead',{content_name:'WhatsApp chat'});
  if(d.wa!==undefined){t.href=waLink(d.wa);return}

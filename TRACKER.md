@@ -16,6 +16,8 @@ _Last updated: 2026-12-08_
 
 ## Done
 
+- [x] 2026-12-08: Moved the "Buy more, save more" discount card out of the hero into its own section, just below "Buying 20 or more items? Send us the list." On desktop the heading and a short line sit on the left and the card on the right; on phones they stack, with the two buttons side by side. The hero is now one column (text up to 760px wide), so the art on the right shows fully.
+- [x] 2026-12-08: Meta Pixel **InitiateCheckout**, once per browser (flag `stt_ic`), on the first tap of any Enquire button (product card, product page and its sticky bar, "Send enquiry for all items") or either home-page "WhatsApp your list" button (marked `data-ic`). The "all items" version carries value and items. Tested: two "WhatsApp your list" taps and an Enquire tap sent 1 InitiateCheckout.
 - [x] Built the site and its Keystatic admin (initial commit `adf93c8`).
 - [x] 2026-12-08: Cloned the repo to `~/Desktop/salasartechtools`, ran `npm install` and checked that `npm run dev` and `npm run build` both work.
 - [x] 2026-12-08: Created this tracker.
@@ -50,14 +52,14 @@ _Last updated: 2026-12-08_
 
 
 - [ ] Set up the Keystatic GitHub App the first time `/keystatic` is opened. Until then, use `PUBLIC_KEYSTATIC_STORAGE=local` in `.env`.
-- [ ] **Go live (planned 2026-12-09):** connect Cloudflare Pages to the repo (build `npm run build`, output `dist`, `NODE_VERSION`=`22`) and record the live URL here. As of 2026-12-08 the site is only on GitHub; no Cloudflare build exists yet.
+- [ ] **Go live on Vercel (owner setting it up 2026-12-08):** framework Astro, build `npm run build`, output `dist`, Node 22.x, **no environment variables**. Record the live URL here. Every push to `main` redeploys.
 - [ ] Fill in the 641 sizes that have no price, if the owner wants prices shown.
 - [ ] Decide whether to commit the `package-lock.json` change from `npm install` on Node 24. The repo targets Node 22 (`.nvmrc`).
 - [ ] Ask the owner to review the Privacy and Terms wording (it is plain-language, not legal advice). Optionally confirm the dispute jurisdiction: Delhi courts.
 - [ ] Add Facebook, LinkedIn or YouTube links if the business has those accounts. Add a field in `keystatic.config.ts`, `data.ts` and `settings.json`, as was done for Instagram.
 - [ ] Still placeholder pages ("This page is being prepared"): Our Team, Sell on STT, Blog, Cancellation Policy, Payment Terms, Cookie Policy, Warranty & Liability.
 - [ ] The "2,900+" in the home text is typed by hand. Update it if the catalogue grows or shrinks a lot (now 2,981 sizes).
-- [ ] At go-live: turn on Cloudflare Web Analytics for exact visit counts, then check the pixel on the live domain with Meta Pixel Helper or Events Manager → Test events.
+- [ ] At go-live: turn on Vercel Web Analytics for exact visit counts (it needs its script added to `template.html`), then check the pixel on the live domain with Meta Pixel Helper or Events Manager → Test events.
 - [ ] Optional: `ViewContent` event on product pages.
 - [ ] Decide whether to track **real** WhatsApp messages, not just taps on "send". The browser cannot see whether the message was actually sent. Options: (a) Click-to-WhatsApp ads, where Meta counts conversations started, with no code; (b) WhatsApp Cloud API webhook plus a Cloudflare Worker sending `Lead` via the Conversions API. Option (b) needs a reference code in the message, which would change the owner's fixed WhatsApp message format (rule 2).
 - [ ] Cookie Policy page (`#cookies`) is still a placeholder. It should mention the cart (localStorage) and the Meta Pixel.
@@ -68,7 +70,7 @@ _Last updated: 2026-12-08_
 - Workflow: changes stay on this computer, uncommitted, until the owner says to push. Then everything, including this file, is committed and pushed to GitHub `main` together.
 - Local machine runs Node v24.14.0. The repo's `.nvmrc` asks for Node 22, but the build works on 24.
 - The cart and wishlist are kept in the browser's `localStorage` (`stt_cart3`, `stt_wish3`) with no expiry. They stay until the buyer clears their browser data. The only thing that removes items automatically is a product or size being deleted from the catalogue.
-- **Decision 2026-12-08:** the Meta Pixel tracks every visitor, with no opt-out. The cookie banner is a notice with one OK button. Counting: one PageView per visit, one AddToCart per browser, and at most one chat Lead plus one enquiry Lead per browser (see Done). Ad blockers and Safari/iOS hide some visits. For exact traffic counts, turn on Cloudflare Web Analytics (free, cookieless) at go-live.
+- **Decision 2026-12-08:** the Meta Pixel tracks every visitor, with no opt-out. The cookie banner is a notice with one OK button. Counting: one PageView per visit, one AddToCart per browser, and at most one chat Lead plus one enquiry Lead per browser (see Done). Ad blockers and Safari/iOS hide some visits. For exact traffic counts, use Vercel Web Analytics at go-live.
 - No accounts, logins or orders on the site. Everything goes through WhatsApp.
 - In Astro 7, `npm run dev` runs in the background. Stop it with `npx astro dev stop` and check it with `npx astro dev status`.
 
@@ -76,6 +78,9 @@ _Last updated: 2026-12-08_
 
 | Date | Change | Files |
 |---|---|---|
+| 2026-12-08 | Home: discount card moved below the WhatsApp list band; hero now one column (not pushed) | `src/site/template.html`, `TRACKER.md` |
+| 2026-12-08 | Pixel: InitiateCheckout once per browser on Enquire or "WhatsApp your list" (not pushed) | `src/site/template.html`, `README.md`, `TRACKER.md` |
+| 2026-12-08 | Hosting moved from Cloudflare Pages to Vercel; no env vars needed. README now has Vercel publishing steps, the Instagram field and a Meta Pixel events section (not pushed) | `README.md`, `TRACKER.md` |
 | 2026-12-08 | Pixel: PageView once per visit (30 min or ad click); Lead once for chat and once for enquiry per browser | `src/site/template.html` |
 | 2026-12-08 | Pixel: Lead on WhatsApp send, AddToCart once per browser, size changes no longer counted as page views | `src/site/template.html` |
 | 2026-12-08 | Pixel: removed the opt-out (cookie banner now has just OK); a PageView on every page change through Meta's own SPA tracking; Privacy Policy updated | `src/site/template.html` |
